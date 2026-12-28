@@ -33,7 +33,7 @@
 | **5J** | `30` (`6.00`/p) | `99%` | `48.84` | `3.21` | Action-starvation bottleneck |
 
 ### Single-Variable Tuning Protocol
-1. **Mercaderes Uplift (1 lever at a time)**: Test upgrading `Sede` output (`+1 ⭐` alongside the `1:1` swap) or shifting `Hito 6` to grant `+1` free basic resource instead of requiring a `Comerciar` action first. Never buff both `Sede` and `Hito 3` in the same cycle.
+1. **Mercaderes Uplift (1 lever at a time)**: Test upgrading `Sede` output (`+1 ⭐` alongside the `1:1` swap), adjusting Mercaderes' starting stash (`1🪵 1🪸 1⚙️ 1⭐`), or shifting `Hito 6` to grant `+1` free basic resource instead of requiring a `Comerciar` action first. Never buff multiple levers in the same cycle.
 2. **Carpinteros Trim (only if spread stays `>6 VP`)**: Measure whether `Hito 3` (`+1 🪵` on `Recolectar` = `4` res/action) or `Sede` (`2 🪵`) drives the `+5.02 VP` surplus before editing either number.
 3. **4J–5J Dead-Turn Relief**: Separate `D8 = 2` lockout dead turns from late-game slot exhaustion. Test one knob: (a) allow `Reparar` overflow into a `🏛️ Monum.` / `2 ⭐` fallback, (b) add a 4th `Fortificar` or `Bombas` slot strictly at `5J`, or (c) guarantee `Convocar` never creates dead turns in R9–R12.
 

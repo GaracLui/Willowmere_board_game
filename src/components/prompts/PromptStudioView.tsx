@@ -18,9 +18,9 @@ import {
   TrendingUp,
   Users,
 } from 'lucide-react';
-import { GUILDS } from '../../data/willowmereBoardData';
+import { DISTRICTS, DistrictSpec, GUILDS } from '../../data/willowmereBoardData';
 import { WillowmereCard } from '../../data/willowmereCardsData';
-import { RULEBOOK_PAGES } from '../../data/willowmereRulesData';
+import { RULEBOOK_PAGES, RulebookPageSpec } from '../../data/willowmereRulesData';
 import {
   DEVELOPMENT_DIAGNOSTICS_LENS_MD,
   PROMPT_LENS_META,
@@ -60,7 +60,7 @@ type PromptStudioSubTab =
   | 'experiments'
   | 'balanceV2'
   | 'skills';
-type ContextRefType = 'none' | 'card' | 'guild' | 'manual';
+type ContextRefType = 'none' | 'card' | 'district' | 'guild' | 'manual';
 type SkillCategoryFilter = 'all' | 'Prompt Optimization' | 'Board Game Design';
 type SkillDocKey = 'master' | 'designer' | 'strategist' | 'diagnostics';
 
@@ -78,15 +78,78 @@ function formatCostObject(cost: { wood: number; coral: number; brass: number }):
 
 function summarizeCardForPrompt(card: WillowmereCard): string {
   if (card.deck === 'Distrito') {
-    return `[Carta Distrito · ${card.districtName}] ${card.cardName} (${card.emoji}) | Tipo: ${card.cardType} (${card.triggerTiming}) | Coste: ${card.costWood}🪵 ${card.costCoral}🪸 ${card.costBrass}⚙️ (Total ${card.totalCost}) | Renombre: ${card.baseRenown}🏆 | Efecto: ${card.abilityEffect} | En claro: ${card.enClaro}`;
+    return `[Carta Distrito · ${card.id} · ${card.districtName}] ${card.cardName} (${card.emoji}) | Tipo: ${card.cardType} (${card.triggerTiming}) | Coste: ${card.costWood}🪵 ${card.costCoral}🪸 ${card.costBrass}⚙️ (Total ${card.totalCost}) | Renombre: ${card.baseRenown}🏆 | Efecto: ${card.abilityEffect} | En claro: ${card.enClaro}`;
   }
   if (card.deck === 'Monumento') {
-    return `[Monumento] ${card.cardName} (${card.emoji}) | Coste A: ${formatCostObject(card.costA)} / Coste B: ${formatCostObject(card.costB)} | Def +${card.defenseValue}🛡️ | Renombre: ${card.baseRenown}🏆 | Socios: ${card.partnersEffect} | En claro: ${card.enClaro}`;
+    return `[Monumento · ${card.id}] ${card.cardName} (${card.emoji}) | Tipo: ${card.cardType} (${card.triggerTiming}) | Coste A: ${formatCostObject(card.costA)} / Coste B: ${formatCostObject(card.costB)} | Def +${card.defenseValue}🛡️ | Renombre: ${card.baseRenown}🏆 | Socios: ${card.partnersEffect} | En claro: ${card.enClaro}`;
   }
   if (card.deck === 'Evento') {
-    return `[Evento Climático · ${card.severity}] ${card.cardName} (${card.emoji}) | Marea: ${card.tideShift >= 0 ? `+${card.tideShift}` : card.tideShift}📈 | Efecto: ${card.abilityEffect} | En claro: ${card.enClaro}`;
+    return `[Evento Climático · ${card.id} · ${card.severity}] ${card.cardName} (${card.emoji}) | Marea: ${card.tideShift >= 0 ? `+${card.tideShift}` : card.tideShift}📈 | Efecto: ${card.abilityEffect} | En claro: ${card.enClaro}`;
   }
-  return `[Plano Arquitectónico · ${card.category}] ${card.cardName} (${card.emoji}) | Momento: ${card.triggerTiming} | Efecto: ${card.abilityEffect} | En claro: ${card.enClaro}`;
+  return `[Plano Arquitectónico · ${card.id} · ${card.category}] ${card.cardName} (${card.emoji}) | Momento: ${card.triggerTiming} | Efecto: ${card.abilityEffect} | En claro: ${card.enClaro}`;
+}
+
+function summarizeDistrictForPrompt(district: DistrictSpec, allCards: WillowmereCard[]): string {
+  const districtCards = allCards.filter(
+    (c): c is Extract<WillowmereCard, { deck: 'Distrito' }> =>
+      c.deck === 'Distrito' && c.districtId === district.id
+  );
+  const wood = districtCards.reduce((sum, c) => sum + c.costWood, 0);
+  const coral = districtCards.reduce((sum, c) => sum + c.costCoral, 0);
+  const brass = districtCards.reduce((sum, c) => sum + c.costBrass, 0);
+  const totalCost = districtCards.reduce((sum, c) => sum + c.totalCost, 0);
+  const totalRenown = districtCards.reduce((sum, c) => sum + c.baseRenown, 0);
+  const timingCounts: Record<string, number> = {};
+  for (const c of districtCards) {
+    timingCounts[c.triggerTiming] = (timingCounts[c.triggerTiming] ?? 0) + 1;
+  }
+  const timingsSummary = Object.entries(timingCounts)
+    .map(([k, v]) => `${k}: ${v}`)
+    .join(', ');
+  const cardsList = districtCards
+    .map(
+      (c) =>
+        `• ${c.cardName} (${c.costWood}🪵 ${c.costCoral}🪸 ${c.costBrass}⚙️ = ${c.totalCost}, ${c.baseRenown}🏆, ${c.triggerTiming}): ${c.enClaro}`
+    )
+    .join('\n');
+  return `[Distrito ${district.emoji} ${district.name} · Orilla ${district.bank === 'north' ? 'Norte' : 'Sur'}] ${district.subtitle} | Def. inicial: 3 | ${districtCards.length} cartas | Coste total: ${wood}🪵 ${coral}🪸 ${brass}⚙️ (${totalCost}) vs ${totalRenown}🏆 | Momentos: ${timingsSummary}\n${cardsList}`;
+}
+
+function summarizeRulebookPageForPrompt(pg: RulebookPageSpec): string {
+  const chunks: string[] = [
+    `[Manual Pág. ${pg.pageNumber} · ${pg.chapterLabel}] ${pg.title} (${pg.subtitle})`,
+  ];
+  for (const block of pg.blocks) {
+    if (block.kind === 'section') {
+      chunks.push(`## ${block.number ? `${block.number}. ` : ''}${block.title}`);
+    } else if (block.kind === 'subsection') {
+      chunks.push(`### ${block.title}`);
+    } else if (block.kind === 'paragraph') {
+      chunks.push(block.text);
+    } else if (block.kind === 'bullets') {
+      for (const item of block.items) {
+        chunks.push(`- ${item.lead ? `${item.lead}: ` : ''}${item.text}`);
+      }
+    } else if (block.kind === 'callout') {
+      chunks.push(`[${block.title}] ${block.lines.join(' ')}`);
+    } else if (block.kind === 'flow') {
+      chunks.push(block.steps.map((s) => `${s.badge} ${s.label}`).join(' -> '));
+    } else if (block.kind === 'table') {
+      const header = block.headers.join(' | ');
+      const rows = block.rows.map((r) => r.join(' | ')).join('\n');
+      chunks.push(`${block.caption ? `${block.caption}\n` : ''}${header}\n${rows}`);
+    } else if (block.kind === 'glossary') {
+      for (const g of block.groups) {
+        chunks.push(`• ${g.category}: ${g.text}`);
+      }
+    } else if (block.kind === 'faq') {
+      for (const item of block.items) {
+        chunks.push(`P: ${item.q} | R: ${item.a}`);
+      }
+    }
+  }
+  const joined = chunks.join('\n');
+  return joined.length > 3600 ? `${joined.slice(0, 3580)}…` : joined;
 }
 
 function formatHistoryDate(iso: string): string {
@@ -114,6 +177,7 @@ export const PromptStudioView: React.FC<PromptStudioViewProps> = ({
   const [targetAudience, setTargetAudience] = useState<string>('');
   const [contextType, setContextType] = useState<ContextRefType>('none');
   const [selectedCardId, setSelectedCardId] = useState<string>(cards[0]?.id ?? '');
+  const [selectedDistrictId, setSelectedDistrictId] = useState<string>(DISTRICTS[0]?.id ?? '');
   const [selectedGuildId, setSelectedGuildId] = useState<string>(GUILDS[0]?.id ?? '');
   const [selectedManualPage, setSelectedManualPage] = useState<number>(
     RULEBOOK_PAGES[0]?.pageNumber ?? 1
@@ -200,12 +264,21 @@ export const PromptStudioView: React.FC<PromptStudioViewProps> = ({
         summary: summarizeCardForPrompt(card),
       };
     }
+    if (contextType === 'district') {
+      const district = DISTRICTS.find((d) => d.id === selectedDistrictId) ?? DISTRICTS[0];
+      if (!district) return { label: 'Sin contexto', summary: '' };
+      return {
+        label: `Distrito: ${district.name}`,
+        summary: summarizeDistrictForPrompt(district, cards),
+      };
+    }
     if (contextType === 'guild') {
       const guild = GUILDS.find((g) => g.id === selectedGuildId) ?? GUILDS[0];
       if (!guild) return { label: 'Sin contexto', summary: '' };
+      const start = guild.startingResources;
       return {
         label: `Gremio ${guild.name}`,
-        summary: `${guild.fullTitle} | Sede: ${guild.sedeAbility.title} (${guild.sedeAbility.effect}) | Hito 3: ${guild.hito3.title} (${guild.hito3.effect}) | Hito 6: ${guild.hito6.title} (${guild.hito6.effect}) | Hito 9: ${guild.hito9.title} (${guild.hito9.effect})`,
+        summary: `${guild.fullTitle} | Especialidad: ${guild.specialty} | Inicio: ${start.wood}🪵 ${start.coral}🪸 ${start.brass}⚙️ ${start.warmth}⭐ | Sede: ${guild.sedeAbility.title} (${guild.sedeAbility.effect}) | Hito 3: ${guild.hito3.title} (${guild.hito3.effect}) | Hito 6: ${guild.hito6.title} (${guild.hito6.effect}) | Hito 9: ${guild.hito9.title} (${guild.hito9.effect})`,
       };
     }
     if (contextType === 'manual') {
@@ -215,11 +288,11 @@ export const PromptStudioView: React.FC<PromptStudioViewProps> = ({
       if (!pg) return { label: 'Sin contexto', summary: '' };
       return {
         label: `Manual Pág. ${pg.pageNumber}: ${pg.title}`,
-        summary: `${pg.chapterLabel} — ${pg.title} (${pg.subtitle})`,
+        summary: summarizeRulebookPageForPrompt(pg),
       };
     }
     return { label: 'Reglas generales v0.10.0', summary: '' };
-  }, [contextType, cards, selectedCardId, selectedGuildId, selectedManualPage]);
+  }, [contextType, cards, selectedCardId, selectedDistrictId, selectedGuildId, selectedManualPage]);
 
   const filteredPublicSkills = useMemo(() => {
     if (skillFilter === 'all') return PUBLIC_AGENT_SKILLS;
@@ -272,9 +345,11 @@ export const PromptStudioView: React.FC<PromptStudioViewProps> = ({
                   id:
                     contextType === 'card'
                       ? selectedCardId
-                      : contextType === 'guild'
-                        ? selectedGuildId
-                        : String(selectedManualPage),
+                      : contextType === 'district'
+                        ? selectedDistrictId
+                        : contextType === 'guild'
+                          ? selectedGuildId
+                          : String(selectedManualPage),
                   label: resolvedContext.label,
                   summary: resolvedContext.summary,
                 },
@@ -579,15 +654,16 @@ export const PromptStudioView: React.FC<PromptStudioViewProps> = ({
                     2. Contexto real del juego (opcional)
                   </label>
                   <span className="text-[11px] font-mono text-slate-400 tabular-nums">
-                    {cards.length} cartas · 5 gremios · {RULEBOOK_PAGES.length} págs.
+                    {cards.length} cartas · 5 distritos · 5 gremios · {RULEBOOK_PAGES.length} págs.
                   </span>
                 </div>
 
-                <div className="grid grid-cols-4 gap-1 p-1 rounded-lg bg-[#071420] border border-slate-800">
+                <div className="grid grid-cols-5 gap-1 p-1 rounded-lg bg-[#071420] border border-slate-800">
                   {(
                     [
                       { id: 'none', label: 'General' },
                       { id: 'card', label: 'Carta' },
+                      { id: 'district', label: 'Distrito' },
                       { id: 'guild', label: 'Gremio' },
                       { id: 'manual', label: 'Manual' },
                     ] as { id: ContextRefType; label: string }[]
@@ -617,6 +693,21 @@ export const PromptStudioView: React.FC<PromptStudioViewProps> = ({
                     {cards.map((c) => (
                       <option key={c.id} value={c.id}>
                         [{c.deck}] {c.cardName}
+                      </option>
+                    ))}
+                  </select>
+                )}
+
+                {contextType === 'district' && (
+                  <select
+                    aria-label="Seleccionar distrito de Willowmere"
+                    value={selectedDistrictId}
+                    onChange={(e) => setSelectedDistrictId(e.target.value)}
+                    className="w-full px-3 py-2 rounded-lg bg-[#071420] border border-slate-700 text-xs text-slate-100 focus:outline-none focus:border-[#67C6E3]"
+                  >
+                    {DISTRICTS.map((d) => (
+                      <option key={d.id} value={d.id}>
+                        {d.emoji} {d.name} — {d.subtitle}
                       </option>
                     ))}
                   </select>
@@ -653,7 +744,7 @@ export const PromptStudioView: React.FC<PromptStudioViewProps> = ({
                 )}
 
                 {contextType !== 'none' && resolvedContext.summary && (
-                  <p className="text-[11px] font-mono text-slate-300 bg-[#071420] border border-slate-800 rounded-lg p-2.5 leading-relaxed">
+                  <p className="text-[11px] font-mono text-slate-300 bg-[#071420] border border-slate-800 rounded-lg p-2.5 leading-relaxed whitespace-pre-wrap max-h-48 overflow-y-auto">
                     {resolvedContext.summary}
                   </p>
                 )}

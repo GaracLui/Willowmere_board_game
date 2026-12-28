@@ -18,7 +18,7 @@ opportunity cost (the best unpicked action on the board):
 | `2. Reparar (Monument)` | Spend `2` res (1 half; req. `≥1`/`≥2` 🧩) → `+1.5` share of `+3` Def + `2 🏆` (`4 🏆` Solo) + `+1 Rep` | `2.0 🏆` + `0.33–1.00 🏆` Rep (`1.00 🏆/res`) | Immune to flooding; requires 2nd partner (except Solo) |
 | `3. Investigar` | `1` Blueprint (`📐`) | Variable (`+2` to `+5 🏆` endgame/engine) | Zero immediate defense; vulnerable to Winter Tide |
 | `4. Casa de Bombas` | Pay `2` res → `−2` Tide + `1 ⭐` + Tide bonus (`+1/+2 🏆`) | `1–2 🏆` + `0.5` res + valley survival | Best `🏆/action` when Tide `≥15` (`+2 🏆`) |
-| `5. Fortificar` | `+1` shield token (`+2` round Def) + `1 ⭐` | `0.5` res (`1 ⭐`) + saves `-5 🏆` collapse | Temporary (discarded in Phase 3 after shields resolve) |
+| `5. Fortificar` | `+1` shield token (`+2` round Def; `+3` w/ `Canteros Hito 3`) + `1 ⭐` | `0.5` res (`1 ⭐`) + saves `-5 🏆` collapse | Temporary (discarded in Phase 3 after shields resolve) |
 | `6. Sede del Gremio` | Guild Sede power + `+1` Reputation | `~1.5–2.5` res + `0.33–1.00 🏆` Rep | Single slot per Guild—high indirect blocking value |
 | `7. Comerciar` | Up to `2` swaps (`2:1` bank or `1:1` player) | `0` net if `2:1` (emergency fix) | `1:1` + `1 ⚙️` (`Fundidores Hito 6`) or `+1 ⭐` (`Mercaderes Hito 6`) |
 | `8. Convocar` | `4th worker` (`1🪵+1🪸+1⚙️`, needs `≥1` card) OR `+3 ⭐` | Unlocks `1` extra action for all remaining rounds | Must fire by **R3–R4** to yield `8–9` extra actions |
@@ -27,7 +27,7 @@ opportunity cost (the best unpicked action on the board):
 
 ## 2. Resource Conversion Chains & Hoarding Traps
 
-- **Primary Faucets**: Starting stash (`2🪵, 1🪸, 1⚙️, 0⭐`), `Recolectar`,
+- **Primary Faucets**: Guild-specific starting stash (`3🪵 1🪸` Carpinteros · `1🪵 2🪸 1⚙️` Canteros · `1🪵 1🪸 2⚙️` Fundidores · `1🪵 1🪸 1⚙️ 1⭐` Mercaderes · `1🪵 2🪸 1⚙️ 1⭐` Vigías), `Recolectar`,
   `Sede` powers, and `⭐` engines (`12` District cards + `4` Blueprints touch `⭐`).
 - **Conversion Floor vs. Engine Ceiling**:
   - Phase 2 Free Action floor: `2 ⭐ → 1 basic resource` (`50%` efficiency).

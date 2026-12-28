@@ -39,7 +39,12 @@ Never contradict these core system rules when generating or reviewing content:
   *Mercaderes*, *Vigías*. Each guild welcomes all five valley species
   (otters, turtles, beavers, capybaras, sea lions).
 - **Economy & Caps**:
-  - Starting resources: `2 Madera (🪵)`, `1 Coral (🪸)`, `1 Latón (⚙️)`, `0 Calidez (⭐)`.
+  - Starting resources (by Guild):
+    - *Carpinteros*: `3 🪵, 1 🪸, 0 ⚙️, 0 ⭐`
+    - *Canteros*: `1 🪵, 2 🪸, 1 ⚙️, 0 ⭐`
+    - *Fundidores*: `1 🪵, 1 🪸, 2 ⚙️, 0 ⭐`
+    - *Mercaderes*: `1 🪵, 1 🪸, 1 ⚙️, 1 ⭐`
+    - *Vigías*: `1 🪵, 2 🪸, 1 ⚙️, 1 ⭐`
   - Max `10` per resource type; max `10` Calidez (`⭐`); max River Tide `20`.
   - Free Action (Phase 2): `2 ⭐ → 1 basic resource` (🪵/🪸/⚙️), unlimited/round.
 - **Municipal Actions (8) & D8 Lockout (`13 / 15 / 22 / 26 / 30` nodes in 1–5P)**:
@@ -130,3 +135,18 @@ Never contradict these core system rules when generating or reviewing content:
 - **Layout & Aspect Discipline**: Leave clean breathing room at top/bottom for
   Poker card (`63×88 mm`, `3:4` or `4:3` art window) headers and effect boxes;
   avoid embedded text inside generated artwork.
+
+---
+
+## 6. Context Grounding & Model Routing
+
+- **Attached Context Priority**: When a prompt includes an attached **Card**,
+  **District** (10-card pool & `🪵/🪸/⚙️` totals), **Guild** (starting stash,
+  `Sede`, `Hito 3/6/9`), or **Manual Page** excerpt, treat those exact numbers
+  and wording as authoritative ground truth—never override them with generic
+  estimates.
+- **Downstream Model Routing**:
+  - Recommend reasoning-strong text models (`gemini-4-neon` / `gemini-4-hydrogen`)
+    for multi-variable balance math, Solo 2.0 probability, and *En Claro* linting.
+  - Recommend image-generation models (`gemini-3.1-flash-lite-image` /
+    `gemini-nano-banana-3`) for Mode C card and board art prompts.

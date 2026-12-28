@@ -41,7 +41,7 @@ export interface PromptStarterPreset {
   mode: PromptOptimizationMode;
   title: string;
   draftPrompt: string;
-  defaultContextType?: 'card' | 'guild' | 'manual' | 'none';
+  defaultContextType?: 'card' | 'district' | 'guild' | 'manual' | 'none';
   defaultLanguage?: PromptOutputLanguage;
   defaultLens?: PromptOptimizationLens;
 }
@@ -249,6 +249,16 @@ export const PROMPT_STARTER_PRESETS: PromptStarterPreset[] = [
     draftPrompt:
       'Diseña 2 propuestas de carta de Distrito para Jardines de Sauce con coste medio (3 recursos) enfocadas en defensa temporal o Calidez, incluyendo efecto formal y texto En Claro.',
     defaultContextType: 'card',
+  },
+  {
+    id: 'preset-mech-district-curve',
+    mode: 'mechanics',
+    title: 'Auditar curva de 10 cartas de un Distrito',
+    draftPrompt:
+      'Evalúa la distribución de costes (🪵/🪸/⚙️), paridad 1:1 de Renombre (🏆) y mezcla de momentos de disparo (💥/🔄/⚡/♾️/⌛) de las 10 cartas de este Distrito frente a las 50 cartas del valle.',
+    defaultContextType: 'district',
+    defaultLanguage: 'es',
+    defaultLens: 'strategist',
   },
   {
     id: 'preset-mech-guild-audit',

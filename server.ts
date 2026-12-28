@@ -60,15 +60,31 @@ const __dirname = path.dirname(__filename);
 const PORT = Number(process.env.PORT) || 3000;
 const IS_PROD = process.env.NODE_ENV === 'production';
 
-const WILLOWMERE_SYSTEM_CONTEXT = `You are the Willowmere Board Game Prompt Optimizer & Tabletop Development Specialist.
+function stripFrontmatter(md: string): string {
+  return md.replace(/^---\s*\n[\s\S]*?\n---\s*\n?/, '').trim();
+}
+
+function loadSkillDoc(relativePath: string): string {
+  try {
+    const fullPath = path.resolve(__dirname, '.skills/willowmere-game-dev', relativePath);
+    if (fs.existsSync(fullPath)) {
+      return stripFrontmatter(fs.readFileSync(fullPath, 'utf-8'));
+    }
+  } catch {
+    // Fallback to embedded context below
+  }
+  return '';
+}
+
+const FALLBACK_WILLOWMERE_SYSTEM_CONTEXT = `You are the Willowmere Board Game Prompt Optimizer & Tabletop Development Specialist.
 You combine best practices from prompt-optimizer agent skills (contract capture, gap analysis, strict constraint preservation, copy-ready output) with board-game-designer & game-design agent skills.
 
 GROUND TRUTH OF "WILLOWMERE: EL VALLE DE LOS SAUCES" (v0.10.0 (Playtest Beta), © 2026 Luis Alfredo Garacciolo):
 - Genre: 1–5 player semi-cooperative Eurogame (worker placement, crisis defense, variable guild powers).
 - Duration: 12 rounds across 4 seasons (Primavera +1, Verano +2, Otoño +2, Invierno +3; 4–5P: +2/+3/+3/+4) or Short 8 rounds.
 - 5 Communal Districts (no player ownership, starting Defense 3): El Muelle Largo (⚓), Mercado de Zarzas (🏪), Jardines de Sauce (🌿), El Taller de Latón (🪚), El Faro de la Ribera (🗼).
-- 5 Cross-Species Guilds (otters, turtles, beavers, capybaras, sea lions): Carpinteros, Canteros, Fundidores, Mercaderes, Vigías. Each has a Sede ability + Reputation milestones at 3 (+1 🏆), 6 (+2 🏆), and 9 (+3 🏆) [or optional 2/4/6 fast track in 8-round short mode]. Co-financing a Monument also grants +1 Reputación.
-- Resources & Caps: Madera (🪵), Coral/Piedra (🪸), Latón (⚙️), Calidez (⭐). Start: 2🪵, 1🪸, 1⚙️, 0⭐. Max 10 per resource, max 10⭐, max River Tide 20. Free Action in Phase 2: 2⭐ -> 1 basic resource (unlimited/round).
+- 5 Cross-Species Guilds (otters, turtles, beavers, capybaras, sea lions): Carpinteros (start 3🪵 1🪸), Canteros (start 1🪵 2🪸 1⚙️), Fundidores (start 1🪵 1🪸 2⚙️), Mercaderes (start 1🪵 1🪸 1⚙️ 1⭐), Vigías (start 1🪵 2🪸 1⚙️ 1⭐). Each has a Sede ability + Reputation milestones at 3 (+1 🏆), 6 (+2 🏆), and 9 (+3 🏆) [or optional 2/4/6 fast track in 8-round short mode]. Co-financing a Monument also grants +1 Reputación.
+- Resources & Caps: Madera (🪵), Coral/Piedra (🪸), Latón (⚙️), Calidez (⭐). Max 10 per resource, max 10⭐, max River Tide 20. Free Action in Phase 2: 2⭐ -> 1 basic resource (unlimited/round).
 - 8 Municipal Actions & D8 Lockout (13 / 15 / 22 / 26 / 30 nodes across 1P–5P): 1. Recolectar (3rd slot opens at 2P+, 4th at 4–5P), 2. Reparar (1/district + dedicated 🏛️ slot at 3–5P), 3. Investigar, 4. Casa de Bombas (-2 Tide, +1⭐, +1/+2 🏆 if >=10/>=15), 5. Fortificar (+1 ficha 🛡️ (+2) and +1 ⭐), 6. Sede del Gremio (1 per active guild), 7. Comerciar, 8. Convocar. Phase 1 order: Event -> Tide -> Effect/Mitigation (1–2J / 3–4J / 5J; 0 basic resources exempt on forced loss) -> D8 (never repeats; Ojo de Tormenta applies here; 2 locks Reparar across all 5 districts).
 - Flood & Collapse Rules (Phase 3): Defensa Total < Marea adds 1 permanent 🌊 onto a healthy District card (majority healthy owner chooses own healthy card first if any; rotates card: loses +1 defense/bonuses/abilities, keeps 🏆). Phase 3 shield effects resolve before discarding +2 🛡️ tokens. 3🌊 in 1 district = Colapso (−5 🏆 to all players). Shared Defeat: >=4🌊 in 1 district OR >=7🌊 across valley = group loss with no individual winner (50% kept only as cooperative benchmark).
 - Solitario 2.0 ("El Gremio Rival del Estuario"): 4 active workers from R1 + 1 neutral "Estándar" worker (no −1 discount, cannot enter Sede); D8 Rival blocks 1 action slot in Phase 1 (skips 6. Sede on Normal); D12 market rotation (1–10) & Monument Coste A (11–12, R4/R8 guarantee); Coste B 2 res -> 2 🏆 + 1 Rep; difficulty tiers Normal (0/14), Maestro (1/14), Leyenda (2/13, collapse +1 📈). Defeat at >=2 collapses, >=4🌊 in 1 district, or Tide threshold (14 / 13 in Leyenda). Rank ladder: <65 Dique Agrietado / 65–79 Capataz / 80–94 Maestro Hidráulico / 95+ Leyenda.
@@ -78,6 +94,15 @@ GROUND TRUTH OF "WILLOWMERE: EL VALLE DE LOS SAUCES" (v0.10.0 (Playtest Beta), �
 ART DIRECTION (when mode is "art"):
 - Storybook warm-ink & watercolor river-delta craft illustration: sunlit willow wood, coral masonry, riveted brass gauges, anthropomorphic valley artisans in practical aprons.
 - Leave clean top/bottom breathing room for 63×88 mm card headers/text boxes; strictly no embedded text, no plastic 3D toys, no neon sci-fi glow.`;
+
+const SKILL_MASTER_MD = loadSkillDoc('SKILL.md');
+const SKILL_DESIGNER_MD = loadSkillDoc('references/board-game-designer.md');
+const SKILL_STRATEGIST_MD = loadSkillDoc('references/competitive-eurogame-strategist.md');
+const SKILL_DIAGNOSTICS_MD = loadSkillDoc('references/development-diagnostics-qa.md');
+
+const WILLOWMERE_SYSTEM_CONTEXT = SKILL_MASTER_MD
+  ? `You are the Willowmere Board Game Prompt Optimizer & Tabletop Development Specialist.\nCombine prompt-optimizer agent skills (contract capture, gap analysis, strict constraint preservation, copy-ready output) with the canonical Willowmere skill below.\n\n${SKILL_MASTER_MD}`
+  : FALLBACK_WILLOWMERE_SYSTEM_CONTEXT;
 
 type OptimizationLens = 'balanced' | 'designer' | 'strategist' | 'facilitator' | 'diagnostics';
 
@@ -114,26 +139,30 @@ function getModeInstructions(mode: 'mechanics' | 'playtest' | 'art'): string {
 
 function getLensInstructions(lens: OptimizationLens): string {
   if (lens === 'strategist') {
-    return `LENS: Competitive Eurogame Strategist.
-- Benchmark every action or card against true opportunity cost (🏆/worker relative to Recolectar 3 res, District 1:1 🏆/cost, and Monument halves 1.50 🏆/res + 1 Rep).
+    const base = `LENS: Competitive Eurogame Strategist.
+- Benchmark every action or card against true opportunity cost (🏆/worker relative to Recolectar 3 res, District 1:1 🏆/cost, and Monument halves 1.00 🏆/res + 1 Rep).
 - Audit resource conversion chains (Phase 2 free 2⭐->1 floor vs. 1⭐->1 engines), cap-10 hoarding traps, indirect Guild/action-slot blocking, free-rider loops (skipping District defense vs. majority healthy flood flips), and R1–3 / R7 / R9–12 pacing windows.`;
+    return SKILL_STRATEGIST_MD ? `${base}\n\nREFERENCE GUIDE:\n${SKILL_STRATEGIST_MD}` : base;
   }
   if (lens === 'designer') {
-    return `LENS: Board Game Designer.
+    const base = `LENS: Board Game Designer.
 - Enforce meaningful trade-offs where optimal decisions depend on current Tide, D8 lockout, and District flood state (reject auto-pick cards).
 - Demand one-variable-at-a-time test hypotheses, baseline EV math against v0.10.0 invariants, and zero complexity bloat (fix root cost/cap instead of adding exception rules).`;
+    return SKILL_DESIGNER_MD ? `${base}\n\nREFERENCE GUIDE:\n${SKILL_DESIGNER_MD}` : base;
   }
   if (lens === 'facilitator') {
-    return `LENS: International Playtest Facilitator (3-Tier Protocol).
+    const base = `LENS: International Playtest Facilitator (3-Tier Protocol).
 - Classify the task into Tier 1 (Solo Stress Test), Tier 2 (Group Strategy Test), or Tier 3 (Blind Rules Test — "Observe, Don't Explain").
 - Include concrete quantitative kill/pass criteria (60%–75% survival, <65 / 65–79 / 80–94 / 95+ solo rank ladder, ≤1 dead turn/player, zero unprompted manual lookups on En Claro boxes) and post-game debrief questions.`;
+    return SKILL_DESIGNER_MD ? `${base}\n\nREFERENCE GUIDE:\n${SKILL_DESIGNER_MD}` : base;
   }
   if (lens === 'diagnostics') {
-    return `LENS: Development Diagnostics & QA (v0.10.0 Playtest-Grounded).
+    const base = `LENS: Development Diagnostics & QA (v0.10.0 Playtest-Grounded).
 - Guild Balance & Dead Turns: Target <=6 VP spread and 15%–30% 1st-place equity across all 5 guilds (500-game seed 20261222 benchmark: Carpinteros 55.78 / 45.0% 1st vs. Mercaderes 42.28 / 11.8% 1st; 13.50 VP spread), and diagnose 4P/5P dead-turn spikes (1.78 / 3.21 vs. <=1.0 target).
 - Rules Templating & En Claro Linting: Run 5 deterministic checks (timing tag present, explicit cap/cost, flooded-state behavior, En Claro parity with formal rules, zero unanchored pronouns or ambiguous terms).
 - Solo 2.0 Difficulty & Rank Calibration: Audit El Gremio Rival del Estuario across Normal (0/14), Maestro (1/14), and Leyenda (2/13, collapse +1 📈) against the <65 / 65–79 / 80–94 / 95+ ladder (currently 0% reach 95+ Leyenda).
 - Print-and-Play & TTS Ergonomics: Verify 114-card deck framing, 30 action nodes, 15-page A4 manual readability, <=4000 px textures with pHYs DPI metadata, Custom_Board/Custom_Tile aspect ratios, and rules/Reglas_0.10.0.md sync.`;
+    return SKILL_DIAGNOSTICS_MD ? `${base}\n\nREFERENCE GUIDE:\n${SKILL_DIAGNOSTICS_MD}` : base;
   }
   return `LENS: Balanced Willowmere Studio.
 - Balance clear prompt contract structure, strict Willowmere v0.10.0 rules grounding, and practical designer usability.`;
@@ -656,7 +685,7 @@ async function startServer() {
 
     const contextSummary =
       body.contextRef && typeof body.contextRef.summary === 'string'
-        ? body.contextRef.summary.trim().slice(0, 2500)
+        ? body.contextRef.summary.trim().slice(0, 4000)
         : '';
     const contextLabel =
       body.contextRef && typeof body.contextRef.label === 'string'
