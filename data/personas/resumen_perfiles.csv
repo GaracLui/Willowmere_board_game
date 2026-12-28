@@ -1,0 +1,33 @@
+﻿persona_id,persona_nombre,arquetipo,modo,muestra,supervivencia_pct,victoria_mesa_vp_pct,vp_prom,vp_victoria_prom,defensa_publica_prom,aporte_publico_pct,brecha_freerider_prom,monumentos_prom,planos_prom,desvios_d8_d12_prom,turnos_muertos_prom,desperdicio_tope_prom,conversiones_2a1_prom,omitidas_2a1_prom,friccion_cognitiva_prom,causa_derrota_top
+novato,Novato Familiar,Primera partida,solitario2,30,83.3,83.3,72.97,82.84,18.3,100,0,9.47,6.53,15.2,0.07,4.3,8.67,9.9,40.4,≥2 Colapsos
+novato,Novato Familiar,Primera partida,2J,10,90,0,58.9,61.89,16.7,92.73,-16.08,11.1,6.5,1.8,0,3.9,2.8,4,35,≥7 🌊 totales (grupal)
+novato,Novato Familiar,Primera partida,3J,15,100,6.7,57.4,57.4,8.13,28.03,-0.76,4.87,7.27,1.13,0,21.8,2.07,1.33,39.87,Sin derrotas
+novato,Novato Familiar,Primera partida,4J,20,95,0,49.7,52.11,7.4,17.6,-2.46,2.35,7.65,1.2,0.05,22.9,1.1,2,37.85,≥7 🌊 totales (grupal)
+optimizador,Euro-Optimizador,Min-Maxer / Riesgo AP,solitario2,30,33.3,33.3,49.93,85.2,11.93,100,0,7.6,6.17,13.8,0.03,0,6.63,0.1,23.3,≥2 Colapsos
+optimizador,Euro-Optimizador,Min-Maxer / Riesgo AP,2J,10,90,90,69.7,72.78,1.6,7.27,16.08,11.1,7.9,1.8,0,0,1.9,0.1,20.3,≥7 🌊 totales (grupal)
+optimizador,Euro-Optimizador,Min-Maxer / Riesgo AP,3J,15,100,86.7,75.07,75.07,4,11.08,21.65,9.2,8,1.4,0,0.27,2.4,0.13,27.07,Sin derrotas
+optimizador,Euro-Optimizador,Min-Maxer / Riesgo AP,4J,20,95,60,70.35,73.63,2.85,6.71,20.91,7.5,7.65,1.3,0.1,0.15,2.2,0.05,24.45,≥7 🌊 totales (grupal)
+altruista,Altruista Comunitario,Salvador del valle,solitario2,30,86.7,86.7,70.83,77.42,24.73,100,0,11.2,3.2,9.6,0,0.63,12.07,1.37,34.67,≥2 Colapsos
+altruista,Altruista Comunitario,Salvador del valle,2J,10,80,0,36.5,42.25,15.1,66.47,-19.12,10.6,1.8,2.5,0,1.8,5.5,1.2,16.3,≥7 🌊 totales (grupal)
+altruista,Altruista Comunitario,Salvador del valle,3J,15,100,0,34.53,34.53,25.93,72.06,-32.39,8.73,1.67,1.2,0,3.4,6.27,0.87,28.47,Sin derrotas
+altruista,Altruista Comunitario,Salvador del valle,4J,20,95,0,28.1,29.37,26.9,62.56,-35.3,6.6,1.5,1.45,0,6.15,4.4,0.8,25.25,≥7 🌊 totales (grupal)
+freerider,Oportunista Free-Rider,Egoísta táctico,solitario2,30,43.3,43.3,55.77,90.38,11.5,100,0,8.87,6.73,10.9,0.07,0,6.43,0.33,26.23,≥2 Colapsos
+freerider,Oportunista Free-Rider,Egoísta táctico,2J,10,80,80,66.5,74.88,7.3,33.53,19.12,10.6,7.7,2.3,0,0,1.7,0.2,22.6,≥7 🌊 totales (grupal)
+freerider,Oportunista Free-Rider,Egoísta táctico,3J,15,100,80,71.33,71.33,5.27,17.3,16.52,6.6,8,1.33,0,1.73,4.33,0.2,30.73,Sin derrotas
+freerider,Oportunista Free-Rider,Egoísta táctico,4J,20,95,35,67.9,70.74,6,13.12,16.86,6.45,7.8,1,0,1.95,2.7,0.4,28,≥7 🌊 totales (grupal)
+coleccionista,Coleccionista 🏛️/📐,Motor de hitos y combos,solitario2,30,56.7,56.7,64.9,89.47,15.07,100,0,10.47,7.57,13.27,0.03,0,8.57,2.37,22.73,≥2 Colapsos
+coleccionista,Coleccionista 🏛️/📐,Motor de hitos y combos,2J,10,70,40,58.1,65.86,2.4,14.41,11.1,10.8,7.7,2.3,0,0.6,3,0.4,21.1,≥7 🌊 totales (grupal)
+coleccionista,Coleccionista 🏛️/📐,Motor de hitos y combos,3J,15,100,33.3,64.2,64.2,4,16.84,9.41,10.67,8,1.4,0,3.6,4.27,1.2,26.2,Sin derrotas
+coleccionista,Coleccionista 🏛️/📐,Motor de hitos y combos,4J,20,100,45,65.3,65.3,5.2,16.6,10.58,8.75,8,1.2,0.05,4.95,5.4,1.1,26.35,Sin derrotas
+acaparador,Acaparador Cauteloso,Aversión al gasto,solitario2,30,83.3,83.3,73.63,84.56,18.4,100,0,10.67,5.47,9.8,0.07,6.7,4.33,7.27,38.27,≥4 🌊 en 1 distrito
+acaparador,Acaparador Cauteloso,Aversión al gasto,2J,10,70,30,53.7,63,13.3,85.59,-11.1,10.8,4.1,2.6,0,1.8,0.3,0,29.4,≥7 🌊 totales (grupal)
+acaparador,Acaparador Cauteloso,Aversión al gasto,3J,15,100,6.7,55.27,55.27,10,49.03,-6.73,7.8,3.73,1.33,0,18.47,0.13,0.4,37.73,Sin derrotas
+acaparador,Acaparador Cauteloso,Aversión al gasto,4J,20,100,5,52.65,52.65,7,22.32,-3.5,4.95,5.5,1.35,0,27.25,0.55,0.35,38.1,Sin derrotas
+explorador,Explorador de Fricción,Improvisador / Caos,solitario2,30,90,90,68.67,71.89,19.17,100,0,11.3,7.33,34.77,0.07,0.4,8.33,5.6,36.93,Marea ≥14
+explorador,Explorador de Fricción,Improvisador / Caos,2J,10,100,10,55.7,55.7,10.5,46.09,-2.92,12,7.5,8.4,0,0,2.4,1.1,31.3,Sin derrotas
+explorador,Explorador de Fricción,Improvisador / Caos,3J,15,100,0,46.8,46.8,6.27,24.75,-8.17,6.2,7.53,11.47,0,6.47,1.07,1,33.07,Sin derrotas
+explorador,Explorador de Fricción,Improvisador / Caos,4J,20,100,0,44.15,44.15,7.9,23.87,-12.39,3.6,8,12.65,0,6.25,1.35,0.3,32.75,Sin derrotas
+veterano,Veterano Adaptativo,Referencia de control,solitario2,30,80,80,76.3,86.5,20.17,100,0,10.4,6.77,13.03,0,0,9.4,0.43,28.13,≥4 🌊 en 1 distrito
+veterano,Veterano Adaptativo,Referencia de control,2J,10,100,90,63.5,63.5,12.1,53.91,2.92,12,7.2,2,0,0,6.1,0.3,23.2,Sin derrotas
+veterano,Veterano Adaptativo,Referencia de control,3J,15,100,60,62.67,62.67,12.8,47.57,0.46,9.93,6.87,1.13,0,0.47,3.93,0.13,29.2,Sin derrotas
+veterano,Veterano Adaptativo,Referencia de control,4J,20,100,60,65.2,65.2,11.45,37.2,5.33,6.7,7.9,1.35,0,0,4.75,0.3,30.05,Sin derrotas

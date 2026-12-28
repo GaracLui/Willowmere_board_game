@@ -1,0 +1,31 @@
+﻿d8,accion_id,accion,nodo_id,nivel_escala,min_jugadores,activo_1j,activo_2j,activo_3j,activo_4j,activo_5j,etiqueta,distrito_id,gremio_id
+1,recolectar,1. RECOLECTAR,rec-1,1-2J,1,Sí,Sí,Sí,Sí,Sí,,,
+1,recolectar,1. RECOLECTAR,rec-2,1-2J,1,Sí,Sí,Sí,Sí,Sí,,,
+1,recolectar,1. RECOLECTAR,rec-3,2-5J,2,No,Sí,Sí,Sí,Sí,,,
+1,recolectar,1. RECOLECTAR,rec-4,4-5J,4,No,No,No,Sí,Sí,,,
+2,reparar,2. REPARAR,rep-muelle,1-5J,1,Sí,Sí,Sí,Sí,Sí,⚓ Muelle,muelle,
+2,reparar,2. REPARAR,rep-mercado,1-5J,1,Sí,Sí,Sí,Sí,Sí,🏪 Mercado,mercado,
+2,reparar,2. REPARAR,rep-jardines,1-5J,1,Sí,Sí,Sí,Sí,Sí,🌿 Jardines,jardines,
+2,reparar,2. REPARAR,rep-taller,1-5J,1,Sí,Sí,Sí,Sí,Sí,🪚 Taller,taller,
+2,reparar,2. REPARAR,rep-faro,1-5J,1,Sí,Sí,Sí,Sí,Sí,🗼 Faro,faro,
+2,reparar,2. REPARAR,rep-monumento,3-5J,3,No,No,Sí,Sí,Sí,🏛️ Monum.,,
+3,investigar,3. INVESTIGAR,inv-1,1-2J,1,Sí,Sí,Sí,Sí,Sí,,,
+3,investigar,3. INVESTIGAR,inv-2,3-4J,3,No,No,Sí,Sí,Sí,,,
+3,investigar,3. INVESTIGAR,inv-3,5J,5,No,No,No,No,Sí,,,
+4,bombas,4. CASA DE BOMBAS,bom-1,1-2J,1,Sí,Sí,Sí,Sí,Sí,,,
+4,bombas,4. CASA DE BOMBAS,bom-2,3J,3,No,No,Sí,Sí,Sí,,,
+4,bombas,4. CASA DE BOMBAS,bom-3,4-5J,4,No,No,No,Sí,Sí,,,
+5,fortificar,5. FORTIFICAR,for-1,1-2J,1,Sí,Sí,Sí,Sí,Sí,,,
+5,fortificar,5. FORTIFICAR,for-2,3J,3,No,No,Sí,Sí,Sí,,,
+5,fortificar,5. FORTIFICAR,for-3,4-5J,4,No,No,No,Sí,Sí,,,
+6,sede,6. SEDE DEL GREMIO,sed-carpinteros,1-5J,1,Sí,Sí,Sí,Sí,Sí,Carpint.,,carpinteros
+6,sede,6. SEDE DEL GREMIO,sed-canteros,2-5J,2,No,Sí,Sí,Sí,Sí,Canteros,,canteros
+6,sede,6. SEDE DEL GREMIO,sed-fundidores,3-5J,3,No,No,Sí,Sí,Sí,Fundid.,,fundidores
+6,sede,6. SEDE DEL GREMIO,sed-mercaderes,4-5J,4,No,No,No,Sí,Sí,Mercad.,,mercaderes
+6,sede,6. SEDE DEL GREMIO,sed-vigias,5J,5,No,No,No,No,Sí,Vigías,,vigias
+7,comerciar,7. COMERCIAR,com-1,1-2J,1,Sí,Sí,Sí,Sí,Sí,,,
+7,comerciar,7. COMERCIAR,com-2,3-4J,3,No,No,Sí,Sí,Sí,,,
+7,comerciar,7. COMERCIAR,com-3,5J,5,No,No,No,No,Sí,,,
+8,convocar,8. CONVOCAR,con-1,1-2J,1,Sí,Sí,Sí,Sí,Sí,,,
+8,convocar,8. CONVOCAR,con-2,3-4J,3,No,No,Sí,Sí,Sí,,,
+8,convocar,8. CONVOCAR,con-3,5J,5,No,No,No,No,Sí,,,

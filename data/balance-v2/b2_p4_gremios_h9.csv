@@ -1,0 +1,16 @@
+﻿h9_umbral,guild_id,guild_name,solo_partidas,solo_sup_pct,solo_vp_prom,mp_asientos,mp_vp_prom,mp_1ro_pct,rep_final_prom,h9_pct,delta_vp_vs_media
+9,carpinteros,Carpinteros,48,77.1,76.19,72,59.18,43.1,8.72,83.3,3.45
+9,canteros,Canteros,48,68.8,62.31,72,54.72,34.7,8.41,78.3,-1.01
+9,fundidores,Fundidores,48,52.1,58.33,72,56.53,34.7,8.46,75.8,0.8
+9,mercaderes,Mercaderes,48,62.5,58.9,72,53.83,29.2,8.32,76.7,-1.9
+9,vigias,Vigías,48,95.8,86.48,72,54.39,22.2,8.56,85.8,-1.34
+10,carpinteros,Carpinteros,48,72.9,74.42,72,57.56,43.1,9.54,82.5,2.45
+10,canteros,Canteros,48,72.9,65.33,72,54.49,29.2,9.03,70.8,-0.62
+10,fundidores,Fundidores,48,54.2,58.85,72,54.94,34.7,8.99,68.3,-0.17
+10,mercaderes,Mercaderes,48,66.7,61.56,72,53.68,27.8,9.11,73.3,-1.43
+10,vigias,Vigías,48,93.8,82.85,72,54.89,26.4,9.17,75,-0.22
+11,carpinteros,Carpinteros,48,75,75.71,72,55.28,38.9,9.97,71.7,0.19
+11,canteros,Canteros,48,72.9,64.23,72,53.81,31.9,9.59,65.8,-1.28
+11,fundidores,Fundidores,48,62.5,61.56,72,56.65,38.9,9.77,60.8,1.56
+11,mercaderes,Mercaderes,48,66.7,60.46,72,54.24,25,9.83,68.3,-0.85
+11,vigias,Vigías,48,87.5,77.38,72,55.49,26.4,9.98,70,0.4

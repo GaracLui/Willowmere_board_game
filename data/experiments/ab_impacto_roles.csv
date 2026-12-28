@@ -1,0 +1,57 @@
+﻿arm_id,arm_nombre,persona_id,persona_nombre,solo_sup_pct,solo_vp_prom,mp_vp_prom,friccion_prom,delta_friccion_vs_b0_pct,tiempo_turno_est_seg,errores_subopt_prom,h9_pct
+B0_Control,B0 · Control Actual,novato,Novato Familiar,76.7,71.27,57.71,38.75,0,39.7,12.79,68
+B0_Control,B0 · Control Actual,optimizador,Euro-Optimizador,56.7,64.17,73.53,25.17,0,35.5,1.92,89.3
+B0_Control,B0 · Control Actual,altruista,Altruista Comunitario,93.3,76.2,34.2,29.59,0,36.8,2.08,68
+B0_Control,B0 · Control Actual,freerider,Oportunista Free-Rider,20,47.2,70.2,26.13,0,36.5,1.84,85.3
+B0_Control,B0 · Control Actual,coleccionista,Coleccionista 🏛️/📐,63.3,69.83,60,24.41,0,35.4,1.96,93.3
+B0_Control,B0 · Control Actual,acaparador,Acaparador Cauteloso,83.3,72.7,49.69,36.61,0,39.6,1.72,68
+B0_Control,B0 · Control Actual,explorador,Explorador de Fricción,66.7,61.33,46.96,33.76,0,38.2,15.43,98.7
+B0_Control,B0 · Control Actual,veterano,Veterano Adaptativo,80,79.77,62.87,27.67,0,36,2.07,86.7
+B1_P1_Suave,B1 · P1 Suave (+1 VP),novato,Novato Familiar,96.7,87.37,58.27,39.59,2.2,39.8,12.99,66.7
+B1_P1_Suave,B1 · P1 Suave (+1 VP),optimizador,Euro-Optimizador,80,82.27,71.78,27.13,7.8,35.7,2.13,94.7
+B1_P1_Suave,B1 · P1 Suave (+1 VP),altruista,Altruista Comunitario,93.3,77.5,42.4,30.43,2.8,37.3,1.69,77.3
+B1_P1_Suave,B1 · P1 Suave (+1 VP),freerider,Oportunista Free-Rider,66.7,68.27,68.87,27.65,5.8,36.6,1.64,84
+B1_P1_Suave,B1 · P1 Suave (+1 VP),coleccionista,Coleccionista 🏛️/📐,83.3,82.53,64.18,25.17,3.1,35.3,1.91,97.3
+B1_P1_Suave,B1 · P1 Suave (+1 VP),acaparador,Acaparador Cauteloso,100,86.6,56.09,39.73,8.5,39.8,2.13,80
+B1_P1_Suave,B1 · P1 Suave (+1 VP),explorador,Explorador de Fricción,86.7,74.4,47.24,35.12,4,38.4,16.71,100
+B1_P1_Suave,B1 · P1 Suave (+1 VP),veterano,Veterano Adaptativo,96.7,92.13,66.04,29.12,5.2,36.3,1.77,93.3
+B2_P1_Medio,B2 · P1 Medio (+1 VP +1 Rep),novato,Novato Familiar,96.7,86.23,60.31,35.29,-8.9,38.3,12.96,94.7
+B2_P1_Medio,B2 · P1 Medio (+1 VP +1 Rep),optimizador,Euro-Optimizador,93.3,89.87,70.93,25.51,1.4,35,1.97,98.7
+B2_P1_Medio,B2 · P1 Medio (+1 VP +1 Rep),altruista,Altruista Comunitario,100,80.97,45.09,28.51,-3.6,36.4,2.04,100
+B2_P1_Medio,B2 · P1 Medio (+1 VP +1 Rep),freerider,Oportunista Free-Rider,93.3,88.67,69.58,28.8,10.2,36.2,1.92,96
+B2_P1_Medio,B2 · P1 Medio (+1 VP +1 Rep),coleccionista,Coleccionista 🏛️/📐,93.3,87.47,63.96,24.4,0,34.9,1.93,98.7
+B2_P1_Medio,B2 · P1 Medio (+1 VP +1 Rep),acaparador,Acaparador Cauteloso,96.7,84.37,56.09,33.13,-9.5,37.7,2.13,96
+B2_P1_Medio,B2 · P1 Medio (+1 VP +1 Rep),explorador,Explorador de Fricción,100,80.33,48.36,36.05,6.8,38.5,16.23,100
+B2_P1_Medio,B2 · P1 Medio (+1 VP +1 Rep),veterano,Veterano Adaptativo,96.7,88.57,66.87,27.65,-0.1,35.7,2.27,100
+B3_P1_Alto,B3 · P1 Alto (+2 VP +1 Rep),novato,Novato Familiar,100,94.5,64.56,33.76,-12.9,37.7,12.89,90.7
+B3_P1_Alto,B3 · P1 Alto (+2 VP +1 Rep),optimizador,Euro-Optimizador,96.7,98.7,73.98,23.79,-5.5,34.3,2.04,98.7
+B3_P1_Alto,B3 · P1 Alto (+2 VP +1 Rep),altruista,Altruista Comunitario,96.7,87.5,48.87,27.84,-5.9,36.1,2.09,100
+B3_P1_Alto,B3 · P1 Alto (+2 VP +1 Rep),freerider,Oportunista Free-Rider,100,100.9,72.87,26.96,3.2,35.4,2.07,100
+B3_P1_Alto,B3 · P1 Alto (+2 VP +1 Rep),coleccionista,Coleccionista 🏛️/📐,100,98.63,66.78,23.63,-3.2,34.5,2.01,100
+B3_P1_Alto,B3 · P1 Alto (+2 VP +1 Rep),acaparador,Acaparador Cauteloso,93.3,89.67,61.64,31.31,-14.5,37,2.05,96
+B3_P1_Alto,B3 · P1 Alto (+2 VP +1 Rep),explorador,Explorador de Fricción,93.3,84.33,51.62,34.68,2.7,38.3,16.23,100
+B3_P1_Alto,B3 · P1 Alto (+2 VP +1 Rep),veterano,Veterano Adaptativo,90,91.13,70.89,25.32,-8.5,35,1.91,100
+B4_P2_TablaMarea,B4 · P2 Tabla de Marea,novato,Novato Familiar,80,71.9,56.38,27.6,-28.8,29.4,5.16,53.3
+B4_P2_TablaMarea,B4 · P2 Tabla de Marea,optimizador,Euro-Optimizador,63.3,60.57,70.22,18.56,-26.3,27.1,0.87,86.7
+B4_P2_TablaMarea,B4 · P2 Tabla de Marea,altruista,Altruista Comunitario,100,76.87,36.6,17.75,-40,26.6,1.04,86.7
+B4_P2_TablaMarea,B4 · P2 Tabla de Marea,freerider,Oportunista Free-Rider,26.7,40.5,72.78,16.48,-36.9,26.8,0.8,77.3
+B4_P2_TablaMarea,B4 · P2 Tabla de Marea,coleccionista,Coleccionista 🏛️/📐,76.7,74.53,59,16.59,-32,26.6,0.92,92
+B4_P2_TablaMarea,B4 · P2 Tabla de Marea,acaparador,Acaparador Cauteloso,83.3,73.53,48.49,27.6,-24.6,29.7,0.92,66.7
+B4_P2_TablaMarea,B4 · P2 Tabla de Marea,explorador,Explorador de Fricción,83.3,67.03,42.22,18.72,-44.5,27,7.28,96
+B4_P2_TablaMarea,B4 · P2 Tabla de Marea,veterano,Veterano Adaptativo,73.3,74.07,59.8,19.2,-30.6,27.1,0.95,81.3
+B5_P1Medio_P2,B5 · P1 Medio + P2 Tabla,novato,Novato Familiar,96.7,85.17,66.11,28.96,-25.3,29.6,5.6,89.3
+B5_P1Medio_P2,B5 · P1 Medio + P2 Tabla,optimizador,Euro-Optimizador,93.3,88.43,69.91,18.07,-28.2,26.5,1.23,98.7
+B5_P1Medio_P2,B5 · P1 Medio + P2 Tabla,altruista,Altruista Comunitario,96.7,80.93,45.07,17.28,-41.6,26.7,0.97,100
+B5_P1Medio_P2,B5 · P1 Medio + P2 Tabla,freerider,Oportunista Free-Rider,93.3,90.4,74.13,18.55,-29,26.7,1.04,89.3
+B5_P1Medio_P2,B5 · P1 Medio + P2 Tabla,coleccionista,Coleccionista 🏛️/📐,96.7,92.1,67.27,13.55,-44.5,25.3,0.61,100
+B5_P1Medio_P2,B5 · P1 Medio + P2 Tabla,acaparador,Acaparador Cauteloso,100,85,59.69,24.4,-33.4,28.3,0.88,97.3
+B5_P1Medio_P2,B5 · P1 Medio + P2 Tabla,explorador,Explorador de Fricción,93.3,79.53,49.18,20.01,-40.7,27.1,7.48,98.7
+B5_P1Medio_P2,B5 · P1 Medio + P2 Tabla,veterano,Veterano Adaptativo,100,93.13,69.62,15.11,-45.4,25.6,1,100
+B6_P1Alto_P2,B6 · P1 Alto + P2 Tabla,novato,Novato Familiar,100,95.87,71.87,25.79,-33.4,28.6,5.61,88
+B6_P1Alto_P2,B6 · P1 Alto + P2 Tabla,optimizador,Euro-Optimizador,96.7,99.43,71.87,15.35,-39,25.7,0.95,100
+B6_P1Alto_P2,B6 · P1 Alto + P2 Tabla,altruista,Altruista Comunitario,96.7,91.13,50.96,15.09,-49,25.9,0.83,100
+B6_P1Alto_P2,B6 · P1 Alto + P2 Tabla,freerider,Oportunista Free-Rider,96.7,100.83,77.18,18.25,-30.2,26.5,1.12,92
+B6_P1Alto_P2,B6 · P1 Alto + P2 Tabla,coleccionista,Coleccionista 🏛️/📐,96.7,98.4,69.4,12.16,-50.2,24.9,0.91,100
+B6_P1Alto_P2,B6 · P1 Alto + P2 Tabla,acaparador,Acaparador Cauteloso,96.7,92.6,65.09,21.04,-42.5,27.4,0.76,92
+B6_P1Alto_P2,B6 · P1 Alto + P2 Tabla,explorador,Explorador de Fricción,96.7,90.27,53.38,21,-37.8,27.4,7.17,100
+B6_P1Alto_P2,B6 · P1 Alto + P2 Tabla,veterano,Veterano Adaptativo,100,100.9,74.64,14.53,-47.5,25.5,0.92,100

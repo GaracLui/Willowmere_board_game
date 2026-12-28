@@ -1,0 +1,6 @@
+﻿distrito_id,distrito,orilla,cartas,coste_madera,coste_coral,coste_laton,total_vp,bono_def_pasiva,techo_def_sin_mon
+muelle,EL MUELLE LARGO,Norte,10,11,6,7,24,3,16
+mercado,MERCADO DE ZARZAS,Norte,10,9,13,4,26,3,16
+jardines,JARDINES DE SAUCE,Norte,10,10,11,2,23,4,17
+taller,EL TALLER DE LATÓN,Sur,10,6,4,15,25,3,16
+faro,EL FARO DE LA RIBERA,Sur,10,5,6,13,24,4,17

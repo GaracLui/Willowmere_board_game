@@ -1,0 +1,361 @@
+﻿mesa_id,modo,jugadores_mesa,asiento,persona_id,persona_nombre,guild_id,guild_name,resultado_mesa,gano_mesa_vp,causa_derrota,ronda_final,estacion_final,marea_max,inundaciones_mesa,colapsos_mesa,distritos_propios,monumentos_r1_6,monumentos_r7_12,planos_tomados,acciones_defensa_publica,mitigaciones_evento_pagadas,aporte_publico_pct_mesa,vp_final,delta_vp_vs_mesa,brecha_freerider,desvios_d8,turnos_muertos,desperdicio_tope_rec,desperdicio_tope_calidez,conversiones_2a1,conversiones_2a1_omitidas,conflictos_decision,reputacion_final
+M2J-01,2J,2,1,novato,Novato Familiar,carpinteros,Carpinteros,Victoria,No,Ninguna,12,Invierno,11,0,0,6,6,6,6,19,1,76,65,-1,-7.5,0,0,0,0,7,6,32,9
+M2J-01,2J,2,2,optimizador,Euro-Optimizador,canteros,Canteros,Victoria,Sí,Ninguna,12,Invierno,11,0,0,4,6,6,8,6,0,24,67,1,7.5,0,0,0,0,1,0,21,9
+M2J-02,2J,2,1,altruista,Altruista Comunitario,canteros,Canteros,Victoria,No,Ninguna,12,Invierno,11,0,0,1,6,6,1,19,0,73.1,36,-15.5,-21.27,3,0,0,0,8,3,13,9
+M2J-02,2J,2,2,freerider,Oportunista Free-Rider,fundidores,Fundidores,Victoria,Sí,Ninguna,12,Invierno,11,0,0,5,6,6,8,7,0,26.9,67,15.5,21.27,2,0,0,0,4,0,30,9
+M2J-03,2J,2,1,coleccionista,Coleccionista 🏛️/📐,fundidores,Fundidores,Derrota,No,≥7 🌊 totales (grupal),10,Invierno,13,7,0,2,6,6,8,2,0,12.5,57,7.5,16.88,0,0,0,0,1,0,14,9
+M2J-03,2J,2,2,acaparador,Acaparador Cauteloso,mercaderes,Mercaderes,Derrota,No,≥7 🌊 totales (grupal),10,Invierno,13,7,0,0,6,6,2,14,0,87.5,42,-7.5,-16.88,0,0,5,0,0,0,32,9
+M2J-04,2J,2,1,explorador,Explorador de Fricción,mercaderes,Mercaderes,Victoria,No,Ninguna,12,Invierno,10,0,0,1,6,6,8,14,0,73.7,56,-4,-9.93,6,0,0,0,3,0,31,9
+M2J-04,2J,2,2,veterano,Veterano Adaptativo,vigias,Vigías,Victoria,Sí,Ninguna,12,Invierno,10,0,0,5,6,6,8,5,1,26.3,64,4,9.93,0,0,0,0,3,0,26,9
+M2J-05,2J,2,1,novato,Novato Familiar,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,8,0,0,6,6,6,6,14,0,100,65,-7.5,-20,0,0,0,6,2,3,39,9
+M2J-05,2J,2,2,optimizador,Euro-Optimizador,carpinteros,Carpinteros,Victoria,Sí,Ninguna,12,Invierno,8,0,0,9,6,6,8,0,0,0,80,7.5,20,0,0,0,0,3,0,20,9
+M2J-06,2J,2,1,altruista,Altruista Comunitario,carpinteros,Carpinteros,Victoria,No,Ninguna,12,Invierno,10,0,0,1,6,6,2,20,1,71.4,42,-18,-23.35,1,0,0,5,6,0,27,9
+M2J-06,2J,2,2,freerider,Oportunista Free-Rider,canteros,Canteros,Victoria,Sí,Ninguna,12,Invierno,10,0,0,7,6,6,8,8,0,28.6,78,18,23.35,0,0,0,0,1,1,23,9
+M2J-07,2J,2,1,coleccionista,Coleccionista 🏛️/📐,canteros,Canteros,Victoria,No,Ninguna,12,Invierno,11,5,1,2,6,6,8,9,0,34.6,56,-1,2.85,7,0,0,0,4,3,20,9
+M2J-07,2J,2,2,acaparador,Acaparador Cauteloso,fundidores,Fundidores,Victoria,Sí,Ninguna,12,Invierno,11,5,1,2,6,6,8,17,0,65.4,58,1,-2.85,7,0,0,0,2,0,31,9
+M2J-08,2J,2,1,explorador,Explorador de Fricción,fundidores,Fundidores,Victoria,No,Ninguna,12,Invierno,10,0,0,2,6,6,8,10,0,47.6,59,-3,-2.4,8,0,0,0,1,1,29,9
+M2J-08,2J,2,2,veterano,Veterano Adaptativo,mercaderes,Mercaderes,Victoria,Sí,Ninguna,12,Invierno,10,0,0,5,6,6,8,11,0,52.4,65,3,2.4,0,0,0,0,7,0,24,9
+M2J-09,2J,2,1,novato,Novato Familiar,mercaderes,Mercaderes,Victoria,No,Ninguna,12,Invierno,7,4,0,6,6,6,6,15,1,100,66,-5.5,-18,0,0,0,0,3,4,40,9
+M2J-09,2J,2,2,optimizador,Euro-Optimizador,vigias,Vigías,Victoria,Sí,Ninguna,12,Invierno,7,4,0,9,6,6,8,0,0,0,77,5.5,18,0,0,0,0,2,0,21,9
+M2J-10,2J,2,1,altruista,Altruista Comunitario,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,6,0,0,4,6,6,2,9,0,45,48,-16.5,-15.25,0,0,0,6,3,4,28,9
+M2J-10,2J,2,2,freerider,Oportunista Free-Rider,carpinteros,Carpinteros,Victoria,Sí,Ninguna,12,Invierno,6,0,0,10,6,6,8,11,0,55,81,16.5,15.25,0,0,0,0,2,1,24,9
+M2J-11,2J,2,1,coleccionista,Coleccionista 🏛️/📐,carpinteros,Carpinteros,Derrota,No,≥7 🌊 totales (grupal),9,Invierno,13,9,2,3,6,3,8,0,0,0,42,4,16.5,8,0,0,0,1,1,18,9
+M2J-11,2J,2,2,acaparador,Acaparador Cauteloso,canteros,Canteros,Derrota,No,≥7 🌊 totales (grupal),9,Invierno,13,9,2,4,6,3,1,14,0,100,34,-4,-16.5,8,0,0,0,0,0,17,9
+M2J-12,2J,2,1,explorador,Explorador de Fricción,canteros,Canteros,Victoria,No,Ninguna,12,Invierno,13,3,0,2,6,6,8,17,0,54.8,54,-1.5,-2.7,14,0,0,0,0,0,28,9
+M2J-12,2J,2,2,veterano,Veterano Adaptativo,fundidores,Fundidores,Victoria,Sí,Ninguna,12,Invierno,13,3,0,6,6,6,3,14,2,45.2,57,1.5,2.7,7,0,0,0,5,0,20,9
+M2J-13,2J,2,1,novato,Novato Familiar,fundidores,Fundidores,Victoria,No,Ninguna,12,Invierno,10,6,0,0,6,6,6,24,1,92.3,49,-9.5,-20.07,9,0,0,11,2,10,31,9
+M2J-13,2J,2,2,optimizador,Euro-Optimizador,mercaderes,Mercaderes,Victoria,Sí,Ninguna,12,Invierno,10,6,0,6,6,6,8,2,0,7.7,68,9.5,20.07,9,0,0,0,4,0,20,9
+M2J-14,2J,2,1,altruista,Altruista Comunitario,mercaderes,Mercaderes,Victoria,No,Ninguna,12,Invierno,7,2,0,1,6,6,1,17,1,73.9,37,-17.5,-23.48,6,0,0,0,5,0,8,9
+M2J-14,2J,2,2,freerider,Oportunista Free-Rider,vigias,Vigías,Victoria,Sí,Ninguna,12,Invierno,7,2,0,7,6,6,8,6,0,26.1,72,17.5,23.48,7,0,0,0,1,0,26,9
+M2J-15,2J,2,1,coleccionista,Coleccionista 🏛️/📐,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,10,2,0,5,6,6,8,6,0,40,62,-2.5,0,0,0,0,0,5,0,25,9
+M2J-15,2J,2,2,acaparador,Acaparador Cauteloso,carpinteros,Carpinteros,Victoria,Sí,Ninguna,12,Invierno,10,2,0,4,6,6,5,9,0,60,67,2.5,0,0,0,3,1,0,0,37,9
+M2J-16,2J,2,1,explorador,Explorador de Fricción,carpinteros,Carpinteros,Victoria,Sí,Ninguna,12,Invierno,13,2,0,1,6,6,8,7,1,25.9,56,1,7.03,9,0,0,0,2,0,34,9
+M2J-16,2J,2,2,veterano,Veterano Adaptativo,canteros,Canteros,Victoria,No,Ninguna,12,Invierno,13,2,0,3,6,6,6,20,0,74.1,54,-1,-7.02,3,0,0,0,7,2,17,9
+M2J-17,2J,2,1,novato,Novato Familiar,canteros,Canteros,Derrota,No,≥7 🌊 totales (grupal),8,Otoño,11,9,0,1,5,0,6,13,2,92.9,32,-5,-15.73,4,0,0,0,6,7,16,6
+M2J-17,2J,2,2,optimizador,Euro-Optimizador,fundidores,Fundidores,Derrota,No,≥7 🌊 totales (grupal),8,Otoño,11,9,0,2,5,0,7,1,0,7.1,42,5,15.72,4,0,0,0,0,0,13,9
+M2J-18,2J,2,1,altruista,Altruista Comunitario,fundidores,Fundidores,Derrota,No,≥7 🌊 totales (grupal),10,Invierno,10,7,1,1,6,1,1,20,2,95.2,17,-16,-27.3,0,0,0,0,6,2,2,7
+M2J-18,2J,2,2,freerider,Oportunista Free-Rider,mercaderes,Mercaderes,Derrota,No,≥7 🌊 totales (grupal),10,Invierno,10,7,1,4,6,1,8,1,0,4.8,49,16,27.3,0,0,0,0,1,0,26,9
+M2J-19,2J,2,1,coleccionista,Coleccionista 🏛️/📐,mercaderes,Mercaderes,Victoria,Sí,Ninguna,12,Invierno,8,0,0,7,6,6,8,0,0,0,71,2.5,15,1,0,0,0,5,0,26,9
+M2J-19,2J,2,2,acaparador,Acaparador Cauteloso,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,8,0,0,2,6,6,7,15,2,100,66,-2.5,-15,1,0,0,0,0,0,33,9
+M2J-20,2J,2,1,explorador,Explorador de Fricción,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,9,0,0,2,6,6,8,6,0,31.6,53,-7,-2.4,7,0,0,0,1,0,27,9
+M2J-20,2J,2,2,veterano,Veterano Adaptativo,carpinteros,Carpinteros,Victoria,Sí,Ninguna,12,Invierno,9,0,0,6,6,6,8,13,1,68.4,67,7,2.4,0,0,0,0,11,0,23,9
+M2J-21,2J,2,1,novato,Novato Familiar,carpinteros,Carpinteros,Victoria,No,Ninguna,12,Invierno,10,0,0,5,6,6,8,17,1,77.3,67,-3.5,-10.32,0,0,0,4,0,1,42,9
+M2J-21,2J,2,2,optimizador,Euro-Optimizador,canteros,Canteros,Victoria,Sí,Ninguna,12,Invierno,10,0,0,7,6,6,8,5,1,22.7,74,3.5,10.32,0,0,0,0,2,0,23,9
+M2J-22,2J,2,1,altruista,Altruista Comunitario,canteros,Canteros,Victoria,No,Ninguna,12,Invierno,11,0,0,0,6,6,1,21,1,75,33,-17,-23.25,2,0,0,0,11,1,11,9
+M2J-22,2J,2,2,freerider,Oportunista Free-Rider,fundidores,Fundidores,Victoria,Sí,Ninguna,12,Invierno,11,0,0,5,6,6,8,7,0,25,67,17,23.25,2,0,0,0,2,0,27,9
+M2J-23,2J,2,1,coleccionista,Coleccionista 🏛️/📐,fundidores,Fundidores,Victoria,Sí,Ninguna,12,Invierno,11,2,0,5,6,6,8,2,0,10,66,5.5,15.5,4,0,0,0,6,0,23,9
+M2J-23,2J,2,2,acaparador,Acaparador Cauteloso,mercaderes,Mercaderes,Victoria,No,Ninguna,12,Invierno,11,2,0,1,6,6,5,18,1,90,55,-5.5,-15.5,4,0,0,4,0,0,34,9
+M2J-24,2J,2,1,explorador,Explorador de Fricción,mercaderes,Mercaderes,Victoria,No,Ninguna,12,Invierno,7,0,0,3,6,6,6,5,1,27.8,56,-4.5,1.05,7,0,0,0,6,3,32,9
+M2J-24,2J,2,2,veterano,Veterano Adaptativo,vigias,Vigías,Victoria,Sí,Ninguna,12,Invierno,7,0,0,6,6,6,8,13,0,72.2,65,4.5,-1.05,0,0,0,0,5,0,20,9
+M2J-25,2J,2,1,novato,Novato Familiar,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,10,0,0,3,6,6,6,18,0,100,53,-9.5,-22,0,0,0,0,6,4,31,9
+M2J-25,2J,2,2,optimizador,Euro-Optimizador,carpinteros,Carpinteros,Victoria,Sí,Ninguna,12,Invierno,10,0,0,7,6,6,8,0,0,0,72,9.5,22,0,0,0,0,2,0,19,9
+M2J-26,2J,2,1,altruista,Altruista Comunitario,carpinteros,Carpinteros,Victoria,No,Ninguna,12,Invierno,11,1,0,3,6,6,3,18,2,69.2,49,-14.5,-19.3,6,0,0,0,4,0,20,9
+M2J-26,2J,2,2,freerider,Oportunista Free-Rider,canteros,Canteros,Victoria,Sí,Ninguna,12,Invierno,11,1,0,8,6,6,8,8,1,30.8,78,14.5,19.3,5,0,0,0,3,0,28,9
+M2J-27,2J,2,1,coleccionista,Coleccionista 🏛️/📐,canteros,Canteros,Derrota,No,≥7 🌊 totales (grupal),4,Verano,9,7,0,0,3,0,5,1,0,20,21,0.5,8,0,0,0,0,0,0,5,6
+M2J-27,2J,2,2,acaparador,Acaparador Cauteloso,fundidores,Fundidores,Derrota,No,≥7 🌊 totales (grupal),4,Verano,9,7,0,2,3,0,2,4,1,80,20,-0.5,-8,0,0,0,0,0,0,7,4
+M2J-28,2J,2,1,explorador,Explorador de Fricción,fundidores,Fundidores,Victoria,No,Ninguna,12,Invierno,11,0,0,3,6,6,8,13,0,65,60,-4,-7.75,6,0,0,0,3,1,26,9
+M2J-28,2J,2,2,veterano,Veterano Adaptativo,mercaderes,Mercaderes,Victoria,Sí,Ninguna,12,Invierno,11,0,0,6,6,6,8,7,0,35,68,4,7.75,0,0,0,0,6,1,28,9
+M2J-29,2J,2,1,novato,Novato Familiar,mercaderes,Mercaderes,Victoria,No,Ninguna,12,Invierno,9,0,0,6,6,6,6,13,0,100,65,-4.5,-17,0,0,0,7,0,2,37,9
+M2J-29,2J,2,2,optimizador,Euro-Optimizador,vigias,Vigías,Victoria,Sí,Ninguna,12,Invierno,9,0,0,7,6,6,8,0,0,0,74,4.5,17,0,0,0,0,1,0,19,9
+M2J-30,2J,2,1,altruista,Altruista Comunitario,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,7,0,0,3,6,6,4,9,1,42.9,52,-15,-13.22,3,0,0,7,3,0,30,9
+M2J-30,2J,2,2,freerider,Oportunista Free-Rider,carpinteros,Carpinteros,Victoria,Sí,Ninguna,12,Invierno,7,0,0,11,6,6,8,12,0,57.1,82,15,13.22,3,0,0,0,0,0,21,9
+M2J-31,2J,2,1,coleccionista,Coleccionista 🏛️/📐,carpinteros,Carpinteros,Victoria,Sí,Ninguna,12,Invierno,11,1,0,7,6,6,8,1,0,5.6,73,6.5,17.6,0,0,0,0,3,0,29,9
+M2J-31,2J,2,2,acaparador,Acaparador Cauteloso,canteros,Canteros,Victoria,No,Ninguna,12,Invierno,11,1,0,4,6,6,2,17,1,94.4,60,-6.5,-17.6,1,0,0,3,0,0,38,9
+M2J-32,2J,2,1,explorador,Explorador de Fricción,canteros,Canteros,Victoria,No,Ninguna,12,Invierno,12,0,0,1,6,6,7,18,0,60,52,-7,-9.5,7,0,0,0,3,4,35,9
+M2J-32,2J,2,2,veterano,Veterano Adaptativo,fundidores,Fundidores,Victoria,Sí,Ninguna,12,Invierno,12,0,0,4,6,6,8,12,0,40,66,7,9.5,2,0,0,0,4,0,24,9
+M2J-33,2J,2,1,novato,Novato Familiar,fundidores,Fundidores,Victoria,No,Ninguna,12,Invierno,12,0,0,5,6,6,7,16,0,94.1,67,-4,-15.02,1,0,0,0,2,2,41,9
+M2J-33,2J,2,2,optimizador,Euro-Optimizador,mercaderes,Mercaderes,Victoria,Sí,Ninguna,12,Invierno,12,0,0,7,6,6,8,1,1,5.9,75,4,15.03,1,0,0,0,2,0,20,9
+M2J-34,2J,2,1,altruista,Altruista Comunitario,mercaderes,Mercaderes,Victoria,No,Ninguna,12,Invierno,9,0,0,2,6,6,1,13,4,56.5,41,-16.5,-18.13,1,0,0,0,7,2,18,9
+M2J-34,2J,2,2,freerider,Oportunista Free-Rider,vigias,Vigías,Victoria,Sí,Ninguna,12,Invierno,9,0,0,8,6,6,8,10,0,43.5,74,16.5,18.13,1,0,0,0,3,0,17,9
+M2J-35,2J,2,1,coleccionista,Coleccionista 🏛️/📐,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,12,0,0,6,6,6,8,3,0,21.4,67,-2.5,4.65,1,0,0,0,3,0,26,9
+M2J-35,2J,2,2,acaparador,Acaparador Cauteloso,carpinteros,Carpinteros,Victoria,Sí,Ninguna,12,Invierno,12,0,0,5,6,6,5,11,1,78.6,72,2.5,-4.65,2,0,2,0,0,0,34,9
+M2J-36,2J,2,1,explorador,Explorador de Fricción,carpinteros,Carpinteros,Victoria,No,Ninguna,12,Invierno,10,0,0,3,6,6,8,2,1,9.5,58,-1.5,8.63,9,0,0,0,1,0,41,9
+M2J-36,2J,2,2,veterano,Veterano Adaptativo,canteros,Canteros,Victoria,Sí,Ninguna,12,Invierno,10,0,0,3,6,6,8,19,1,90.5,61,1.5,-8.63,4,0,0,0,7,0,22,9
+M2J-37,2J,2,1,novato,Novato Familiar,canteros,Canteros,Victoria,No,Ninguna,12,Invierno,11,1,0,4,6,4,8,18,0,94.7,60,-4,-15.18,4,0,0,11,0,1,41,9
+M2J-37,2J,2,2,optimizador,Euro-Optimizador,fundidores,Fundidores,Victoria,Sí,Ninguna,12,Invierno,11,1,0,7,6,4,8,1,0,5.3,68,4,15.18,4,0,0,0,2,1,27,9
+M2J-38,2J,2,1,altruista,Altruista Comunitario,fundidores,Fundidores,Derrota,No,≥7 🌊 totales (grupal),4,Verano,9,10,1,1,3,0,2,5,1,62.5,10,-3.5,-6.63,3,0,0,0,2,0,6,4
+M2J-38,2J,2,2,freerider,Oportunista Free-Rider,mercaderes,Mercaderes,Derrota,No,≥7 🌊 totales (grupal),4,Verano,9,10,1,1,3,0,5,3,0,37.5,17,3.5,6.63,3,0,0,0,0,0,4,4
+M2J-39,2J,2,1,coleccionista,Coleccionista 🏛️/📐,mercaderes,Mercaderes,Victoria,Sí,Ninguna,12,Invierno,8,2,0,5,6,6,8,0,0,0,66,1.5,14,2,0,0,6,2,0,25,9
+M2J-39,2J,2,2,acaparador,Acaparador Cauteloso,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,8,2,0,4,6,6,4,14,0,100,63,-1.5,-14,3,0,0,0,1,0,31,9
+M2J-40,2J,2,1,explorador,Explorador de Fricción,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,8,3,0,2,6,6,6,13,0,65,53,-7.5,-11.25,11,0,0,0,4,2,30,9
+M2J-40,2J,2,2,veterano,Veterano Adaptativo,carpinteros,Carpinteros,Victoria,Sí,Ninguna,12,Invierno,8,3,0,6,6,6,7,7,2,35,68,7.5,11.25,4,0,0,0,6,0,28,9
+M3J-01,3J,3,1,novato,Novato Familiar,carpinteros,Carpinteros,Victoria,No,Ninguna,12,Invierno,10,0,0,6,3,3,8,7,0,15.9,57,0.33,4.69,0,0,0,18,3,0,43,9
+M3J-01,3J,3,2,optimizador,Euro-Optimizador,canteros,Canteros,Victoria,Sí,Ninguna,12,Invierno,10,0,0,9,4,4,8,10,0,22.7,72,15.33,17.99,0,0,0,0,0,0,24,9
+M3J-01,3J,3,3,altruista,Altruista Comunitario,fundidores,Fundidores,Victoria,No,Ninguna,12,Invierno,10,0,0,0,5,5,4,27,1,61.4,41,-15.67,-22.69,1,0,0,0,8,1,28,9
+M3J-02,3J,3,1,freerider,Oportunista Free-Rider,canteros,Canteros,Victoria,Sí,Ninguna,12,Invierno,10,0,0,8,3,5,8,8,0,30.8,69,11,11.63,5,0,0,0,4,0,33,9
+M3J-02,3J,3,2,coleccionista,Coleccionista 🏛️/📐,fundidores,Fundidores,Victoria,No,Ninguna,12,Invierno,10,0,0,4,5,5,8,5,0,19.2,61,3,6.53,5,0,0,6,2,2,29,9
+M3J-02,3J,3,3,acaparador,Acaparador Cauteloso,mercaderes,Mercaderes,Victoria,No,Ninguna,12,Invierno,10,0,0,2,4,2,5,13,2,50,44,-14,-18.17,7,0,19,5,2,1,37,8
+M3J-03,3J,3,1,explorador,Explorador de Fricción,fundidores,Fundidores,Victoria,No,Ninguna,12,Invierno,8,0,0,3,4,3,8,7,0,35,51,-8.67,-9.09,12,0,4,0,0,0,33,9
+M3J-03,3J,3,2,veterano,Veterano Adaptativo,mercaderes,Mercaderes,Victoria,Sí,Ninguna,12,Invierno,8,0,0,5,6,6,8,4,0,20,69,9.33,12.66,0,0,0,0,5,0,31,9
+M3J-03,3J,3,3,novato,Novato Familiar,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,8,0,0,9,2,3,6,9,0,45,59,-0.67,-3.59,0,0,0,14,3,0,39,9
+M3J-04,3J,3,1,optimizador,Euro-Optimizador,mercaderes,Mercaderes,Victoria,Sí,Ninguna,12,Invierno,8,0,0,10,4,4,8,3,0,7.7,73,18,24.41,0,0,0,0,6,0,31,9
+M3J-04,3J,3,2,altruista,Altruista Comunitario,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,8,0,0,1,4,4,1,31,2,79.5,28,-27,-38.54,0,0,0,8,6,2,31,8
+M3J-04,3J,3,3,freerider,Oportunista Free-Rider,carpinteros,Carpinteros,Victoria,No,Ninguna,12,Invierno,8,0,0,8,4,4,8,5,0,12.8,64,9,14.13,0,0,10,0,2,0,32,9
+M3J-05,3J,3,1,coleccionista,Coleccionista 🏛️/📐,vigias,Vigías,Victoria,Sí,Ninguna,12,Invierno,7,3,0,8,6,4,8,3,0,11.1,66,11.67,17.23,0,0,0,1,4,1,27,9
+M3J-05,3J,3,2,acaparador,Acaparador Cauteloso,carpinteros,Carpinteros,Victoria,No,Ninguna,12,Invierno,7,3,0,6,3,4,3,8,0,29.6,51,-3.33,-2.4,0,0,27,7,0,0,41,8
+M3J-05,3J,3,3,explorador,Explorador de Fricción,canteros,Canteros,Victoria,No,Ninguna,12,Invierno,7,3,0,3,3,4,6,16,0,59.3,46,-8.33,-14.82,6,0,0,8,0,2,31,9
+M3J-06,3J,3,1,veterano,Veterano Adaptativo,carpinteros,Carpinteros,Victoria,No,Ninguna,12,Invierno,10,0,0,4,6,4,6,12,0,42.9,59,-1.67,-4.06,0,0,7,0,3,0,29,9
+M3J-06,3J,3,2,novato,Novato Familiar,canteros,Canteros,Victoria,No,Ninguna,12,Invierno,10,0,0,6,0,3,6,12,1,42.9,44,-16.67,-19.06,0,0,0,30,1,2,41,6
+M3J-06,3J,3,3,optimizador,Euro-Optimizador,fundidores,Fundidores,Victoria,Sí,Ninguna,12,Invierno,10,0,0,9,6,5,8,4,0,14.3,79,18.33,23.09,0,0,0,0,2,0,22,9
+M3J-07,3J,3,1,altruista,Altruista Comunitario,canteros,Canteros,Victoria,No,Ninguna,12,Invierno,12,3,0,2,1,4,1,26,2,72.2,25,-26.67,-36.39,6,0,0,0,6,1,16,6
+M3J-07,3J,3,2,freerider,Oportunista Free-Rider,fundidores,Fundidores,Victoria,Sí,Ninguna,12,Invierno,12,3,0,9,5,4,8,7,0,19.4,72,20.33,23.81,4,0,0,0,2,0,30,9
+M3J-07,3J,3,3,coleccionista,Coleccionista 🏛️/📐,mercaderes,Mercaderes,Victoria,No,Ninguna,12,Invierno,12,3,0,2,6,4,8,3,0,8.3,58,6.33,12.59,5,0,0,13,3,1,29,9
+M3J-08,3J,3,1,acaparador,Acaparador Cauteloso,fundidores,Fundidores,Victoria,No,Ninguna,12,Invierno,7,0,0,3,5,5,3,7,0,41.2,57,1.33,-0.64,0,0,8,9,0,0,42,9
+M3J-08,3J,3,2,explorador,Explorador de Fricción,mercaderes,Mercaderes,Victoria,No,Ninguna,12,Invierno,7,0,0,5,3,3,6,4,0,23.5,49,-6.67,-4.21,12,0,0,7,5,0,34,9
+M3J-08,3J,3,3,veterano,Veterano Adaptativo,vigias,Vigías,Victoria,Sí,Ninguna,12,Invierno,7,0,0,5,4,4,8,6,0,35.3,61,5.33,4.84,0,0,0,0,2,0,26,9
+M3J-09,3J,3,1,novato,Novato Familiar,mercaderes,Mercaderes,Victoria,No,Ninguna,12,Invierno,10,0,0,7,2,3,8,4,1,12.1,57,-0.33,4.98,1,0,0,22,1,5,33,9
+M3J-09,3J,3,2,optimizador,Euro-Optimizador,vigias,Vigías,Victoria,Sí,Ninguna,12,Invierno,10,0,0,9,5,5,8,4,0,12.1,75,17.67,22.98,0,0,0,0,2,0,21,9
+M3J-09,3J,3,3,altruista,Altruista Comunitario,carpinteros,Carpinteros,Victoria,No,Ninguna,12,Invierno,10,0,0,3,5,4,1,25,0,75.8,40,-17.33,-27.95,0,0,0,2,5,1,29,9
+M3J-10,3J,3,1,freerider,Oportunista Free-Rider,vigias,Vigías,Victoria,Sí,Ninguna,12,Invierno,9,2,0,9,5,3,8,4,0,22.2,72,9.33,12.11,2,0,0,0,6,0,27,9
+M3J-10,3J,3,2,coleccionista,Coleccionista 🏛️/📐,carpinteros,Carpinteros,Victoria,No,Ninguna,12,Invierno,9,2,0,6,6,6,8,4,0,22.2,70,7.33,10.11,2,0,3,0,3,0,29,9
+M3J-10,3J,3,3,acaparador,Acaparador Cauteloso,canteros,Canteros,Victoria,No,Ninguna,12,Invierno,9,2,0,6,1,3,3,10,0,55.6,46,-16.67,-22.24,2,0,18,6,0,0,38,7
+M3J-11,3J,3,1,explorador,Explorador de Fricción,carpinteros,Carpinteros,Victoria,No,Ninguna,12,Invierno,11,0,0,4,4,4,8,4,0,16,55,-5.33,-1,10,0,6,0,0,0,33,9
+M3J-11,3J,3,2,veterano,Veterano Adaptativo,canteros,Canteros,Victoria,Sí,Ninguna,12,Invierno,11,0,0,5,6,6,7,14,0,56,67,6.67,1,0,0,0,0,3,0,29,9
+M3J-11,3J,3,3,novato,Novato Familiar,fundidores,Fundidores,Victoria,No,Ninguna,12,Invierno,11,0,0,10,2,2,8,7,0,28,59,-1.33,0,1,0,0,20,5,3,37,6
+M3J-12,3J,3,1,optimizador,Euro-Optimizador,canteros,Canteros,Victoria,No,Ninguna,12,Invierno,11,0,0,7,5,4,8,11,0,27.5,67,9.33,10.79,0,0,0,0,1,0,25,9
+M3J-12,3J,3,2,altruista,Altruista Comunitario,fundidores,Fundidores,Victoria,No,Ninguna,12,Invierno,11,0,0,1,4,4,1,24,1,60,33,-24.67,-31.34,0,0,0,2,6,0,22,9
+M3J-12,3J,3,3,freerider,Oportunista Free-Rider,mercaderes,Mercaderes,Victoria,Sí,Ninguna,12,Invierno,11,0,0,9,3,4,8,5,0,12.5,73,15.33,20.54,0,0,0,0,6,0,30,9
+M3J-13,3J,3,1,coleccionista,Coleccionista 🏛️/📐,fundidores,Fundidores,Victoria,Sí,Ninguna,12,Invierno,12,0,0,8,5,5,8,3,1,17.6,70,12.67,16.6,0,0,0,0,7,4,21,9
+M3J-13,3J,3,2,acaparador,Acaparador Cauteloso,mercaderes,Mercaderes,Victoria,No,Ninguna,12,Invierno,12,0,0,5,4,5,4,11,0,64.7,58,0.67,-7.17,0,0,0,11,0,3,26,9
+M3J-13,3J,3,3,explorador,Explorador de Fricción,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,12,0,0,2,3,2,8,3,1,17.6,44,-13.33,-9.4,10,0,0,2,1,3,35,9
+M3J-14,3J,3,1,veterano,Veterano Adaptativo,mercaderes,Mercaderes,Victoria,No,Ninguna,12,Invierno,7,1,0,4,5,5,4,21,1,70,53,-7.33,-16.5,4,0,0,0,6,0,27,9
+M3J-14,3J,3,2,novato,Novato Familiar,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,7,1,0,7,1,2,7,8,0,26.7,51,-9.33,-7.67,3,0,0,26,0,2,42,6
+M3J-14,3J,3,3,optimizador,Euro-Optimizador,carpinteros,Carpinteros,Victoria,Sí,Ninguna,12,Invierno,7,1,0,10,6,5,8,1,0,3.3,77,16.67,24.18,4,0,0,1,0,0,28,9
+M3J-15,3J,3,1,altruista,Altruista Comunitario,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,6,0,0,3,5,4,2,26,1,68.4,38,-22.67,-31.44,1,0,0,7,6,0,32,9
+M3J-15,3J,3,2,freerider,Oportunista Free-Rider,carpinteros,Carpinteros,Victoria,Sí,Ninguna,12,Invierno,6,0,0,16,1,3,8,2,0,5.3,82,21.33,28.34,0,0,0,0,0,0,36,9
+M3J-15,3J,3,3,coleccionista,Coleccionista 🏛️/📐,canteros,Canteros,Victoria,No,Ninguna,12,Invierno,6,0,0,3,6,5,8,10,0,26.3,62,1.33,3.09,1,0,0,7,4,1,28,9
+M3J-16,3J,3,1,acaparador,Acaparador Cauteloso,carpinteros,Carpinteros,Victoria,No,Ninguna,12,Invierno,11,0,0,3,3,4,2,10,0,24.4,47,-1,1.23,0,0,34,6,0,0,37,9
+M3J-16,3J,3,2,explorador,Explorador de Fricción,canteros,Canteros,Victoria,No,Ninguna,12,Invierno,11,0,0,1,6,3,7,13,0,31.7,47,-1,-0.59,10,0,0,0,1,1,39,9
+M3J-16,3J,3,3,veterano,Veterano Adaptativo,fundidores,Fundidores,Victoria,Sí,Ninguna,12,Invierno,11,0,0,1,3,5,8,18,1,43.9,50,2,-0.64,0,0,0,0,4,0,26,9
+M3J-17,3J,3,1,novato,Novato Familiar,canteros,Canteros,Victoria,No,Ninguna,12,Invierno,13,1,0,7,4,2,8,12,1,30,61,4.67,5.5,4,0,0,11,4,0,40,9
+M3J-17,3J,3,2,optimizador,Euro-Optimizador,fundidores,Fundidores,Victoria,Sí,Ninguna,12,Invierno,13,1,0,10,4,5,8,2,0,5,76,19.67,26.75,4,0,0,0,4,0,29,9
+M3J-17,3J,3,3,altruista,Altruista Comunitario,mercaderes,Mercaderes,Victoria,No,Ninguna,12,Invierno,13,1,0,0,4,5,1,26,2,65,32,-24.33,-32.25,4,0,0,4,4,2,30,9
+M3J-18,3J,3,1,freerider,Oportunista Free-Rider,fundidores,Fundidores,Victoria,Sí,Ninguna,12,Invierno,11,0,0,13,2,3,8,3,0,21.4,71,7.33,10.31,0,0,0,0,7,1,28,9
+M3J-18,3J,3,2,coleccionista,Coleccionista 🏛️/📐,mercaderes,Mercaderes,Victoria,No,Ninguna,12,Invierno,11,0,0,4,6,5,8,3,0,21.4,62,-1.67,1.31,0,0,0,3,5,0,27,9
+M3J-18,3J,3,3,acaparador,Acaparador Cauteloso,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,11,0,0,4,4,4,5,8,0,57.1,58,-5.67,-11.61,0,0,9,0,0,1,36,9
+M3J-19,3J,3,1,explorador,Explorador de Fricción,mercaderes,Mercaderes,Victoria,No,Ninguna,12,Invierno,9,0,0,2,4,2,8,3,0,15,48,-11.33,-6.75,13,0,0,15,2,6,30,9
+M3J-19,3J,3,2,veterano,Veterano Adaptativo,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,9,0,0,6,5,5,4,9,1,45,61,1.67,-1.25,0,0,0,0,3,0,27,9
+M3J-19,3J,3,3,novato,Novato Familiar,carpinteros,Carpinteros,Victoria,Sí,Ninguna,12,Invierno,9,0,0,10,3,5,5,8,1,40,69,9.67,8,0,0,0,15,2,1,36,9
+M3J-20,3J,3,1,optimizador,Euro-Optimizador,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,10,0,0,11,3,4,8,4,0,9.8,71,11.33,17.21,0,0,0,0,3,0,30,9
+M3J-20,3J,3,2,altruista,Altruista Comunitario,carpinteros,Carpinteros,Victoria,No,Ninguna,12,Invierno,10,0,0,2,5,4,1,25,2,61,35,-24.67,-31.59,0,0,0,6,8,0,34,9
+M3J-20,3J,3,3,freerider,Oportunista Free-Rider,canteros,Canteros,Victoria,Sí,Ninguna,12,Invierno,10,0,0,11,4,4,8,12,0,29.3,73,13.33,14.34,0,0,0,0,2,0,26,9
+M3J-21,3J,3,1,coleccionista,Coleccionista 🏛️/📐,carpinteros,Carpinteros,Victoria,Sí,Ninguna,12,Invierno,11,0,0,5,5,6,8,4,0,22.2,68,6,8.78,0,0,0,2,2,1,24,9
+M3J-21,3J,3,2,acaparador,Acaparador Cauteloso,canteros,Canteros,Victoria,Sí,Ninguna,12,Invierno,11,0,0,6,4,5,5,10,1,55.6,68,6,0.43,0,0,4,0,0,0,36,9
+M3J-21,3J,3,3,explorador,Explorador de Fricción,fundidores,Fundidores,Victoria,No,Ninguna,12,Invierno,11,0,0,4,3,1,8,4,0,22.2,50,-12,-9.22,14,0,3,8,1,0,25,9
+M3J-22,3J,3,1,veterano,Veterano Adaptativo,canteros,Canteros,Victoria,No,Ninguna,12,Invierno,10,1,0,3,5,5,6,25,3,62.5,54,-6.67,-13.96,7,0,0,0,3,1,28,9
+M3J-22,3J,3,2,novato,Novato Familiar,fundidores,Fundidores,Victoria,No,Ninguna,12,Invierno,10,1,0,6,1,2,8,11,1,27.5,50,-10.67,-9.21,7,0,0,24,2,2,38,8
+M3J-22,3J,3,3,optimizador,Euro-Optimizador,mercaderes,Mercaderes,Victoria,Sí,Ninguna,12,Invierno,10,1,0,9,6,5,8,4,0,10,78,17.33,23.16,7,0,0,0,5,0,29,9
+M3J-23,3J,3,1,altruista,Altruista Comunitario,fundidores,Fundidores,Victoria,No,Ninguna,12,Invierno,4,0,0,2,4,4,5,22,1,78.6,46,-14.33,-25.65,0,0,0,5,7,2,31,9
+M3J-23,3J,3,2,freerider,Oportunista Free-Rider,mercaderes,Mercaderes,Victoria,Sí,Ninguna,12,Invierno,4,0,0,14,2,3,8,4,0,14.3,72,11.67,16.43,0,0,0,0,7,1,28,7
+M3J-23,3J,3,3,coleccionista,Coleccionista 🏛️/📐,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,4,0,0,5,6,5,8,2,0,7.1,63,2.67,9.23,0,0,0,0,4,0,28,9
+M3J-24,3J,3,1,acaparador,Acaparador Cauteloso,mercaderes,Mercaderes,Victoria,No,Ninguna,12,Invierno,9,2,0,3,4,6,3,10,0,55.6,55,-2,-7.57,3,0,7,13,0,1,33,9
+M3J-24,3J,3,2,explorador,Explorador de Fricción,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,9,2,0,2,3,1,8,1,0,5.6,41,-16,-9.07,16,0,0,0,0,0,38,9
+M3J-24,3J,3,3,veterano,Veterano Adaptativo,carpinteros,Carpinteros,Victoria,Sí,Ninguna,12,Invierno,9,2,0,8,5,5,8,7,1,38.9,75,18,16.61,3,0,0,0,9,0,34,9
+M3J-25,3J,3,1,novato,Novato Familiar,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,5,0,0,8,2,2,8,5,0,15.2,54,-2,2.53,0,0,0,32,0,0,43,6
+M3J-25,3J,3,2,optimizador,Euro-Optimizador,carpinteros,Carpinteros,Victoria,Sí,Ninguna,12,Invierno,5,0,0,11,5,5,8,7,0,21.2,81,25,28.03,0,0,0,0,1,0,23,9
+M3J-25,3J,3,3,altruista,Altruista Comunitario,canteros,Canteros,Victoria,No,Ninguna,12,Invierno,5,0,0,0,5,5,1,21,2,63.6,33,-23,-30.57,0,0,0,0,5,0,26,9
+M3J-26,3J,3,1,freerider,Oportunista Free-Rider,carpinteros,Carpinteros,Victoria,Sí,Ninguna,12,Invierno,12,5,0,9,4,2,8,5,0,15.6,67,7.67,12.1,6,0,4,3,1,1,35,9
+M3J-26,3J,3,2,coleccionista,Coleccionista 🏛️/📐,canteros,Canteros,Victoria,No,Ninguna,12,Invierno,12,5,0,3,6,6,8,10,1,31.3,62,2.67,3.18,7,0,0,3,5,0,29,9
+M3J-26,3J,3,3,acaparador,Acaparador Cauteloso,fundidores,Fundidores,Victoria,No,Ninguna,12,Invierno,12,5,0,3,2,4,5,17,1,53.1,49,-10.33,-15.27,8,0,1,8,0,0,39,8
+M3J-27,3J,3,1,explorador,Explorador de Fricción,canteros,Canteros,Victoria,No,Ninguna,12,Invierno,10,0,0,2,4,4,8,18,0,45,49,-8.67,-11.59,10,0,0,0,0,0,36,9
+M3J-27,3J,3,2,veterano,Veterano Adaptativo,fundidores,Fundidores,Victoria,Sí,Ninguna,12,Invierno,10,0,0,5,6,4,8,10,1,25,69,11.33,13.41,0,0,0,0,2,0,32,9
+M3J-27,3J,3,3,novato,Novato Familiar,mercaderes,Mercaderes,Victoria,No,Ninguna,12,Invierno,10,0,0,6,2,4,8,12,0,30,55,-2.67,-1.84,0,0,0,15,5,2,40,7
+M3J-28,3J,3,1,optimizador,Euro-Optimizador,fundidores,Fundidores,Victoria,Sí,Ninguna,12,Invierno,13,0,0,12,3,4,8,1,0,3.4,74,13,20.48,0,0,0,0,7,0,31,9
+M3J-28,3J,3,2,altruista,Altruista Comunitario,mercaderes,Mercaderes,Victoria,No,Ninguna,12,Invierno,13,0,0,2,5,5,1,22,1,75.9,38,-23,-33.64,0,0,0,0,10,2,29,9
+M3J-28,3J,3,3,freerider,Oportunista Free-Rider,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,13,0,0,11,4,3,8,6,0,20.7,71,10,13.16,0,0,0,0,6,0,28,9
+M3J-29,3J,3,1,coleccionista,Coleccionista 🏛️/📐,mercaderes,Mercaderes,Victoria,Sí,Ninguna,12,Invierno,5,0,0,8,6,4,8,3,0,20,68,8.67,12,0,0,0,0,7,3,24,9
+M3J-29,3J,3,2,acaparador,Acaparador Cauteloso,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,5,0,0,7,4,5,6,7,1,46.7,67,7.67,4.33,0,0,0,4,0,0,39,9
+M3J-29,3J,3,3,explorador,Explorador de Fricción,carpinteros,Carpinteros,Victoria,No,Ninguna,12,Invierno,5,0,0,1,2,3,8,5,0,33.3,43,-16.33,-16.32,9,0,14,5,0,0,31,9
+M3J-30,3J,3,1,veterano,Veterano Adaptativo,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,8,0,0,3,5,4,8,17,1,58.6,55,-9.33,-15.65,2,0,0,0,2,0,30,9
+M3J-30,3J,3,2,novato,Novato Familiar,carpinteros,Carpinteros,Victoria,No,Ninguna,12,Invierno,8,0,0,10,2,3,7,7,1,24.1,64,-0.33,1.98,1,0,0,24,2,0,44,9
+M3J-30,3J,3,3,optimizador,Euro-Optimizador,canteros,Canteros,Victoria,Sí,Ninguna,12,Invierno,8,0,0,9,5,5,8,5,0,17.2,74,9.67,13.7,2,0,0,0,1,2,25,9
+M3J-31,3J,3,1,altruista,Altruista Comunitario,carpinteros,Carpinteros,Victoria,No,Ninguna,12,Invierno,12,0,0,1,3,5,2,32,2,76.2,33,-24.67,-35.39,1,0,0,2,7,1,28,8
+M3J-31,3J,3,2,freerider,Oportunista Free-Rider,canteros,Canteros,Victoria,Sí,Ninguna,12,Invierno,12,0,0,12,4,2,8,9,0,21.4,76,18.33,21.31,1,0,0,0,6,0,30,9
+M3J-31,3J,3,3,coleccionista,Coleccionista 🏛️/📐,fundidores,Fundidores,Victoria,No,Ninguna,12,Invierno,12,0,0,5,5,5,8,1,0,2.4,64,6.33,14.06,1,0,0,4,4,3,23,9
+M3J-32,3J,3,1,acaparador,Acaparador Cauteloso,canteros,Canteros,Victoria,No,Ninguna,12,Invierno,13,0,0,5,5,2,3,11,0,42.3,57,-1.67,-3.91,0,0,15,10,0,0,42,9
+M3J-32,3J,3,2,explorador,Explorador de Fricción,fundidores,Fundidores,Victoria,No,Ninguna,12,Invierno,13,0,0,2,3,5,8,5,1,19.2,50,-8.67,-5.14,10,0,0,0,2,1,33,9
+M3J-32,3J,3,3,veterano,Veterano Adaptativo,mercaderes,Mercaderes,Victoria,Sí,Ninguna,12,Invierno,13,0,0,8,4,5,8,10,1,38.5,69,10.33,9.04,0,0,0,0,5,0,30,9
+M3J-33,3J,3,1,novato,Novato Familiar,fundidores,Fundidores,Victoria,No,Ninguna,12,Invierno,8,0,0,9,3,2,8,5,1,17.2,64,4.67,8.7,0,0,0,20,3,0,38,9
+M3J-33,3J,3,2,optimizador,Euro-Optimizador,mercaderes,Mercaderes,Victoria,Sí,Ninguna,12,Invierno,8,0,0,10,3,5,8,2,0,6.9,77,17.67,24.28,0,0,0,0,3,0,29,9
+M3J-33,3J,3,3,altruista,Altruista Comunitario,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,8,0,0,0,6,5,2,22,0,75.9,37,-22.33,-32.97,0,0,0,4,5,0,31,9
+M3J-34,3J,3,1,freerider,Oportunista Free-Rider,mercaderes,Mercaderes,Victoria,Sí,Ninguna,12,Invierno,7,0,0,13,3,3,8,2,0,15.4,75,9.33,13.81,0,0,0,0,5,0,27,8
+M3J-34,3J,3,2,coleccionista,Coleccionista 🏛️/📐,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,7,0,0,4,6,4,8,2,0,15.4,61,-4.67,-0.19,0,0,0,1,6,0,27,9
+M3J-34,3J,3,3,acaparador,Acaparador Cauteloso,carpinteros,Carpinteros,Victoria,No,Ninguna,12,Invierno,7,0,0,7,3,5,3,9,1,69.2,61,-4.67,-13.64,0,0,20,0,0,0,39,9
+M3J-35,3J,3,1,explorador,Explorador de Fricción,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,8,0,0,2,3,4,6,5,0,19.2,43,-15,-11.47,13,0,0,0,2,2,35,9
+M3J-35,3J,3,2,veterano,Veterano Adaptativo,carpinteros,Carpinteros,Victoria,Sí,Ninguna,12,Invierno,8,0,0,6,5,6,6,13,1,50,67,9,4.83,1,0,0,0,4,0,28,9
+M3J-35,3J,3,3,novato,Novato Familiar,canteros,Canteros,Victoria,No,Ninguna,12,Invierno,8,0,0,10,4,2,6,8,0,30.8,64,6,6.63,0,0,0,20,0,1,43,9
+M3J-36,3J,3,1,optimizador,Euro-Optimizador,carpinteros,Carpinteros,Victoria,Sí,Ninguna,12,Invierno,9,0,0,10,3,5,8,2,0,5.1,75,21,28.06,4,0,0,3,0,0,30,9
+M3J-36,3J,3,2,altruista,Altruista Comunitario,canteros,Canteros,Victoria,No,Ninguna,12,Invierno,9,0,0,0,5,3,1,31,3,79.5,25,-29,-40.54,4,0,0,1,11,0,28,8
+M3J-36,3J,3,3,freerider,Oportunista Free-Rider,fundidores,Fundidores,Victoria,No,Ninguna,12,Invierno,9,0,0,6,4,4,8,6,0,15.4,62,8,12.48,2,0,0,9,6,0,34,9
+M3J-37,3J,3,1,coleccionista,Coleccionista 🏛️/📐,canteros,Canteros,Victoria,Sí,Ninguna,12,Invierno,11,2,0,5,5,6,8,4,0,19,67,11.33,14.91,0,0,0,0,8,2,27,9
+M3J-37,3J,3,2,acaparador,Acaparador Cauteloso,fundidores,Fundidores,Victoria,No,Ninguna,12,Invierno,11,2,0,3,3,6,5,12,1,57.1,59,3.33,-2.61,0,0,11,4,0,0,39,9
+M3J-37,3J,3,3,explorador,Explorador de Fricción,mercaderes,Mercaderes,Victoria,No,Ninguna,12,Invierno,11,2,0,1,4,0,8,5,0,23.8,41,-14.67,-12.29,12,0,0,18,2,0,33,9
+M3J-38,3J,3,1,veterano,Veterano Adaptativo,fundidores,Fundidores,Victoria,No,Ninguna,12,Invierno,9,0,0,7,4,5,8,13,1,65,67,1.33,-6.59,0,0,0,0,3,0,30,9
+M3J-38,3J,3,2,novato,Novato Familiar,mercaderes,Mercaderes,Victoria,No,Ninguna,12,Invierno,9,0,0,7,2,2,8,7,0,35,53,-12.67,-13.09,0,0,0,36,0,2,41,6
+M3J-38,3J,3,3,optimizador,Euro-Optimizador,vigias,Vigías,Victoria,Sí,Ninguna,12,Invierno,9,0,0,10,6,5,8,0,0,0,77,11.33,19.66,0,0,0,0,1,0,29,9
+M3J-39,3J,3,1,altruista,Altruista Comunitario,mercaderes,Mercaderes,Victoria,No,Ninguna,12,Invierno,9,1,0,2,5,4,1,29,2,87.9,34,-21.33,-34.97,1,0,0,10,0,1,32,9
+M3J-39,3J,3,2,freerider,Oportunista Free-Rider,vigias,Vigías,Victoria,Sí,Ninguna,12,Invierno,9,1,0,12,1,3,8,1,0,3,71,15.67,23.25,0,0,0,0,5,0,37,9
+M3J-39,3J,3,3,coleccionista,Coleccionista 🏛️/📐,carpinteros,Carpinteros,Victoria,No,Ninguna,12,Invierno,9,1,0,4,6,5,8,3,0,9.1,61,5.67,11.73,0,0,2,9,0,0,21,9
+M3J-40,3J,3,1,acaparador,Acaparador Cauteloso,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,7,0,0,5,3,5,1,7,0,33.3,52,-1.67,-1.66,0,0,3,18,0,0,42,9
+M3J-40,3J,3,2,explorador,Explorador de Fricción,carpinteros,Carpinteros,Victoria,No,Ninguna,12,Invierno,7,0,0,1,4,1,8,1,0,4.8,45,-8.67,-1.54,15,0,6,1,0,0,30,9
+M3J-40,3J,3,3,veterano,Veterano Adaptativo,canteros,Canteros,Victoria,Sí,Ninguna,12,Invierno,7,0,0,6,5,6,6,13,1,61.9,64,10.33,3.19,0,0,0,0,5,1,31,9
+M4J-01,4J,4,1,novato,Novato Familiar,carpinteros,Carpinteros,Victoria,No,Ninguna,12,Invierno,14,0,0,6,2,3,8,8,0,17,57,-1.5,0.5,0,0,0,16,3,0,41,9
+M4J-01,4J,4,2,optimizador,Euro-Optimizador,canteros,Canteros,Victoria,No,Ninguna,12,Invierno,14,0,0,12,3,3,8,6,0,12.8,75,16.5,19.55,0,0,0,0,1,0,24,9
+M4J-01,4J,4,3,altruista,Altruista Comunitario,fundidores,Fundidores,Victoria,No,Ninguna,12,Invierno,14,0,0,0,3,3,2,29,2,61.7,26,-32.5,-41.67,0,0,0,3,5,0,26,7
+M4J-01,4J,4,4,freerider,Oportunista Free-Rider,mercaderes,Mercaderes,Victoria,Sí,Ninguna,12,Invierno,14,0,0,11,4,3,8,4,0,8.5,76,17.5,21.63,0,0,0,0,4,0,31,9
+M4J-02,4J,4,1,coleccionista,Coleccionista 🏛️/📐,canteros,Canteros,Victoria,Sí,Ninguna,12,Invierno,11,0,0,6,4,4,8,5,0,16.1,62,6.5,8.72,0,0,0,9,2,0,32,9
+M4J-02,4J,4,2,acaparador,Acaparador Cauteloso,fundidores,Fundidores,Victoria,No,Ninguna,12,Invierno,11,0,0,3,3,3,5,10,0,32.3,50,-5.5,-7.32,1,0,27,0,2,5,34,6
+M4J-02,4J,4,3,explorador,Explorador de Fricción,mercaderes,Mercaderes,Victoria,No,Ninguna,12,Invierno,11,0,0,5,3,1,8,4,0,12.9,50,-5.5,-2.48,8,0,0,17,6,1,30,9
+M4J-02,4J,4,4,veterano,Veterano Adaptativo,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,11,0,0,7,2,4,8,12,0,38.7,60,4.5,1.07,1,0,0,0,4,0,29,8
+M4J-03,4J,4,1,novato,Novato Familiar,fundidores,Fundidores,Victoria,No,Ninguna,12,Invierno,11,0,0,10,2,1,8,8,0,16.3,59,4,6.17,5,0,0,17,4,4,35,7
+M4J-03,4J,4,2,optimizador,Euro-Optimizador,mercaderes,Mercaderes,Victoria,Sí,Ninguna,12,Invierno,11,0,0,10,5,4,8,2,0,4.1,76,21,26.23,5,0,0,0,4,0,28,9
+M4J-03,4J,4,3,altruista,Altruista Comunitario,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,11,0,0,0,2,3,2,36,1,73.5,21,-34,-46.13,5,0,0,7,8,2,30,5
+M4J-03,4J,4,4,freerider,Oportunista Free-Rider,carpinteros,Carpinteros,Victoria,No,Ninguna,12,Invierno,11,0,0,7,3,4,8,3,0,6.1,64,9,13.72,4,0,6,0,3,0,35,9
+M4J-04,4J,4,1,coleccionista,Coleccionista 🏛️/📐,mercaderes,Mercaderes,Victoria,Sí,Ninguna,12,Invierno,11,0,0,7,4,5,8,7,1,25.9,67,13.25,13.03,0,0,0,0,4,2,24,9
+M4J-04,4J,4,2,acaparador,Acaparador Cauteloso,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,11,0,0,3,1,2,5,2,0,7.4,41,-12.75,-8.35,0,0,40,3,0,0,41,5
+M4J-04,4J,4,3,explorador,Explorador de Fricción,carpinteros,Carpinteros,Victoria,No,Ninguna,12,Invierno,11,0,0,3,4,0,8,7,1,25.9,44,-9.75,-9.97,11,0,4,3,0,0,37,9
+M4J-04,4J,4,4,veterano,Veterano Adaptativo,canteros,Canteros,Victoria,No,Ninguna,12,Invierno,11,0,0,7,3,5,8,11,2,40.7,63,9.25,5.32,0,0,0,0,5,0,28,8
+M4J-05,4J,4,1,novato,Novato Familiar,vigias,Vigías,Derrota,No,≥7 🌊 totales (grupal),2,Primavera,10,9,0,0,0,0,1,3,1,27.3,4,-3.5,-4.08,3,0,0,0,0,3,2,0
+M4J-05,4J,4,2,optimizador,Euro-Optimizador,carpinteros,Carpinteros,Derrota,No,≥7 🌊 totales (grupal),2,Primavera,10,9,0,1,1,0,1,1,0,9.1,8,0.5,4.47,3,0,0,0,0,0,3,3
+M4J-05,4J,4,3,altruista,Altruista Comunitario,canteros,Canteros,Derrota,No,≥7 🌊 totales (grupal),2,Primavera,10,9,0,0,1,0,1,7,1,63.6,4,-3.5,-13.15,3,0,0,0,2,0,1,2
+M4J-05,4J,4,4,freerider,Oportunista Free-Rider,fundidores,Fundidores,Derrota,No,≥7 🌊 totales (grupal),2,Primavera,10,9,0,1,0,0,4,0,0,0,14,6.5,12.75,3,0,0,0,0,0,3,0
+M4J-06,4J,4,1,coleccionista,Coleccionista 🏛️/📐,carpinteros,Carpinteros,Victoria,Sí,Ninguna,12,Invierno,14,0,0,6,5,5,8,5,0,14.3,70,12.5,15.18,1,0,0,2,6,1,25,9
+M4J-06,4J,4,2,acaparador,Acaparador Cauteloso,canteros,Canteros,Victoria,No,Ninguna,12,Invierno,14,0,0,3,2,3,8,11,1,31.4,51,-6.5,-8.1,1,0,16,2,0,0,36,8
+M4J-06,4J,4,3,explorador,Explorador de Fricción,fundidores,Fundidores,Victoria,No,Ninguna,12,Invierno,14,0,0,3,3,1,8,11,1,31.4,43,-14.5,-16.1,14,0,3,0,1,0,27,9
+M4J-06,4J,4,4,veterano,Veterano Adaptativo,mercaderes,Mercaderes,Victoria,No,Ninguna,12,Invierno,14,0,0,10,2,3,8,8,0,22.9,66,8.5,9.03,2,0,0,0,6,0,32,7
+M4J-07,4J,4,1,novato,Novato Familiar,canteros,Canteros,Victoria,No,Ninguna,12,Invierno,11,0,0,8,1,0,8,7,1,17.1,46,-11.5,-9.53,2,0,0,34,0,2,41,4
+M4J-07,4J,4,2,optimizador,Euro-Optimizador,fundidores,Fundidores,Victoria,Sí,Ninguna,12,Invierno,11,0,0,11,5,4,8,4,0,9.8,79,21.5,25.3,3,0,0,0,2,0,24,9
+M4J-07,4J,4,3,altruista,Altruista Comunitario,mercaderes,Mercaderes,Victoria,No,Ninguna,12,Invierno,11,0,0,1,2,4,3,24,2,58.5,33,-24.5,-32.88,3,0,0,6,5,1,26,9
+M4J-07,4J,4,4,freerider,Oportunista Free-Rider,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,11,0,0,9,4,4,8,6,0,14.6,72,14.5,17.1,2,0,0,0,3,0,19,9
+M4J-08,4J,4,1,coleccionista,Coleccionista 🏛️/📐,fundidores,Fundidores,Victoria,Sí,Ninguna,12,Invierno,10,2,0,7,4,5,8,4,0,13.3,67,10.75,13.68,1,0,0,0,6,1,29,9
+M4J-08,4J,4,2,acaparador,Acaparador Cauteloso,mercaderes,Mercaderes,Victoria,No,Ninguna,12,Invierno,10,2,0,3,2,1,6,7,0,23.3,43,-13.25,-12.82,1,0,40,0,3,0,41,4
+M4J-08,4J,4,3,explorador,Explorador de Fricción,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,10,2,0,3,4,1,8,5,1,16.7,48,-8.25,-6.17,7,0,0,0,1,2,34,9
+M4J-08,4J,4,4,veterano,Veterano Adaptativo,carpinteros,Carpinteros,Victoria,Sí,Ninguna,12,Invierno,10,2,0,8,2,5,8,14,1,46.7,67,10.75,5.32,1,0,0,0,7,0,31,9
+M4J-09,4J,4,1,novato,Novato Familiar,mercaderes,Mercaderes,Victoria,No,Ninguna,12,Invierno,8,3,0,8,0,0,8,2,1,4.8,48,-8,-2.95,0,0,0,44,0,1,40,7
+M4J-09,4J,4,2,optimizador,Euro-Optimizador,vigias,Vigías,Victoria,Sí,Ninguna,12,Invierno,8,3,0,10,4,5,8,2,0,4.8,76,20,25.05,0,0,0,0,1,0,25,9
+M4J-09,4J,4,3,altruista,Altruista Comunitario,carpinteros,Carpinteros,Victoria,No,Ninguna,12,Invierno,8,3,0,1,3,4,1,24,2,57.1,27,-29,-37.02,0,0,0,10,1,0,23,8
+M4J-09,4J,4,4,freerider,Oportunista Free-Rider,canteros,Canteros,Victoria,No,Ninguna,12,Invierno,8,3,0,10,5,3,8,14,0,33.3,73,17,14.93,0,0,0,0,1,1,29,9
+M4J-10,4J,4,1,coleccionista,Coleccionista 🏛️/📐,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,12,0,0,6,5,3,8,5,0,13.2,63,7,9.95,1,0,0,0,2,2,24,9
+M4J-10,4J,4,2,acaparador,Acaparador Cauteloso,carpinteros,Carpinteros,Victoria,No,Ninguna,12,Invierno,12,0,0,0,2,4,8,6,0,15.8,50,-6,-3.7,1,0,42,0,0,0,42,9
+M4J-10,4J,4,3,explorador,Explorador de Fricción,canteros,Canteros,Victoria,No,Ninguna,12,Invierno,12,0,0,4,2,2,8,16,0,42.1,47,-9,-13.28,12,0,0,0,2,0,35,9
+M4J-10,4J,4,4,veterano,Veterano Adaptativo,fundidores,Fundidores,Victoria,Sí,Ninguna,12,Invierno,12,0,0,8,3,3,8,11,2,28.9,64,8,7.03,2,0,0,0,5,1,32,9
+M4J-11,4J,4,1,novato,Novato Familiar,carpinteros,Carpinteros,Victoria,No,Ninguna,12,Invierno,14,0,0,9,0,0,8,6,1,13.6,48,-9,-6.15,1,0,0,35,0,0,43,5
+M4J-11,4J,4,2,optimizador,Euro-Optimizador,canteros,Canteros,Victoria,Sí,Ninguna,12,Invierno,14,0,0,10,3,5,8,9,0,20.5,74,17,18.13,0,0,0,0,1,0,22,9
+M4J-11,4J,4,3,altruista,Altruista Comunitario,fundidores,Fundidores,Victoria,No,Ninguna,12,Invierno,14,0,0,1,5,4,2,24,1,54.5,37,-20,-27.38,0,0,0,2,6,1,25,9
+M4J-11,4J,4,4,freerider,Oportunista Free-Rider,mercaderes,Mercaderes,Victoria,No,Ninguna,12,Invierno,14,0,0,9,4,3,8,5,0,11.4,69,12,15.4,0,0,0,8,2,0,31,9
+M4J-12,4J,4,1,coleccionista,Coleccionista 🏛️/📐,canteros,Canteros,Victoria,No,Ninguna,12,Invierno,9,0,0,5,5,4,8,10,0,35.7,62,2.75,0.07,0,0,0,3,7,1,30,9
+M4J-12,4J,4,2,acaparador,Acaparador Cauteloso,fundidores,Fundidores,Victoria,No,Ninguna,12,Invierno,9,0,0,10,2,3,5,6,0,21.4,66,6.75,7.65,0,0,1,5,0,0,38,8
+M4J-12,4J,4,3,explorador,Explorador de Fricción,mercaderes,Mercaderes,Victoria,No,Ninguna,12,Invierno,9,0,0,1,3,1,8,5,0,17.9,41,-18.25,-16.48,16,0,0,14,3,0,32,9
+M4J-12,4J,4,4,veterano,Veterano Adaptativo,vigias,Vigías,Victoria,Sí,Ninguna,12,Invierno,9,0,0,10,2,4,8,7,0,25,68,8.75,8.75,0,0,0,0,8,1,30,8
+M4J-13,4J,4,1,novato,Novato Familiar,fundidores,Fundidores,Victoria,No,Ninguna,12,Invierno,6,0,0,8,2,1,8,4,0,9.3,53,-2,1.92,1,0,0,27,0,5,36,5
+M4J-13,4J,4,2,optimizador,Euro-Optimizador,mercaderes,Mercaderes,Victoria,Sí,Ninguna,12,Invierno,6,0,0,10,4,5,8,4,0,9.3,75,20,23.93,2,0,0,0,5,0,28,9
+M4J-13,4J,4,3,altruista,Altruista Comunitario,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,6,0,0,1,4,4,1,32,3,74.4,28,-27,-39.35,2,0,0,8,4,1,30,8
+M4J-13,4J,4,4,freerider,Oportunista Free-Rider,carpinteros,Carpinteros,Victoria,No,Ninguna,12,Invierno,6,0,0,8,2,2,8,3,0,7,64,9,13.5,1,0,4,2,0,0,28,9
+M4J-14,4J,4,1,coleccionista,Coleccionista 🏛️/📐,mercaderes,Mercaderes,Victoria,Sí,Ninguna,12,Invierno,9,6,0,8,5,5,8,3,0,9.4,70,17.25,21.15,8,0,0,1,8,2,25,9
+M4J-14,4J,4,2,acaparador,Acaparador Cauteloso,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,9,6,0,2,3,2,4,8,0,25,43,-9.75,-9.75,8,0,33,11,0,0,38,6
+M4J-14,4J,4,3,explorador,Explorador de Fricción,carpinteros,Carpinteros,Victoria,No,Ninguna,12,Invierno,9,6,0,1,2,1,8,4,0,12.5,37,-15.75,-12.63,24,0,12,0,0,0,34,9
+M4J-14,4J,4,4,veterano,Veterano Adaptativo,canteros,Canteros,Victoria,No,Ninguna,12,Invierno,9,6,0,8,2,4,8,17,1,53.1,61,8.25,1.22,9,0,0,0,10,1,27,7
+M4J-15,4J,4,1,novato,Novato Familiar,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,8,1,0,5,1,2,8,11,2,20.8,46,-6,-4.95,2,1,0,18,1,1,37,6
+M4J-15,4J,4,2,optimizador,Euro-Optimizador,carpinteros,Carpinteros,Victoria,Sí,Ninguna,12,Invierno,8,1,0,7,4,3,8,3,0,5.7,70,18,22.82,3,1,0,0,0,0,23,9
+M4J-15,4J,4,3,altruista,Altruista Comunitario,canteros,Canteros,Victoria,No,Ninguna,12,Invierno,8,1,0,1,2,3,2,31,0,58.5,25,-27,-35.38,4,0,0,3,10,1,26,5
+M4J-15,4J,4,4,freerider,Oportunista Free-Rider,fundidores,Fundidores,Victoria,No,Ninguna,12,Invierno,8,1,0,6,5,4,8,8,0,15.1,67,15,17.48,3,0,0,1,0,0,28,9
+M4J-16,4J,4,1,coleccionista,Coleccionista 🏛️/📐,carpinteros,Carpinteros,Victoria,Sí,Ninguna,12,Invierno,11,0,0,8,4,5,8,4,0,11.4,71,11.5,14.9,1,0,0,9,5,1,26,9
+M4J-16,4J,4,2,acaparador,Acaparador Cauteloso,canteros,Canteros,Victoria,No,Ninguna,12,Invierno,11,0,0,5,2,3,7,11,0,31.4,60,0.5,-1.1,1,0,15,0,0,0,38,9
+M4J-16,4J,4,3,explorador,Explorador de Fricción,fundidores,Fundidores,Victoria,No,Ninguna,12,Invierno,11,0,0,4,2,1,8,8,0,22.9,45,-14.5,-13.97,10,0,0,4,3,0,31,9
+M4J-16,4J,4,4,veterano,Veterano Adaptativo,mercaderes,Mercaderes,Victoria,No,Ninguna,12,Invierno,11,0,0,6,4,3,8,12,1,34.3,62,2.5,0.18,0,0,0,0,4,0,34,9
+M4J-17,4J,4,1,novato,Novato Familiar,canteros,Canteros,Victoria,No,Ninguna,12,Invierno,10,0,0,7,0,2,8,11,1,24.4,52,-4.75,-4.6,0,0,0,27,2,3,40,6
+M4J-17,4J,4,2,optimizador,Euro-Optimizador,fundidores,Fundidores,Victoria,No,Ninguna,12,Invierno,10,0,0,10,4,2,8,1,0,2.2,70,13.25,18.95,0,0,0,0,0,1,26,9
+M4J-17,4J,4,3,altruista,Altruista Comunitario,mercaderes,Mercaderes,Victoria,No,Ninguna,12,Invierno,10,0,0,1,4,4,1,27,1,60,33,-23.75,-32.5,0,0,0,9,5,1,34,9
+M4J-17,4J,4,4,freerider,Oportunista Free-Rider,vigias,Vigías,Victoria,Sí,Ninguna,12,Invierno,10,0,0,11,4,4,8,6,0,13.3,72,15.25,18.18,0,0,0,0,8,1,24,9
+M4J-18,4J,4,1,coleccionista,Coleccionista 🏛️/📐,fundidores,Fundidores,Victoria,No,Ninguna,12,Invierno,10,1,0,7,4,5,8,2,0,9.5,67,5.75,9.63,0,0,0,7,4,1,25,9
+M4J-18,4J,4,2,acaparador,Acaparador Cauteloso,mercaderes,Mercaderes,Victoria,No,Ninguna,12,Invierno,10,1,0,5,2,4,5,6,0,28.6,54,-7.25,-8.15,0,0,22,4,0,0,37,7
+M4J-18,4J,4,3,explorador,Explorador de Fricción,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,10,1,0,7,3,0,8,2,0,9.5,53,-8.25,-4.38,8,0,0,3,0,0,34,9
+M4J-18,4J,4,4,veterano,Veterano Adaptativo,carpinteros,Carpinteros,Victoria,Sí,Ninguna,12,Invierno,10,1,0,11,3,3,8,11,0,52.4,71,9.75,2.9,0,0,0,0,3,0,31,9
+M4J-19,4J,4,1,novato,Novato Familiar,mercaderes,Mercaderes,Victoria,No,Ninguna,12,Invierno,9,0,0,8,2,1,8,5,0,9.1,52,-1.75,2.23,3,0,0,31,0,2,42,7
+M4J-19,4J,4,2,optimizador,Euro-Optimizador,vigias,Vigías,Victoria,Sí,Ninguna,12,Invierno,9,0,0,9,4,4,8,3,0,5.5,69,15.25,20.13,4,0,0,0,2,0,27,9
+M4J-19,4J,4,3,altruista,Altruista Comunitario,carpinteros,Carpinteros,Victoria,No,Ninguna,12,Invierno,9,0,0,1,4,3,1,34,1,61.8,26,-27.75,-36.95,4,0,0,15,2,0,29,8
+M4J-19,4J,4,4,freerider,Oportunista Free-Rider,canteros,Canteros,Victoria,No,Ninguna,12,Invierno,9,0,0,10,2,4,8,13,0,23.6,68,14.25,14.6,2,0,0,0,0,0,36,9
+M4J-20,4J,4,1,coleccionista,Coleccionista 🏛️/📐,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,10,0,0,6,5,4,8,5,0,14.7,65,8.75,11.32,0,0,0,4,4,1,27,9
+M4J-20,4J,4,2,acaparador,Acaparador Cauteloso,carpinteros,Carpinteros,Victoria,No,Ninguna,12,Invierno,10,0,0,3,1,3,5,6,0,17.6,46,-10.25,-8.4,0,0,34,10,2,0,40,7
+M4J-20,4J,4,3,explorador,Explorador de Fricción,canteros,Canteros,Victoria,No,Ninguna,12,Invierno,10,0,0,4,3,1,8,13,0,38.2,46,-10.25,-13.55,12,0,0,0,1,0,40,9
+M4J-20,4J,4,4,veterano,Veterano Adaptativo,fundidores,Fundidores,Victoria,Sí,Ninguna,12,Invierno,10,0,0,9,3,4,8,10,2,29.4,68,11.75,10.65,0,0,0,0,2,0,26,8
+M4J-21,4J,4,1,novato,Novato Familiar,carpinteros,Carpinteros,Victoria,No,Ninguna,12,Invierno,12,0,0,8,2,1,8,6,0,15,52,-3.75,-1.25,0,0,0,24,1,0,42,7
+M4J-21,4J,4,2,optimizador,Euro-Optimizador,canteros,Canteros,Victoria,Sí,Ninguna,12,Invierno,12,0,0,10,4,4,8,2,0,5,76,20.25,25.25,0,0,0,0,3,0,18,9
+M4J-21,4J,4,3,altruista,Altruista Comunitario,fundidores,Fundidores,Victoria,No,Ninguna,12,Invierno,12,0,0,1,3,3,1,28,2,70,25,-30.75,-42,0,0,0,1,5,2,21,6
+M4J-21,4J,4,4,freerider,Oportunista Free-Rider,mercaderes,Mercaderes,Victoria,No,Ninguna,12,Invierno,12,0,0,10,3,4,8,4,0,10,70,14.25,18,0,0,0,2,3,1,33,9
+M4J-22,4J,4,1,coleccionista,Coleccionista 🏛️/📐,canteros,Canteros,Victoria,Sí,Ninguna,12,Invierno,12,0,0,9,4,5,8,7,0,24.1,70,12.25,12.47,0,0,0,0,10,2,29,9
+M4J-22,4J,4,2,acaparador,Acaparador Cauteloso,fundidores,Fundidores,Victoria,No,Ninguna,12,Invierno,12,0,0,6,2,2,8,6,0,20.7,57,-0.75,0.33,0,0,23,2,0,0,38,8
+M4J-22,4J,4,3,explorador,Explorador de Fricción,mercaderes,Mercaderes,Victoria,No,Ninguna,12,Invierno,12,0,0,3,3,0,8,5,1,17.2,43,-14.75,-12.8,12,0,0,14,5,0,29,9
+M4J-22,4J,4,4,veterano,Veterano Adaptativo,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,12,0,0,7,3,5,8,11,0,37.9,61,3.25,0.03,0,0,0,0,4,0,29,8
+M4J-23,4J,4,1,novato,Novato Familiar,fundidores,Fundidores,Victoria,No,Ninguna,12,Invierno,8,0,0,10,0,3,8,8,1,22.9,57,1.5,2.03,1,0,0,15,0,1,37,5
+M4J-23,4J,4,2,optimizador,Euro-Optimizador,mercaderes,Mercaderes,Victoria,Sí,Ninguna,12,Invierno,8,0,0,10,6,2,8,2,0,5.7,76,20.5,25.32,1,0,0,0,2,0,28,9
+M4J-23,4J,4,3,altruista,Altruista Comunitario,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,8,0,0,1,4,3,1,23,0,65.7,27,-28.5,-38.67,2,0,0,7,4,1,21,7
+M4J-23,4J,4,4,freerider,Oportunista Free-Rider,carpinteros,Carpinteros,Victoria,No,Ninguna,12,Invierno,8,0,0,7,2,4,8,2,0,5.7,62,6.5,11.32,1,0,4,8,2,0,35,9
+M4J-24,4J,4,1,coleccionista,Coleccionista 🏛️/📐,mercaderes,Mercaderes,Victoria,No,Ninguna,12,Invierno,11,0,0,8,4,4,8,2,0,6.9,67,11.25,15.78,0,0,0,9,4,1,25,9
+M4J-24,4J,4,2,acaparador,Acaparador Cauteloso,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,11,0,0,6,3,2,3,7,1,24.1,49,-6.75,-6.53,0,0,25,5,0,0,40,6
+M4J-24,4J,4,3,explorador,Explorador de Fricción,carpinteros,Carpinteros,Victoria,No,Ninguna,12,Invierno,11,0,0,1,1,2,8,4,0,13.8,39,-16.75,-13.95,16,0,6,6,1,0,29,9
+M4J-24,4J,4,4,veterano,Veterano Adaptativo,canteros,Canteros,Victoria,Sí,Ninguna,12,Invierno,11,0,0,8,4,4,8,16,1,55.2,68,12.25,4.7,0,0,0,0,2,0,24,9
+M4J-25,4J,4,1,novato,Novato Familiar,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,11,1,0,9,0,2,8,5,0,13.2,53,-6,-3.05,0,0,0,23,0,5,38,6
+M4J-25,4J,4,2,optimizador,Euro-Optimizador,carpinteros,Carpinteros,Victoria,No,Ninguna,12,Invierno,11,1,0,10,4,4,8,1,0,2.6,76,17,22.6,0,0,0,0,2,0,26,9
+M4J-25,4J,4,3,altruista,Altruista Comunitario,canteros,Canteros,Victoria,No,Ninguna,12,Invierno,11,1,0,1,4,3,1,28,1,73.7,29,-30,-42.17,0,0,0,4,3,1,22,9
+M4J-25,4J,4,4,freerider,Oportunista Free-Rider,fundidores,Fundidores,Victoria,Sí,Ninguna,12,Invierno,11,1,0,13,4,3,8,4,0,10.5,78,19,22.63,0,0,0,0,5,1,28,9
+M4J-26,4J,4,1,coleccionista,Coleccionista 🏛️/📐,carpinteros,Carpinteros,Victoria,No,Ninguna,12,Invierno,16,1,0,4,4,5,8,11,0,29.7,59,8.5,7.33,0,0,0,18,1,0,24,9
+M4J-26,4J,4,2,acaparador,Acaparador Cauteloso,canteros,Canteros,Victoria,No,Ninguna,12,Invierno,16,1,0,2,2,2,3,8,0,21.6,37,-13.5,-12.65,0,0,44,1,2,2,37,6
+M4J-26,4J,4,3,explorador,Explorador de Fricción,fundidores,Fundidores,Victoria,No,Ninguna,12,Invierno,16,1,0,3,3,1,8,5,0,13.5,46,-4.5,-1.63,15,0,4,5,1,1,28,9
+M4J-26,4J,4,4,veterano,Veterano Adaptativo,mercaderes,Mercaderes,Victoria,Sí,Ninguna,12,Invierno,16,1,0,5,3,4,8,13,2,35.1,60,9.5,6.97,1,0,0,0,5,0,30,9
+M4J-27,4J,4,1,novato,Novato Familiar,canteros,Canteros,Victoria,No,Ninguna,12,Invierno,10,0,0,9,0,2,8,12,1,27.3,55,-3.5,-4.08,0,0,0,16,4,0,41,8
+M4J-27,4J,4,2,optimizador,Euro-Optimizador,fundidores,Fundidores,Victoria,Sí,Ninguna,12,Invierno,10,0,0,13,4,3,8,1,1,2.3,77,18.5,24.18,0,0,0,0,5,0,27,9
+M4J-27,4J,4,3,altruista,Altruista Comunitario,mercaderes,Mercaderes,Victoria,No,Ninguna,12,Invierno,10,0,0,1,5,3,1,25,1,56.8,31,-27.5,-35.45,0,0,0,9,5,2,33,9
+M4J-27,4J,4,4,freerider,Oportunista Free-Rider,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,10,0,0,11,3,4,8,6,0,13.6,71,12.5,15.35,0,0,0,0,5,1,23,9
+M4J-28,4J,4,1,coleccionista,Coleccionista 🏛️/📐,fundidores,Fundidores,Victoria,No,Ninguna,12,Invierno,10,1,0,6,4,4,8,4,0,14.8,62,5.75,8.3,4,0,0,11,6,2,31,9
+M4J-28,4J,4,2,acaparador,Acaparador Cauteloso,mercaderes,Mercaderes,Victoria,No,Ninguna,12,Invierno,10,1,0,4,3,2,6,7,0,25.9,50,-6.25,-6.47,4,0,24,5,0,0,39,6
+M4J-28,4J,4,3,explorador,Explorador de Fricción,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,10,1,0,4,2,2,8,2,0,7.4,46,-10.25,-5.85,15,0,0,0,0,0,36,9
+M4J-28,4J,4,4,veterano,Veterano Adaptativo,carpinteros,Carpinteros,Victoria,Sí,Ninguna,12,Invierno,10,1,0,9,3,4,8,14,1,51.9,67,10.75,4.03,4,0,0,0,6,0,34,8
+M4J-29,4J,4,1,novato,Novato Familiar,mercaderes,Mercaderes,Victoria,No,Ninguna,12,Invierno,10,0,0,8,1,1,8,6,0,12.5,52,-5.25,-2.13,2,0,0,32,0,3,43,9
+M4J-29,4J,4,2,optimizador,Euro-Optimizador,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,10,0,0,8,4,5,8,1,0,2.1,70,12.75,18.48,2,0,0,0,0,0,27,9
+M4J-29,4J,4,3,altruista,Altruista Comunitario,carpinteros,Carpinteros,Victoria,No,Ninguna,12,Invierno,10,0,0,2,3,4,1,30,2,62.5,33,-24.25,-33.63,2,0,0,13,1,1,32,9
+M4J-29,4J,4,4,freerider,Oportunista Free-Rider,canteros,Canteros,Victoria,Sí,Ninguna,12,Invierno,10,0,0,10,4,2,8,11,0,22.9,74,16.75,17.27,1,0,0,0,0,1,29,9
+M4J-30,4J,4,1,coleccionista,Coleccionista 🏛️/📐,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,11,0,0,5,4,5,8,2,1,5.7,62,4,8.82,0,0,0,9,3,0,26,9
+M4J-30,4J,4,2,acaparador,Acaparador Cauteloso,carpinteros,Carpinteros,Victoria,No,Ninguna,12,Invierno,11,0,0,6,3,4,6,8,0,22.9,60,2,2.53,1,0,19,2,0,0,35,7
+M4J-30,4J,4,3,explorador,Explorador de Fricción,canteros,Canteros,Victoria,No,Ninguna,12,Invierno,11,0,0,3,2,0,8,18,0,51.4,40,-18,-24.6,14,0,0,1,0,0,33,9
+M4J-30,4J,4,4,veterano,Veterano Adaptativo,fundidores,Fundidores,Victoria,Sí,Ninguna,12,Invierno,11,0,0,10,3,3,8,7,1,20,70,12,13.25,0,0,0,0,2,1,28,8
+M4J-31,4J,4,1,novato,Novato Familiar,carpinteros,Carpinteros,Victoria,No,Ninguna,12,Invierno,13,1,0,6,1,1,8,10,0,20.4,49,-7.25,-6.1,2,0,1,31,0,0,43,9
+M4J-31,4J,4,2,optimizador,Euro-Optimizador,canteros,Canteros,Victoria,No,Ninguna,12,Invierno,13,1,0,7,6,3,8,5,0,10.2,69,12.75,16.45,1,0,0,0,2,0,28,9
+M4J-31,4J,4,3,altruista,Altruista Comunitario,fundidores,Fundidores,Victoria,No,Ninguna,12,Invierno,13,1,0,2,2,4,3,29,1,59.2,32,-24.25,-32.8,2,0,0,3,6,0,25,6
+M4J-31,4J,4,4,freerider,Oportunista Free-Rider,mercaderes,Mercaderes,Victoria,Sí,Ninguna,12,Invierno,13,1,0,11,3,4,8,5,0,10.2,75,18.75,22.45,2,0,0,0,2,0,30,9
+M4J-32,4J,4,1,coleccionista,Coleccionista 🏛️/📐,canteros,Canteros,Victoria,No,Ninguna,12,Invierno,11,0,0,8,3,5,8,8,0,25.8,68,6.25,6.05,0,0,0,6,9,1,28,9
+M4J-32,4J,4,2,acaparador,Acaparador Cauteloso,fundidores,Fundidores,Victoria,Sí,Ninguna,12,Invierno,11,0,0,9,2,2,8,5,0,16.1,70,8.25,10.47,0,0,2,11,0,0,37,9
+M4J-32,4J,4,3,explorador,Explorador de Fricción,mercaderes,Mercaderes,Victoria,No,Ninguna,12,Invierno,11,0,0,2,3,2,8,8,0,25.8,44,-17.75,-17.95,10,0,0,16,1,0,37,9
+M4J-32,4J,4,4,veterano,Veterano Adaptativo,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,11,0,0,8,4,3,8,10,0,32.3,65,3.25,1.43,0,0,0,0,2,1,34,9
+M4J-33,4J,4,1,novato,Novato Familiar,fundidores,Fundidores,Victoria,No,Ninguna,12,Invierno,12,0,0,9,2,0,8,10,0,20.8,49,-7.5,-6.45,2,0,0,24,1,1,36,5
+M4J-33,4J,4,2,optimizador,Euro-Optimizador,mercaderes,Mercaderes,Victoria,Sí,Ninguna,12,Invierno,12,0,0,11,5,3,8,3,1,6.3,78,21.5,26.18,2,0,0,0,4,0,23,9
+M4J-33,4J,4,3,altruista,Altruista Comunitario,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,12,0,0,2,2,4,1,29,2,60.4,28,-28.5,-37.35,2,0,0,0,8,0,22,6
+M4J-33,4J,4,4,freerider,Oportunista Free-Rider,carpinteros,Carpinteros,Victoria,No,Ninguna,12,Invierno,12,0,0,8,3,5,8,6,0,12.5,71,14.5,17.63,1,0,4,0,0,1,29,9
+M4J-34,4J,4,1,coleccionista,Coleccionista 🏛️/📐,mercaderes,Mercaderes,Victoria,Sí,Ninguna,12,Invierno,11,0,0,5,4,5,8,6,0,20,61,5.75,7,1,0,0,2,9,0,25,9
+M4J-34,4J,4,2,acaparador,Acaparador Cauteloso,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,11,0,0,7,3,3,3,8,0,26.7,56,0.75,0.33,1,0,8,0,0,0,40,9
+M4J-34,4J,4,3,explorador,Explorador de Fricción,carpinteros,Carpinteros,Victoria,No,Ninguna,12,Invierno,11,0,0,3,3,1,8,5,1,16.7,43,-12.25,-10.18,11,0,3,0,0,1,31,9
+M4J-34,4J,4,4,veterano,Veterano Adaptativo,canteros,Canteros,Victoria,Sí,Ninguna,12,Invierno,11,0,0,10,2,3,6,11,2,36.7,61,5.75,2.82,1,0,0,0,7,0,35,6
+M4J-35,4J,4,1,novato,Novato Familiar,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,6,0,0,7,0,3,8,9,2,20.9,53,-3.5,-2.47,0,0,0,10,2,1,42,7
+M4J-35,4J,4,2,optimizador,Euro-Optimizador,carpinteros,Carpinteros,Victoria,No,Ninguna,12,Invierno,6,0,0,9,3,4,8,3,1,7,70,13.5,18,0,0,0,3,4,0,29,9
+M4J-35,4J,4,3,altruista,Altruista Comunitario,canteros,Canteros,Victoria,No,Ninguna,12,Invierno,6,0,0,0,5,3,1,25,2,58.1,29,-27.5,-35.77,0,0,0,7,2,1,26,9
+M4J-35,4J,4,4,freerider,Oportunista Free-Rider,fundidores,Fundidores,Victoria,Sí,Ninguna,12,Invierno,6,0,0,11,4,2,8,6,0,14,74,17.5,20.25,0,0,0,0,4,1,28,9
+M4J-36,4J,4,1,coleccionista,Coleccionista 🏛️/📐,carpinteros,Carpinteros,Victoria,Sí,Ninguna,12,Invierno,11,0,0,8,5,2,8,2,0,6.5,69,12.5,17.13,3,0,0,5,4,0,29,9
+M4J-36,4J,4,2,acaparador,Acaparador Cauteloso,canteros,Canteros,Victoria,No,Ninguna,12,Invierno,11,0,0,4,2,5,3,7,0,22.6,51,-5.5,-4.9,3,0,22,5,2,0,38,8
+M4J-36,4J,4,3,explorador,Explorador de Fricción,fundidores,Fundidores,Victoria,No,Ninguna,12,Invierno,11,0,0,2,3,2,8,10,0,32.3,44,-12.5,-14.32,13,0,2,4,1,0,31,9
+M4J-36,4J,4,4,veterano,Veterano Adaptativo,mercaderes,Mercaderes,Victoria,No,Ninguna,12,Invierno,11,0,0,8,2,3,8,12,0,38.7,62,5.5,2.07,3,0,0,0,4,1,32,6
+M4J-37,4J,4,1,novato,Novato Familiar,canteros,Canteros,Victoria,No,Ninguna,12,Invierno,11,0,0,10,1,3,8,9,0,23.1,60,1.25,1.72,0,0,0,9,2,7,40,7
+M4J-37,4J,4,2,optimizador,Euro-Optimizador,fundidores,Fundidores,Victoria,Sí,Ninguna,12,Invierno,11,0,0,11,3,4,8,2,0,5.1,76,17.25,22.23,0,0,0,0,3,0,26,9
+M4J-37,4J,4,3,altruista,Altruista Comunitario,mercaderes,Mercaderes,Victoria,No,Ninguna,12,Invierno,11,0,0,1,5,2,1,25,1,64.1,27,-31.75,-41.52,0,0,0,4,4,0,22,7
+M4J-37,4J,4,4,freerider,Oportunista Free-Rider,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,11,0,0,12,3,3,8,3,0,7.7,72,13.25,17.57,0,0,0,0,7,0,28,9
+M4J-38,4J,4,1,coleccionista,Coleccionista 🏛️/📐,fundidores,Fundidores,Victoria,No,Ninguna,12,Invierno,12,0,0,6,4,4,8,6,0,20.7,60,0.5,1.58,1,1,0,0,9,3,22,9
+M4J-38,4J,4,2,acaparador,Acaparador Cauteloso,mercaderes,Mercaderes,Victoria,No,Ninguna,12,Invierno,12,0,0,8,2,2,5,5,0,17.2,60,0.5,2.45,2,0,11,5,0,0,40,7
+M4J-38,4J,4,3,explorador,Explorador de Fricción,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,12,0,0,4,3,0,8,7,2,24.1,47,-12.5,-12.28,11,0,0,0,0,1,33,9
+M4J-38,4J,4,4,veterano,Veterano Adaptativo,carpinteros,Carpinteros,Victoria,Sí,Ninguna,12,Invierno,12,0,0,8,3,6,8,11,1,37.9,71,11.5,8.28,1,0,0,0,4,0,25,9
+M4J-39,4J,4,1,novato,Novato Familiar,mercaderes,Mercaderes,Victoria,No,Ninguna,12,Invierno,6,0,0,6,2,2,8,8,0,16.3,49,-8.25,-6.08,0,0,0,24,2,1,38,6
+M4J-39,4J,4,2,optimizador,Euro-Optimizador,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,6,0,0,8,3,4,8,2,0,4.1,67,9.75,14.97,0,1,0,0,3,0,27,9
+M4J-39,4J,4,3,altruista,Altruista Comunitario,carpinteros,Carpinteros,Victoria,No,Ninguna,12,Invierno,6,0,0,3,4,4,3,28,1,57.1,41,-16.25,-24.27,0,0,0,12,2,1,31,9
+M4J-39,4J,4,4,freerider,Oportunista Free-Rider,canteros,Canteros,Victoria,Sí,Ninguna,12,Invierno,6,0,0,12,3,2,8,11,0,22.4,72,14.75,15.4,0,0,0,0,5,0,33,9
+M4J-40,4J,4,1,coleccionista,Coleccionista 🏛️/📐,vigias,Vigías,Victoria,No,Ninguna,12,Invierno,7,0,0,6,5,5,8,6,0,14.3,64,6.75,9.43,3,0,0,4,5,1,21,9
+M4J-40,4J,4,2,acaparador,Acaparador Cauteloso,carpinteros,Carpinteros,Victoria,No,Ninguna,12,Invierno,7,0,0,5,3,2,7,6,0,14.3,59,1.75,4.42,3,0,26,0,0,0,33,6
+M4J-40,4J,4,3,explorador,Explorador de Fricción,canteros,Canteros,Victoria,No,Ninguna,12,Invierno,7,0,0,2,1,0,8,19,1,45.2,37,-20.25,-25.3,14,0,3,1,1,0,34,9
+M4J-40,4J,4,4,veterano,Veterano Adaptativo,fundidores,Fundidores,Victoria,Sí,Ninguna,12,Invierno,7,0,0,8,3,5,8,11,2,26.2,69,11.75,11.45,2,0,0,0,5,0,30,9

@@ -1,0 +1,27 @@
+ID,Deck,Emoji,Card_Name,Card_Type_Severity,Trigger Timing,Tide_Shift,Ability_Effect_Text
+ev-1,Evento,🌩️,La Primavera Larga,Peligrosa,💥 Inmediato,2,"Mitigación de mesa: pagar 2🪸 (Primavera/Verano), 3 🪸(Otoño/Invierno) → −1 📈."
+ev-2,Evento,🌩️,El Canal Agrietado,Peligrosa,💥 Inmediato,1,"Mitigación de mesa: pagar 2🪵 (Primavera/Verano), 3🪵 (Otoño/Invierno)  ó todos los Distritos reciben +1 🌊."
+ev-3,Evento,🌩️,Una Mañana Tranquila,Beneficiosa,💥 Inmediato,0,. +1 ⭐.
+ev-4,Evento,🌩️,El Chubasco Gris,Peligrosa,💥 Inmediato,2,Todos: −1 [recurso].
+ev-5,Evento,🌩️,Mañana de Madera Flotante,Beneficiosa,💥 Inmediato,0,. +1 🪵.
+ev-6,Evento,🌩️,El Coral Zumba,Beneficiosa,💥 Inmediato,0,. +1 🪸.
+ev-7,Evento,🌩️,Los Fuegos Rotos,Neutral,💥 Inmediato,0,Paga 1 ⚙️: para realiza 🛠️ .
+ev-8,Evento,🌩️,La Estación Seca,Neutral,💥 Inmediato,0,Paga 1 🪵:  para realiza 🛠️ 
+ev-9,Evento,🌩️,Festival de los Duraznos,Beneficiosa,💥 Inmediato,0,Comercio a 1:1 sin tasas esta ronda.
+ev-10,Evento,🌩️,La Mesa Larga,Beneficiosa,💥 Inmediato,0,. +1 ⭐.
+ev-11,Evento,🌩️,La Niebla Suave,Neutral,💥 Inmediato,0,Cada jugador Descarta 1 🎴 Plano.
+ev-12,Evento,🌩️,El Viento Gemidor,Peligrosa,💥 Inmediato,2,Esta ronda: 🏰 → 🛡️ = +3 temp.
+ev-13,Evento,🌩️,El Mar Retrocede,Beneficiosa,💥 Inmediato,-1,—
+ev-14,Evento,🌩️,Tirón de Luna,Beneficiosa,💥 Inmediato,-1,—
+ev-15,Evento,🌩️,La Ola Sin Nombre,Catastrófica,💥 Inmediato,3,"Por cada Distrito, Si 🛡️ = 0 → +1 🌊 inmediato."
+ev-16,Evento,🌩️,La Abuela Tortuga Habla,Beneficiosa,💥 Inmediato,0,. +1 ⭐.
+ev-17,Evento,🌩️,El Largo Estremecimiento,Peligrosa,💥 Inmediato,1,−1 🛡️ a cada distrito.
+ev-18,Evento,🌩️,El Viento Amable,Beneficiosa,💥 Inmediato,0,Los jugadore pueden intercambia 1 recurso a 1:1 con la banca.
+ev-19,Evento,🌩️,El Mercado Nocturno,Beneficiosa,💥 Inmediato,0,Paga 1 ⭐ → +1 [recurso].
+ev-20,Evento,🌩️,Noche de Faroles,Beneficiosa,💥 Inmediato,0,. +1 🏆.
+ev-21,Evento,🌩️,El Retumbar Lejano,Peligrosa,💥 Inmediato,1,"Mitigación de mesa: pagar 2 🪸(Primavera/Verano), 3🪸 (Otoño/Invierno)  ó todos los Distritos reciben +1 🌊."
+ev-22,Evento,🌩️,Sal y Óxido,Neutral,💥 Inmediato,0,Paga 1 🪸: para realiza 🛠️.
+ev-23,Evento,🌩️,La Discusión Ruidosa,Neutral,💥 Inmediato,0,−1 ⭐.
+ev-24,Evento,🌩️,El Agua Quieta,Beneficiosa,💥 Inmediato,0,No hay 🌊 esta ronda.
+ev-25,Evento,🌩️,La Tormenta Sin Nombre,Catastrófica,💥 Inmediato,3,"Mitigación de mesa: pagar 3 (Primavera), 4 (Verano), 5 (Otoño/Invierno) recursos, o todos los distritos reciben 1 🌊."
+ev-26,Evento,🌩️,La Marea Baja,Beneficiosa,💥 Inmediato,-1,—

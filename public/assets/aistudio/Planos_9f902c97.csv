@@ -1,0 +1,27 @@
+ID,Deck,Emoji,Card_Name,Card_Type_Severity,Trigger Timing,Ability_Effect
+bp-1,Plano,📐,Pontones Encajables,Fin,⌛ Fin,⌛ +2 🏆.
+bp-10,Plano,📐,Catalejo de Bronce,Utilidad,♾️ Pasiva,Puedes ver siempre la carta superior de Eventos.
+bp-11,Plano,📐,Vigas Ensambladas,Motor,🔄 1/ronda,🔄 🛠️ → +1 🪵.
+bp-12,Plano,📐,Red de Arrastre Fluvial,Motor,Ronda Par/Impar,ronda impar: +1 🪸 .
+bp-13,Plano,📐,Cimiento Sumergido,Defensa,💥 Inmediato,1/partida: absorbe la primera 🌊 (sin inhabilitar).
+bp-14,Plano,📐,Puesto de Trueque,Economía,🔄 1/ronda,🔄 1/r: cambia 1 recurso con cualquier jugador a 1:1.
+bp-15,Plano,📐,Faro Portátil,Defensa,🔄 1/ronda,🔄 1/r: mueve 1 🛡️ de un distrito a otro antes de la Marea.
+bp-16,Plano,📐,Escuadra de Carpintero,Economía,🔄 1/ronda,🔄 1/r: 🛠️ cuesta 1 recurso menos.
+bp-17,Plano,📐,El Gran Mapa del Delta,Fin,⌛ Fin,⌛ +3 🏆 si tienes más cartas distrito que cualquier otro jugador en ≥2 distritos.
+bp-18,Plano,📐,Diplomacia de Tetera,Motor,🔄 1/ronda,🔄 1/r: 1 ⭐ → +1 [recurso].
+bp-19,Plano,📐,El Amuleto de la Luna,Defensa,💥 Inmediato,1/partida: −3📈.
+bp-2,Plano,📐,Poleas Suaves,Motor,🔄 1/ronda,🔄 1/r: 🧺 → +1 [recurso].
+bp-20,Plano,📐,El Plan de Willowmere,Fin,⌛ Fin,⌛ +5 🏆 2 o más distritos tienen todos sus cartas reparadas.
+bp-21,Plano,📐,Diques de Piedra Viva,Defensa,♾️ Pasiva,"Al poner 🛡️, +1 defensa temporal a un distrito."
+bp-22,Plano,📐,Canales de Derivación,Mitigación,♾️ Pasiva,"♾️ Si un evento tiene 📈 ≥ +3, reduce −1 📈 (gratis)."
+bp-23,Plano,📐,Arrecife Bioluminiscente,Motor,Fin Ronda,"En Fase 4, si ningún distrito sufrió 🌊, gana 1 ⭐ o 1 🪸."
+bp-24,Plano,📐,Red de Trueque Comunal,Utilidad,🔄 1/ronda,🔄 1/r: gasta 1 ⭐ para cambiar 2 recursos a 1:1.
+bp-25,Plano,📐,Lente de Difracción,Utilidad,🔄 1/ronda,"🔄 1/r: si un espacio fue bloqueado por el D8, paga 1 ⚙️ para ocuparlo."
+bp-26,Plano,📐,Gran Muralla de Willowmere,Fin,⌛ Fin,"⌛ +2 🏆 por distrito con 🧱 ≥ 16; si hay 0 🌊, +4 🏆 adicionales."
+bp-3,Plano,📐,Aliviaderos de Algas,Defensa,💥 Inmediato,1/partida → cancelar 1 🌊.
+bp-4,Plano,📐,Horno de Recalentado,Motor,🔄 1/ronda,🔄 1/r: ⛺ → +1 ⭐.
+bp-5,Plano,📐,Cuarto de Mapas Fluviales,Utilidad,💥 Inmediato,. +1 🎴📐 .
+bp-6,Plano,📐,Dique de Cascallo,Defensa,💥 Inmediato,1/partida: +1 Defensa permanente a un distrito.
+bp-7,Plano,📐,Cabrestante de Marea,Motor,🔄 1/ronda,🔄 1/r: −1 ⚙️ → +1 🪸.
+bp-8,Plano,📐,Pilares Enraizados,Fin,⌛ Fin,⌛ +3 🏆 por cada distrito con 0 🌊.
+bp-9,Plano,📐,Balanza de Tres Platillos,Economía,♾️ Pasiva,Comerciar a 1:1 hasta 2 veces por visita.

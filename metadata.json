@@ -1,0 +1,6 @@
+{
+  "name": "Willowmere — Plano del Tablero Central SVG",
+  "description": "Estudio interactivo de diseño y exportación SVG de precisión milimétrica (560 × 400 mm) para el Tablero Central Fluvial de Willowmere: El Valle de los Sauces.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,17 @@
+﻿arm_id,regla,persona_id,persona_nombre,overflow_perdido_prom,overflow_salvado_calidez,vp_prom,solo_sup_pct,delta_overflow_pct
+C0_Control,Control Actual (con Guía Marea),novato,Novato Familiar,9.09,0,57.61,66.7,0
+C0_Control,Control Actual (con Guía Marea),optimizador,Euro-Optimizador,0.6,0,67.15,53.3,0
+C0_Control,Control Actual (con Guía Marea),altruista,Altruista Comunitario,1.85,0,51.67,100,0
+C0_Control,Control Actual (con Guía Marea),freerider,Oportunista Free-Rider,0.56,0,61,26.7,0
+C0_Control,Control Actual (con Guía Marea),coleccionista,Coleccionista 🏛️/📐,2.16,0,64.83,73.3,0
+C0_Control,Control Actual (con Guía Marea),acaparador,Acaparador Cauteloso,12.05,0,60.53,80,0
+C0_Control,Control Actual (con Guía Marea),explorador,Explorador de Fricción,3.52,0,54.09,83.3,0
+C0_Control,Control Actual (con Guía Marea),veterano,Veterano Adaptativo,0.16,0,69.64,86.7,0
+P3_Cap10Calidez,P3 · 1er Desborde Tope-10 → +1 ⭐,novato,Novato Familiar,9.56,0.01,58.13,66.7,5.2
+P3_Cap10Calidez,P3 · 1er Desborde Tope-10 → +1 ⭐,optimizador,Euro-Optimizador,0.37,0.04,67.36,53.3,-38.3
+P3_Cap10Calidez,P3 · 1er Desborde Tope-10 → +1 ⭐,altruista,Altruista Comunitario,1.97,0,52.57,100,6.5
+P3_Cap10Calidez,P3 · 1er Desborde Tope-10 → +1 ⭐,freerider,Oportunista Free-Rider,0.49,0.04,61.27,26.7,-12.5
+P3_Cap10Calidez,P3 · 1er Desborde Tope-10 → +1 ⭐,coleccionista,Coleccionista 🏛️/📐,2.75,0.01,64.64,73.3,27.3
+P3_Cap10Calidez,P3 · 1er Desborde Tope-10 → +1 ⭐,acaparador,Acaparador Cauteloso,14.61,0.33,58.81,80,21.2
+P3_Cap10Calidez,P3 · 1er Desborde Tope-10 → +1 ⭐,explorador,Explorador de Fricción,2.8,0.53,54.2,83.3,-20.5
+P3_Cap10Calidez,P3 · 1er Desborde Tope-10 → +1 ⭐,veterano,Veterano Adaptativo,0.16,0.01,69.71,86.7,0

@@ -1,0 +1,241 @@
+﻿modo,game_id,persona_id,persona_nombre,guild_id,guild_name,resultado,causa_derrota,ronda_final,estacion_final,marea_max,inundaciones,colapsos,distritos_construidos,monumentos_solo,monumentos_cofin_r1_6,monumentos_cofin_r7_12,planos_tomados,acciones_defensa_publica,acciones_vp_privado,desvios_d8_d12,turnos_muertos,desperdicio_tope_rec,desperdicio_tope_calidez,conversiones_2a1,conversiones_2a1_omitidas,conflictos_decision,reputacion_final,vp_final,rango_solitario
+solitario2,SOL-NOV-01,novato,Novato Familiar,carpinteros,Carpinteros,Victoria,Ninguna,12,Invierno,11,0,0,6,9,2,1,7,23,49,19,1,0,10,3,2,47,9,84,Maestro Hidráulico de Willowmere
+solitario2,SOL-NOV-02,novato,Novato Familiar,canteros,Canteros,Derrota,≥2 Colapsos,7,Otoño,8,9,2,8,2,1,0,3,13,29,24,0,0,0,9,2,27,7,13,Derrota del Valle
+solitario2,SOL-NOV-03,novato,Novato Familiar,fundidores,Fundidores,Victoria,Ninguna,12,Invierno,7,0,0,6,8,1,2,8,20,52,12,0,0,6,13,7,52,9,81,Maestro Hidráulico de Willowmere
+solitario2,SOL-NOV-04,novato,Novato Familiar,mercaderes,Mercaderes,Derrota,Marea ≥14,11,Invierno,14,6,1,12,6,1,1,4,16,48,10,0,0,2,8,14,35,9,60,Derrota del Valle
+solitario2,SOL-NOV-05,novato,Novato Familiar,vigias,Vigías,Victoria,Ninguna,12,Invierno,7,0,0,10,9,2,1,8,14,58,15,0,0,0,9,15,43,9,98,Leyenda del Valle de los Sauces
+solitario2,SOL-NOV-06,novato,Novato Familiar,carpinteros,Carpinteros,Victoria,Ninguna,12,Invierno,12,0,0,9,8,2,1,7,17,54,5,0,0,7,4,14,42,9,92,Maestro Hidráulico de Willowmere
+solitario2,SOL-NOV-07,novato,Novato Familiar,canteros,Canteros,Victoria,Ninguna,12,Invierno,7,0,0,6,9,1,1,8,25,52,13,0,0,0,7,9,36,9,86,Maestro Hidráulico de Willowmere
+solitario2,SOL-NOV-08,novato,Novato Familiar,fundidores,Fundidores,Victoria,Ninguna,12,Invierno,12,8,0,6,6,1,2,8,21,49,27,0,0,10,10,15,42,9,62,Dique Agrietado
+solitario2,SOL-NOV-09,novato,Novato Familiar,mercaderes,Mercaderes,Victoria,Ninguna,12,Invierno,12,0,0,7,9,2,1,8,18,55,14,0,0,5,15,15,43,9,89,Maestro Hidráulico de Willowmere
+solitario2,SOL-NOV-10,novato,Novato Familiar,vigias,Vigías,Victoria,Ninguna,12,Invierno,7,1,0,10,7,2,1,8,13,58,12,0,0,0,9,7,41,9,89,Maestro Hidráulico de Willowmere
+solitario2,SOL-NOV-11,novato,Novato Familiar,carpinteros,Carpinteros,Victoria,Ninguna,12,Invierno,11,6,0,12,6,2,2,8,19,52,21,0,0,7,7,9,46,9,76,Capataz de la Ribera
+solitario2,SOL-NOV-12,novato,Novato Familiar,canteros,Canteros,Derrota,≥2 Colapsos,6,Verano,10,14,4,8,1,1,0,2,10,25,19,0,0,8,0,4,21,5,-13,Derrota del Valle
+solitario2,SOL-NOV-13,novato,Novato Familiar,fundidores,Fundidores,Victoria,Ninguna,12,Invierno,10,1,0,10,4,3,1,8,21,49,22,0,0,2,14,11,42,9,78,Capataz de la Ribera
+solitario2,SOL-NOV-14,novato,Novato Familiar,mercaderes,Mercaderes,Derrota,Marea ≥14,8,Otoño,14,9,0,8,4,2,1,5,8,39,21,0,0,0,8,5,27,8,44,Derrota del Valle
+solitario2,SOL-NOV-15,novato,Novato Familiar,vigias,Vigías,Victoria,Ninguna,12,Invierno,10,0,0,8,10,1,1,6,17,55,21,0,0,0,7,8,44,9,90,Maestro Hidráulico de Willowmere
+solitario2,SOL-NOV-16,novato,Novato Familiar,carpinteros,Carpinteros,Victoria,Ninguna,12,Invierno,10,0,0,8,9,3,0,6,20,54,10,0,0,6,7,8,42,9,89,Maestro Hidráulico de Willowmere
+solitario2,SOL-NOV-17,novato,Novato Familiar,canteros,Canteros,Victoria,Ninguna,12,Invierno,9,2,0,4,9,1,2,7,25,52,7,0,0,7,10,4,47,9,77,Capataz de la Ribera
+solitario2,SOL-NOV-18,novato,Novato Familiar,fundidores,Fundidores,Victoria,Ninguna,12,Invierno,10,2,0,13,4,2,1,7,16,52,16,0,0,9,6,13,41,9,81,Maestro Hidráulico de Willowmere
+solitario2,SOL-NOV-19,novato,Novato Familiar,mercaderes,Mercaderes,Victoria,Ninguna,12,Invierno,12,2,0,11,4,2,2,5,18,50,19,0,0,11,8,11,39,9,72,Capataz de la Ribera
+solitario2,SOL-NOV-20,novato,Novato Familiar,vigias,Vigías,Victoria,Ninguna,12,Invierno,9,0,0,11,8,2,2,8,15,58,16,0,0,2,11,7,46,9,94,Maestro Hidráulico de Willowmere
+solitario2,SOL-NOV-21,novato,Novato Familiar,carpinteros,Carpinteros,Victoria,Ninguna,12,Invierno,10,0,0,6,8,2,1,7,21,50,10,0,0,12,3,7,40,9,83,Maestro Hidráulico de Willowmere
+solitario2,SOL-NOV-22,novato,Novato Familiar,canteros,Canteros,Victoria,Ninguna,12,Invierno,9,3,0,13,2,2,0,5,24,46,18,0,0,4,16,20,40,9,61,Dique Agrietado
+solitario2,SOL-NOV-23,novato,Novato Familiar,fundidores,Fundidores,Victoria,Ninguna,12,Invierno,11,0,0,8,9,1,1,8,20,52,7,0,0,1,7,7,37,9,93,Maestro Hidráulico de Willowmere
+solitario2,SOL-NOV-24,novato,Novato Familiar,mercaderes,Mercaderes,Victoria,Ninguna,12,Invierno,9,4,0,8,7,3,2,4,22,50,14,0,0,4,12,5,46,9,68,Capataz de la Ribera
+solitario2,SOL-NOV-25,novato,Novato Familiar,vigias,Vigías,Victoria,Ninguna,12,Invierno,9,0,0,10,8,2,1,8,17,56,12,0,0,0,11,14,40,9,91,Maestro Hidráulico de Willowmere
+solitario2,SOL-NOV-26,novato,Novato Familiar,carpinteros,Carpinteros,Victoria,Ninguna,12,Invierno,11,1,0,10,6,1,3,5,21,49,13,0,0,3,9,8,46,9,83,Maestro Hidráulico de Willowmere
+solitario2,SOL-NOV-27,novato,Novato Familiar,canteros,Canteros,Victoria,Ninguna,12,Invierno,10,0,0,9,8,2,2,8,18,56,9,0,0,1,9,10,47,9,95,Leyenda del Valle de los Sauces
+solitario2,SOL-NOV-28,novato,Novato Familiar,fundidores,Fundidores,Victoria,Ninguna,12,Invierno,8,0,0,7,6,1,2,8,22,47,24,1,0,0,14,16,41,9,77,Capataz de la Ribera
+solitario2,SOL-NOV-29,novato,Novato Familiar,mercaderes,Mercaderes,Derrota,≥2 Colapsos,9,Invierno,9,11,3,9,1,2,1,4,15,34,12,0,0,12,3,12,30,7,14,Derrota del Valle
+solitario2,SOL-NOV-30,novato,Novato Familiar,vigias,Vigías,Victoria,Ninguna,12,Invierno,10,1,0,8,7,3,1,8,20,52,14,0,0,0,11,18,42,9,82,Maestro Hidráulico de Willowmere
+solitario2,SOL-OPT-01,optimizador,Euro-Optimizador,carpinteros,Carpinteros,Derrota,≥2 Colapsos,5,Verano,11,9,2,9,0,1,0,3,4,22,10,0,0,0,3,0,14,3,11,Derrota del Valle
+solitario2,SOL-OPT-02,optimizador,Euro-Optimizador,canteros,Canteros,Derrota,≥2 Colapsos,9,Invierno,14,11,3,13,4,2,0,5,11,43,10,0,0,0,4,1,15,9,37,Derrota del Valle
+solitario2,SOL-OPT-03,optimizador,Euro-Optimizador,fundidores,Fundidores,Derrota,≥4 🌊 en 1 distrito,9,Invierno,15,14,3,10,4,2,1,8,9,43,6,0,0,0,8,1,22,9,31,Derrota del Valle
+solitario2,SOL-OPT-04,optimizador,Euro-Optimizador,mercaderes,Mercaderes,Victoria,Ninguna,12,Invierno,13,6,1,9,9,1,2,8,17,55,20,0,0,0,11,0,25,9,73,Capataz de la Ribera
+solitario2,SOL-OPT-05,optimizador,Euro-Optimizador,vigias,Vigías,Derrota,≥2 Colapsos,3,Primavera,5,6,2,8,0,0,0,1,0,15,6,0,0,0,1,0,4,2,3,Derrota del Valle
+solitario2,SOL-OPT-06,optimizador,Euro-Optimizador,carpinteros,Carpinteros,Derrota,≥4 🌊 en 1 distrito,9,Invierno,13,11,2,8,7,1,1,5,15,39,8,0,0,0,9,0,24,9,39,Derrota del Valle
+solitario2,SOL-OPT-07,optimizador,Euro-Optimizador,canteros,Canteros,Derrota,≥2 Colapsos,7,Otoño,8,11,2,9,1,1,1,7,11,31,13,0,0,0,8,0,23,7,19,Derrota del Valle
+solitario2,SOL-OPT-08,optimizador,Euro-Optimizador,fundidores,Fundidores,Derrota,≥4 🌊 en 1 distrito,6,Verano,11,11,2,11,2,1,0,5,4,29,14,0,0,0,1,0,11,5,21,Derrota del Valle
+solitario2,SOL-OPT-09,optimizador,Euro-Optimizador,mercaderes,Mercaderes,Derrota,Marea ≥14,9,Invierno,14,6,0,9,7,1,1,6,10,44,12,0,0,0,7,0,19,9,64,Derrota del Valle
+solitario2,SOL-OPT-10,optimizador,Euro-Optimizador,vigias,Vigías,Victoria,Ninguna,12,Invierno,7,1,0,12,10,1,1,7,13,60,18,0,0,0,7,0,29,9,99,Leyenda del Valle de los Sauces
+solitario2,SOL-OPT-11,optimizador,Euro-Optimizador,carpinteros,Carpinteros,Victoria,Ninguna,12,Invierno,12,0,0,12,10,1,1,6,16,56,14,0,0,0,6,0,28,9,101,Leyenda del Valle de los Sauces
+solitario2,SOL-OPT-12,optimizador,Euro-Optimizador,canteros,Canteros,Derrota,≥2 Colapsos,9,Invierno,12,13,3,8,5,1,1,6,17,40,31,0,0,0,3,0,26,9,28,Derrota del Valle
+solitario2,SOL-OPT-13,optimizador,Euro-Optimizador,fundidores,Fundidores,Derrota,≥4 🌊 en 1 distrito,8,Otoño,12,14,3,12,2,1,0,7,7,37,20,0,0,0,3,0,18,8,21,Derrota del Valle
+solitario2,SOL-OPT-14,optimizador,Euro-Optimizador,mercaderes,Mercaderes,Victoria,Ninguna,12,Invierno,13,2,0,7,10,1,1,8,17,56,14,0,0,0,11,0,30,9,87,Maestro Hidráulico de Willowmere
+solitario2,SOL-OPT-15,optimizador,Euro-Optimizador,vigias,Vigías,Victoria,Ninguna,12,Invierno,11,5,1,9,9,2,1,8,16,56,19,0,0,0,11,0,29,9,79,Capataz de la Ribera
+solitario2,SOL-OPT-16,optimizador,Euro-Optimizador,carpinteros,Carpinteros,Derrota,Marea ≥14,10,Invierno,14,4,0,9,9,1,1,6,15,46,18,0,0,0,8,0,29,9,74,Derrota del Valle
+solitario2,SOL-OPT-17,optimizador,Euro-Optimizador,canteros,Canteros,Victoria,Ninguna,12,Invierno,11,3,0,13,4,1,1,8,16,54,19,0,0,0,7,0,36,9,82,Maestro Hidráulico de Willowmere
+solitario2,SOL-OPT-18,optimizador,Euro-Optimizador,fundidores,Fundidores,Derrota,≥2 Colapsos,4,Verano,9,14,4,9,0,0,0,5,1,19,3,0,0,0,3,0,11,2,-15,Derrota del Valle
+solitario2,SOL-OPT-19,optimizador,Euro-Optimizador,mercaderes,Mercaderes,Derrota,≥2 Colapsos,9,Invierno,14,11,2,9,3,2,2,8,10,41,5,1,0,0,6,0,23,9,35,Derrota del Valle
+solitario2,SOL-OPT-20,optimizador,Euro-Optimizador,vigias,Vigías,Victoria,Ninguna,12,Invierno,10,5,0,11,8,2,2,7,15,58,12,0,0,0,9,0,26,9,86,Maestro Hidráulico de Willowmere
+solitario2,SOL-OPT-21,optimizador,Euro-Optimizador,carpinteros,Carpinteros,Victoria,Ninguna,12,Invierno,13,8,1,13,10,1,1,5,15,57,14,0,0,0,9,0,24,9,78,Capataz de la Ribera
+solitario2,SOL-OPT-22,optimizador,Euro-Optimizador,canteros,Canteros,Derrota,≥2 Colapsos,12,Invierno,13,10,2,11,7,2,1,5,22,54,22,0,0,0,8,0,30,9,56,Derrota del Valle
+solitario2,SOL-OPT-23,optimizador,Euro-Optimizador,fundidores,Fundidores,Derrota,≥2 Colapsos,8,Otoño,12,12,2,12,4,2,0,6,8,38,10,0,0,0,1,0,15,7,33,Derrota del Valle
+solitario2,SOL-OPT-24,optimizador,Euro-Optimizador,mercaderes,Mercaderes,Derrota,≥4 🌊 en 1 distrito,11,Invierno,14,13,2,7,6,2,1,8,18,47,14,0,0,0,14,0,29,9,37,Derrota del Valle
+solitario2,SOL-OPT-25,optimizador,Euro-Optimizador,vigias,Vigías,Victoria,Ninguna,12,Invierno,10,4,0,13,9,2,0,7,13,59,8,0,0,0,9,1,39,9,90,Maestro Hidráulico de Willowmere
+solitario2,SOL-OPT-26,optimizador,Euro-Optimizador,carpinteros,Carpinteros,Derrota,Marea ≥14,10,Invierno,14,2,0,8,10,2,0,7,12,50,15,0,0,0,4,0,24,9,87,Derrota del Valle
+solitario2,SOL-OPT-27,optimizador,Euro-Optimizador,canteros,Canteros,Victoria,Ninguna,12,Invierno,10,5,0,11,7,2,2,6,22,56,14,0,0,0,15,0,35,9,77,Capataz de la Ribera
+solitario2,SOL-OPT-28,optimizador,Euro-Optimizador,fundidores,Fundidores,Derrota,≥4 🌊 en 1 distrito,9,Invierno,14,14,4,11,4,1,1,8,10,41,22,0,0,0,6,0,25,9,29,Derrota del Valle
+solitario2,SOL-OPT-29,optimizador,Euro-Optimizador,mercaderes,Mercaderes,Derrota,≥4 🌊 en 1 distrito,7,Otoño,11,12,3,10,2,1,0,4,7,31,10,0,0,0,5,0,20,7,12,Derrota del Valle
+solitario2,SOL-OPT-30,optimizador,Euro-Optimizador,vigias,Vigías,Derrota,≥4 🌊 en 1 distrito,7,Otoño,10,12,1,10,3,1,0,5,7,32,13,0,0,0,2,0,16,7,24,Derrota del Valle
+solitario2,SOL-ALT-01,altruista,Altruista Comunitario,carpinteros,Carpinteros,Victoria,Ninguna,12,Invierno,5,0,0,6,10,2,0,1,27,46,5,0,0,3,12,0,42,9,73,Capataz de la Ribera
+solitario2,SOL-ALT-02,altruista,Altruista Comunitario,canteros,Canteros,Victoria,Ninguna,12,Invierno,11,0,0,4,10,1,1,2,31,46,11,0,0,1,10,1,38,9,73,Capataz de la Ribera
+solitario2,SOL-ALT-03,altruista,Altruista Comunitario,fundidores,Fundidores,Victoria,Ninguna,12,Invierno,11,0,0,8,10,1,1,4,24,48,13,0,0,0,10,1,33,9,85,Maestro Hidráulico de Willowmere
+solitario2,SOL-ALT-04,altruista,Altruista Comunitario,mercaderes,Mercaderes,Victoria,Ninguna,12,Invierno,11,0,0,7,10,1,1,3,25,47,9,0,0,1,17,1,34,9,79,Capataz de la Ribera
+solitario2,SOL-ALT-05,altruista,Altruista Comunitario,vigias,Vigías,Victoria,Ninguna,12,Invierno,7,2,0,10,7,2,0,2,23,46,7,0,0,0,15,4,32,9,69,Capataz de la Ribera
+solitario2,SOL-ALT-06,altruista,Altruista Comunitario,carpinteros,Carpinteros,Victoria,Ninguna,12,Invierno,9,0,0,7,10,1,1,1,26,47,4,0,0,0,14,1,36,9,80,Maestro Hidráulico de Willowmere
+solitario2,SOL-ALT-07,altruista,Altruista Comunitario,canteros,Canteros,Victoria,Ninguna,12,Invierno,12,0,0,8,8,2,2,1,29,50,13,0,0,0,9,3,41,9,77,Capataz de la Ribera
+solitario2,SOL-ALT-08,altruista,Altruista Comunitario,fundidores,Fundidores,Derrota,≥2 Colapsos,11,Invierno,14,9,2,7,8,1,2,5,23,45,25,0,0,0,13,0,26,9,48,Derrota del Valle
+solitario2,SOL-ALT-09,altruista,Altruista Comunitario,mercaderes,Mercaderes,Victoria,Ninguna,12,Invierno,9,1,0,6,9,1,2,2,29,46,5,0,0,0,16,2,35,9,70,Capataz de la Ribera
+solitario2,SOL-ALT-10,altruista,Altruista Comunitario,vigias,Vigías,Victoria,Ninguna,12,Invierno,7,0,0,4,8,2,2,3,25,47,4,0,0,0,12,1,41,9,73,Capataz de la Ribera
+solitario2,SOL-ALT-11,altruista,Altruista Comunitario,carpinteros,Carpinteros,Victoria,Ninguna,12,Invierno,8,0,0,8,10,1,1,4,24,50,11,0,0,0,10,1,44,9,88,Maestro Hidráulico de Willowmere
+solitario2,SOL-ALT-12,altruista,Altruista Comunitario,canteros,Canteros,Victoria,Ninguna,12,Invierno,11,3,0,10,8,1,3,3,25,49,5,0,0,0,14,1,34,9,74,Capataz de la Ribera
+solitario2,SOL-ALT-13,altruista,Altruista Comunitario,fundidores,Fundidores,Victoria,Ninguna,12,Invierno,7,0,0,4,9,1,1,7,28,44,4,0,0,0,14,2,40,9,78,Capataz de la Ribera
+solitario2,SOL-ALT-14,altruista,Altruista Comunitario,mercaderes,Mercaderes,Victoria,Ninguna,12,Invierno,11,0,0,6,9,2,1,3,24,48,12,0,0,1,17,4,32,9,78,Capataz de la Ribera
+solitario2,SOL-ALT-15,altruista,Altruista Comunitario,vigias,Vigías,Victoria,Ninguna,12,Invierno,6,0,0,8,10,1,1,3,25,48,8,0,0,0,14,2,40,9,80,Maestro Hidráulico de Willowmere
+solitario2,SOL-ALT-16,altruista,Altruista Comunitario,carpinteros,Carpinteros,Victoria,Ninguna,12,Invierno,7,0,0,9,9,1,2,4,21,51,12,0,0,1,11,1,41,9,90,Maestro Hidráulico de Willowmere
+solitario2,SOL-ALT-17,altruista,Altruista Comunitario,canteros,Canteros,Victoria,Ninguna,12,Invierno,6,1,0,3,9,1,2,2,33,44,3,0,0,5,10,2,38,9,64,Dique Agrietado
+solitario2,SOL-ALT-18,altruista,Altruista Comunitario,fundidores,Fundidores,Victoria,Ninguna,12,Invierno,10,0,0,6,9,2,1,7,25,48,11,0,0,0,13,0,34,9,86,Maestro Hidráulico de Willowmere
+solitario2,SOL-ALT-19,altruista,Altruista Comunitario,mercaderes,Mercaderes,Victoria,Ninguna,12,Invierno,11,0,0,4,9,2,1,5,26,47,7,0,0,0,9,1,37,9,78,Capataz de la Ribera
+solitario2,SOL-ALT-20,altruista,Altruista Comunitario,vigias,Vigías,Victoria,Ninguna,12,Invierno,11,1,0,5,10,2,0,5,25,48,13,0,0,0,11,1,41,9,78,Capataz de la Ribera
+solitario2,SOL-ALT-21,altruista,Altruista Comunitario,carpinteros,Carpinteros,Derrota,≥2 Colapsos,7,Otoño,10,13,4,10,2,1,0,1,11,28,12,0,0,0,8,2,18,4,-6,Derrota del Valle
+solitario2,SOL-ALT-22,altruista,Altruista Comunitario,canteros,Canteros,Victoria,Ninguna,12,Invierno,9,0,0,4,10,1,1,2,32,44,8,0,0,2,16,0,38,9,70,Capataz de la Ribera
+solitario2,SOL-ALT-23,altruista,Altruista Comunitario,fundidores,Fundidores,Victoria,Ninguna,12,Invierno,11,0,0,7,9,1,2,5,25,49,3,0,0,0,9,2,33,9,84,Maestro Hidráulico de Willowmere
+solitario2,SOL-ALT-24,altruista,Altruista Comunitario,mercaderes,Mercaderes,Derrota,Marea ≥14,12,Invierno,14,4,0,9,10,2,0,1,22,50,15,0,0,0,14,3,30,9,71,Derrota del Valle
+solitario2,SOL-ALT-25,altruista,Altruista Comunitario,vigias,Vigías,Victoria,Ninguna,12,Invierno,7,3,0,7,9,2,1,5,25,48,12,0,0,0,10,2,31,9,75,Capataz de la Ribera
+solitario2,SOL-ALT-26,altruista,Altruista Comunitario,carpinteros,Carpinteros,Victoria,Ninguna,12,Invierno,11,0,0,6,10,2,0,4,25,49,10,0,0,0,12,0,37,9,84,Maestro Hidráulico de Willowmere
+solitario2,SOL-ALT-27,altruista,Altruista Comunitario,canteros,Canteros,Victoria,Ninguna,12,Invierno,11,0,0,4,8,1,3,3,30,46,12,0,0,3,13,0,24,9,68,Capataz de la Ribera
+solitario2,SOL-ALT-28,altruista,Altruista Comunitario,fundidores,Fundidores,Derrota,≥4 🌊 en 1 distrito,5,Verano,8,11,2,6,1,1,0,3,8,19,12,0,0,0,5,0,12,3,-1,Derrota del Valle
+solitario2,SOL-ALT-29,altruista,Altruista Comunitario,mercaderes,Mercaderes,Victoria,Ninguna,12,Invierno,9,0,0,5,9,1,2,3,25,47,10,0,0,1,14,0,36,9,77,Capataz de la Ribera
+solitario2,SOL-ALT-30,altruista,Altruista Comunitario,vigias,Vigías,Victoria,Ninguna,12,Invierno,5,0,0,8,9,2,1,2,21,51,12,0,0,1,10,3,42,9,82,Maestro Hidráulico de Willowmere
+solitario2,SOL-FRE-01,freerider,Oportunista Free-Rider,carpinteros,Carpinteros,Victoria,Ninguna,12,Invierno,12,0,0,9,9,2,1,8,14,58,5,0,0,0,7,1,35,9,101,Leyenda del Valle de los Sauces
+solitario2,SOL-FRE-02,freerider,Oportunista Free-Rider,canteros,Canteros,Derrota,≥2 Colapsos,7,Otoño,11,15,5,5,6,2,0,6,10,34,10,0,0,0,5,0,16,9,8,Derrota del Valle
+solitario2,SOL-FRE-03,freerider,Oportunista Free-Rider,fundidores,Fundidores,Derrota,≥4 🌊 en 1 distrito,9,Invierno,12,6,1,7,7,2,0,8,12,42,25,0,0,0,4,0,24,9,63,Derrota del Valle
+solitario2,SOL-FRE-04,freerider,Oportunista Free-Rider,mercaderes,Mercaderes,Derrota,≥2 Colapsos,8,Otoño,11,11,2,7,5,1,1,5,9,38,6,0,0,0,5,1,18,9,32,Derrota del Valle
+solitario2,SOL-FRE-05,freerider,Oportunista Free-Rider,vigias,Vigías,Victoria,Ninguna,12,Invierno,8,0,0,10,10,1,1,8,12,60,9,0,0,0,10,1,30,9,103,Leyenda del Valle de los Sauces
+solitario2,SOL-FRE-06,freerider,Oportunista Free-Rider,carpinteros,Carpinteros,Derrota,≥2 Colapsos,4,Verano,11,12,3,6,1,1,0,5,3,19,6,0,0,0,0,0,14,2,-3,Derrota del Valle
+solitario2,SOL-FRE-07,freerider,Oportunista Free-Rider,canteros,Canteros,Derrota,≥2 Colapsos,5,Verano,11,13,3,6,2,1,0,5,6,24,10,0,0,0,3,0,12,5,-2,Derrota del Valle
+solitario2,SOL-FRE-08,freerider,Oportunista Free-Rider,fundidores,Fundidores,Derrota,≥2 Colapsos,10,Invierno,15,14,4,8,8,1,1,8,11,49,13,0,0,0,3,0,22,9,39,Derrota del Valle
+solitario2,SOL-FRE-09,freerider,Oportunista Free-Rider,mercaderes,Mercaderes,Derrota,≥2 Colapsos,4,Verano,11,12,2,7,2,1,0,2,3,20,7,0,0,0,3,0,10,4,1,Derrota del Valle
+solitario2,SOL-FRE-10,freerider,Oportunista Free-Rider,vigias,Vigías,Victoria,Ninguna,12,Invierno,7,0,0,8,9,1,2,8,14,57,6,1,0,0,9,1,31,9,94,Maestro Hidráulico de Willowmere
+solitario2,SOL-FRE-11,freerider,Oportunista Free-Rider,carpinteros,Carpinteros,Victoria,Ninguna,12,Invierno,13,5,0,11,10,2,0,8,16,56,13,0,0,0,9,1,39,9,91,Maestro Hidráulico de Willowmere
+solitario2,SOL-FRE-12,freerider,Oportunista Free-Rider,canteros,Canteros,Victoria,Ninguna,12,Invierno,12,3,0,11,9,2,1,8,16,58,9,0,0,0,8,0,31,9,95,Leyenda del Valle de los Sauces
+solitario2,SOL-FRE-13,freerider,Oportunista Free-Rider,fundidores,Fundidores,Derrota,Marea ≥14,9,Invierno,14,5,0,7,8,2,1,7,12,44,3,0,0,0,5,0,30,9,74,Derrota del Valle
+solitario2,SOL-FRE-14,freerider,Oportunista Free-Rider,mercaderes,Mercaderes,Victoria,Ninguna,12,Invierno,14,3,0,10,10,2,0,8,15,57,13,0,0,0,10,0,39,9,94,Maestro Hidráulico de Willowmere
+solitario2,SOL-FRE-15,freerider,Oportunista Free-Rider,vigias,Vigías,Victoria,Ninguna,12,Invierno,11,6,0,11,10,2,0,6,14,58,10,0,0,0,8,0,33,9,86,Maestro Hidráulico de Willowmere
+solitario2,SOL-FRE-16,freerider,Oportunista Free-Rider,carpinteros,Carpinteros,Derrota,≥2 Colapsos,12,Invierno,14,7,2,13,9,1,2,7,15,58,11,0,0,0,7,2,37,9,83,Derrota del Valle
+solitario2,SOL-FRE-17,freerider,Oportunista Free-Rider,canteros,Canteros,Victoria,Ninguna,12,Invierno,11,1,0,9,9,1,2,8,20,57,16,0,0,0,9,0,29,9,95,Leyenda del Valle de los Sauces
+solitario2,SOL-FRE-18,freerider,Oportunista Free-Rider,fundidores,Fundidores,Victoria,Ninguna,12,Invierno,13,5,0,8,10,1,1,8,18,54,27,0,0,0,9,0,30,9,81,Maestro Hidráulico de Willowmere
+solitario2,SOL-FRE-19,freerider,Oportunista Free-Rider,mercaderes,Mercaderes,Victoria,Ninguna,12,Invierno,12,2,0,8,9,2,1,8,16,56,12,0,0,0,12,0,44,9,89,Maestro Hidráulico de Willowmere
+solitario2,SOL-FRE-20,freerider,Oportunista Free-Rider,vigias,Vigías,Derrota,≥4 🌊 en 1 distrito,11,Invierno,12,8,1,8,8,1,2,8,15,51,11,0,0,0,9,0,29,9,65,Derrota del Valle
+solitario2,SOL-FRE-21,freerider,Oportunista Free-Rider,carpinteros,Carpinteros,Derrota,≥2 Colapsos,4,Verano,6,13,3,6,1,1,0,4,3,20,8,0,0,0,2,0,11,2,-5,Derrota del Valle
+solitario2,SOL-FRE-22,freerider,Oportunista Free-Rider,canteros,Canteros,Derrota,≥2 Colapsos,6,Verano,12,15,5,7,2,1,0,4,7,28,7,0,0,0,4,0,16,5,-13,Derrota del Valle
+solitario2,SOL-FRE-23,freerider,Oportunista Free-Rider,fundidores,Fundidores,Derrota,≥2 Colapsos,4,Verano,7,7,2,5,0,1,0,6,2,19,9,0,0,0,2,0,11,3,11,Derrota del Valle
+solitario2,SOL-FRE-24,freerider,Oportunista Free-Rider,mercaderes,Mercaderes,Derrota,≥2 Colapsos,8,Otoño,12,10,2,7,7,1,1,5,10,39,6,0,0,0,8,0,26,9,43,Derrota del Valle
+solitario2,SOL-FRE-25,freerider,Oportunista Free-Rider,vigias,Vigías,Victoria,Ninguna,12,Invierno,11,0,0,10,9,1,2,8,13,58,11,1,0,0,9,0,36,9,98,Leyenda del Valle de los Sauces
+solitario2,SOL-FRE-26,freerider,Oportunista Free-Rider,carpinteros,Carpinteros,Derrota,≥2 Colapsos,9,Invierno,12,9,2,7,8,2,0,8,13,43,16,0,0,0,3,2,33,9,56,Derrota del Valle
+solitario2,SOL-FRE-27,freerider,Oportunista Free-Rider,canteros,Canteros,Derrota,≥2 Colapsos,9,Invierno,15,13,3,9,6,2,0,7,13,43,4,0,0,0,4,0,23,9,35,Derrota del Valle
+solitario2,SOL-FRE-28,freerider,Oportunista Free-Rider,fundidores,Fundidores,Derrota,≥4 🌊 en 1 distrito,4,Verano,7,9,2,5,2,1,0,5,3,20,13,0,0,0,2,0,14,4,11,Derrota del Valle
+solitario2,SOL-FRE-29,freerider,Oportunista Free-Rider,mercaderes,Mercaderes,Victoria,Ninguna,12,Invierno,11,9,1,9,9,1,2,8,15,58,19,0,0,0,15,0,34,9,69,Capataz de la Ribera
+solitario2,SOL-FRE-30,freerider,Oportunista Free-Rider,vigias,Vigías,Victoria,Ninguna,12,Invierno,11,5,0,10,7,1,2,8,15,55,12,0,0,0,9,1,30,9,79,Capataz de la Ribera
+solitario2,SOL-COL-01,coleccionista,Coleccionista 🏛️/📐,carpinteros,Carpinteros,Derrota,≥2 Colapsos,5,Verano,10,11,3,5,3,1,0,5,7,22,10,0,0,0,5,2,12,7,6,Derrota del Valle
+solitario2,SOL-COL-02,coleccionista,Coleccionista 🏛️/📐,canteros,Canteros,Victoria,Ninguna,12,Invierno,12,2,0,6,10,1,1,8,24,55,22,0,0,0,11,2,22,9,85,Maestro Hidráulico de Willowmere
+solitario2,SOL-COL-03,coleccionista,Coleccionista 🏛️/📐,fundidores,Fundidores,Victoria,Ninguna,12,Invierno,10,0,0,5,10,1,1,8,18,54,12,0,0,0,8,1,32,9,92,Maestro Hidráulico de Willowmere
+solitario2,SOL-COL-04,coleccionista,Coleccionista 🏛️/📐,mercaderes,Mercaderes,Derrota,≥2 Colapsos,9,Invierno,17,15,5,6,9,2,0,8,11,45,20,0,0,0,6,4,16,9,29,Derrota del Valle
+solitario2,SOL-COL-05,coleccionista,Coleccionista 🏛️/📐,vigias,Vigías,Victoria,Ninguna,12,Invierno,10,0,0,8,10,1,1,8,16,57,16,0,0,0,11,2,25,9,93,Maestro Hidráulico de Willowmere
+solitario2,SOL-COL-06,coleccionista,Coleccionista 🏛️/📐,carpinteros,Carpinteros,Derrota,Marea ≥14,9,Invierno,14,4,0,5,10,2,0,7,14,43,15,0,0,0,9,1,16,9,71,Derrota del Valle
+solitario2,SOL-COL-07,coleccionista,Coleccionista 🏛️/📐,canteros,Canteros,Derrota,≥2 Colapsos,7,Otoño,11,13,3,5,4,2,0,6,13,31,10,0,0,0,4,2,15,9,13,Derrota del Valle
+solitario2,SOL-COL-08,coleccionista,Coleccionista 🏛️/📐,fundidores,Fundidores,Derrota,≥4 🌊 en 1 distrito,9,Invierno,12,11,2,5,6,1,2,8,14,40,15,0,0,0,8,5,18,9,39,Derrota del Valle
+solitario2,SOL-COL-09,coleccionista,Coleccionista 🏛️/📐,mercaderes,Mercaderes,Derrota,≥4 🌊 en 1 distrito,10,Invierno,13,10,1,6,8,1,1,8,14,46,13,0,0,0,7,1,21,9,55,Derrota del Valle
+solitario2,SOL-COL-10,coleccionista,Coleccionista 🏛️/📐,vigias,Vigías,Victoria,Ninguna,12,Invierno,11,4,0,7,10,1,1,8,14,59,22,0,0,0,12,2,29,9,83,Maestro Hidráulico de Willowmere
+solitario2,SOL-COL-11,coleccionista,Coleccionista 🏛️/📐,carpinteros,Carpinteros,Victoria,Ninguna,12,Invierno,11,1,0,11,10,1,1,8,14,58,14,0,0,0,5,1,30,9,106,Leyenda del Valle de los Sauces
+solitario2,SOL-COL-12,coleccionista,Coleccionista 🏛️/📐,canteros,Canteros,Derrota,≥2 Colapsos,4,Verano,10,13,3,3,0,3,0,5,7,18,3,0,0,0,2,0,11,5,-12,Derrota del Valle
+solitario2,SOL-COL-13,coleccionista,Coleccionista 🏛️/📐,fundidores,Fundidores,Derrota,≥2 Colapsos,8,Otoño,10,11,2,4,7,2,0,8,12,37,11,0,0,0,4,2,16,9,39,Derrota del Valle
+solitario2,SOL-COL-14,coleccionista,Coleccionista 🏛️/📐,mercaderes,Mercaderes,Victoria,Ninguna,12,Invierno,13,1,0,8,10,1,1,8,15,57,13,0,0,0,11,2,32,9,95,Leyenda del Valle de los Sauces
+solitario2,SOL-COL-15,coleccionista,Coleccionista 🏛️/📐,vigias,Vigías,Victoria,Ninguna,12,Invierno,9,0,0,8,9,2,1,8,12,60,7,0,0,0,6,0,26,9,98,Leyenda del Valle de los Sauces
+solitario2,SOL-COL-16,coleccionista,Coleccionista 🏛️/📐,carpinteros,Carpinteros,Victoria,Ninguna,12,Invierno,14,2,0,10,10,2,0,8,16,57,19,0,0,0,7,0,31,9,99,Leyenda del Valle de los Sauces
+solitario2,SOL-COL-17,coleccionista,Coleccionista 🏛️/📐,canteros,Canteros,Derrota,≥2 Colapsos,6,Verano,11,14,4,5,3,1,0,5,12,27,6,0,0,0,6,0,15,8,-6,Derrota del Valle
+solitario2,SOL-COL-18,coleccionista,Coleccionista 🏛️/📐,fundidores,Fundidores,Victoria,Ninguna,12,Invierno,12,6,0,8,8,1,3,8,15,57,15,0,0,0,10,2,29,9,78,Capataz de la Ribera
+solitario2,SOL-COL-19,coleccionista,Coleccionista 🏛️/📐,mercaderes,Mercaderes,Derrota,≥4 🌊 en 1 distrito,12,Invierno,14,8,1,8,10,1,1,8,15,57,17,0,0,0,12,3,29,9,75,Derrota del Valle
+solitario2,SOL-COL-20,coleccionista,Coleccionista 🏛️/📐,vigias,Vigías,Victoria,Ninguna,12,Invierno,10,0,0,10,8,2,2,8,13,60,5,0,0,0,8,2,27,9,96,Leyenda del Valle de los Sauces
+solitario2,SOL-COL-21,coleccionista,Coleccionista 🏛️/📐,carpinteros,Carpinteros,Victoria,Ninguna,12,Invierno,12,0,0,10,10,1,1,8,14,58,6,0,0,0,4,0,26,9,106,Leyenda del Valle de los Sauces
+solitario2,SOL-COL-22,coleccionista,Coleccionista 🏛️/📐,canteros,Canteros,Victoria,Ninguna,12,Invierno,9,1,0,5,9,1,2,8,28,53,15,0,0,0,10,6,24,9,82,Maestro Hidráulico de Willowmere
+solitario2,SOL-COL-23,coleccionista,Coleccionista 🏛️/📐,fundidores,Fundidores,Victoria,Ninguna,12,Invierno,14,2,0,7,8,1,3,8,18,54,10,0,0,0,11,3,18,9,84,Maestro Hidráulico de Willowmere
+solitario2,SOL-COL-24,coleccionista,Coleccionista 🏛️/📐,mercaderes,Mercaderes,Derrota,≥2 Colapsos,11,Invierno,13,11,2,4,10,1,1,8,18,49,19,0,0,0,16,7,26,9,50,Derrota del Valle
+solitario2,SOL-COL-25,coleccionista,Coleccionista 🏛️/📐,vigias,Vigías,Victoria,Ninguna,12,Invierno,7,0,0,7,9,2,1,8,13,59,14,0,0,0,10,2,21,9,94,Maestro Hidráulico de Willowmere
+solitario2,SOL-COL-26,coleccionista,Coleccionista 🏛️/📐,carpinteros,Carpinteros,Victoria,Ninguna,12,Invierno,12,0,0,7,10,1,1,8,17,56,11,0,0,0,10,3,28,9,95,Leyenda del Valle de los Sauces
+solitario2,SOL-COL-27,coleccionista,Coleccionista 🏛️/📐,canteros,Canteros,Derrota,≥2 Colapsos,9,Invierno,14,13,4,5,8,1,1,7,15,43,7,0,0,0,3,3,17,9,28,Derrota del Valle
+solitario2,SOL-COL-28,coleccionista,Coleccionista 🏛️/📐,fundidores,Fundidores,Derrota,≥4 🌊 en 1 distrito,10,Invierno,14,12,1,6,5,3,0,8,18,40,8,0,0,0,13,7,16,9,39,Derrota del Valle
+solitario2,SOL-COL-29,coleccionista,Coleccionista 🏛️/📐,mercaderes,Mercaderes,Victoria,Ninguna,12,Invierno,13,6,0,7,9,2,1,8,18,54,24,1,0,0,19,3,25,9,72,Capataz de la Ribera
+solitario2,SOL-COL-30,coleccionista,Coleccionista 🏛️/📐,vigias,Vigías,Victoria,Ninguna,12,Invierno,8,10,1,6,10,1,1,8,17,55,19,0,0,0,9,3,29,9,63,Dique Agrietado
+solitario2,SOL-ACA-01,acaparador,Acaparador Cauteloso,carpinteros,Carpinteros,Victoria,Ninguna,12,Invierno,12,0,0,9,10,1,1,4,16,56,7,0,0,7,3,1,51,9,99,Leyenda del Valle de los Sauces
+solitario2,SOL-ACA-02,acaparador,Acaparador Cauteloso,canteros,Canteros,Victoria,Ninguna,12,Invierno,10,1,0,4,7,1,2,6,29,49,15,0,0,10,5,8,44,9,70,Capataz de la Ribera
+solitario2,SOL-ACA-03,acaparador,Acaparador Cauteloso,fundidores,Fundidores,Victoria,Ninguna,12,Invierno,10,2,0,4,8,1,3,8,23,49,11,0,0,10,10,9,39,9,75,Capataz de la Ribera
+solitario2,SOL-ACA-04,acaparador,Acaparador Cauteloso,mercaderes,Mercaderes,Victoria,Ninguna,12,Invierno,13,6,0,6,10,2,0,8,19,53,16,0,0,5,8,14,43,9,77,Capataz de la Ribera
+solitario2,SOL-ACA-05,acaparador,Acaparador Cauteloso,vigias,Vigías,Victoria,Ninguna,12,Invierno,8,0,0,6,10,1,1,4,15,57,6,0,0,4,6,11,41,9,88,Maestro Hidráulico de Willowmere
+solitario2,SOL-ACA-06,acaparador,Acaparador Cauteloso,carpinteros,Carpinteros,Victoria,Ninguna,12,Invierno,12,0,0,6,10,1,1,6,16,56,8,0,0,3,7,11,41,9,96,Leyenda del Valle de los Sauces
+solitario2,SOL-ACA-07,acaparador,Acaparador Cauteloso,canteros,Canteros,Victoria,Ninguna,12,Invierno,12,0,0,7,9,2,1,4,22,53,14,0,0,11,0,0,49,9,87,Maestro Hidráulico de Willowmere
+solitario2,SOL-ACA-08,acaparador,Acaparador Cauteloso,fundidores,Fundidores,Derrota,≥4 🌊 en 1 distrito,12,Invierno,14,6,1,7,10,1,1,7,19,53,17,0,0,3,10,7,40,9,75,Derrota del Valle
+solitario2,SOL-ACA-09,acaparador,Acaparador Cauteloso,mercaderes,Mercaderes,Derrota,≥4 🌊 en 1 distrito,8,Otoño,9,10,1,4,5,1,0,4,14,33,20,0,0,5,3,10,27,9,29,Derrota del Valle
+solitario2,SOL-ACA-10,acaparador,Acaparador Cauteloso,vigias,Vigías,Victoria,Ninguna,12,Invierno,10,0,0,8,9,2,1,4,17,55,10,0,0,9,0,3,46,9,88,Maestro Hidráulico de Willowmere
+solitario2,SOL-ACA-11,acaparador,Acaparador Cauteloso,carpinteros,Carpinteros,Victoria,Ninguna,12,Invierno,11,0,0,4,9,1,2,8,23,50,16,0,0,2,12,9,39,9,84,Maestro Hidráulico de Willowmere
+solitario2,SOL-ACA-12,acaparador,Acaparador Cauteloso,canteros,Canteros,Victoria,Ninguna,12,Invierno,10,0,0,5,10,1,1,7,21,55,5,0,0,18,0,14,41,9,87,Maestro Hidráulico de Willowmere
+solitario2,SOL-ACA-13,acaparador,Acaparador Cauteloso,fundidores,Fundidores,Derrota,≥2 Colapsos,6,Verano,9,10,2,6,0,2,0,5,8,24,6,0,0,1,0,0,19,5,11,Derrota del Valle
+solitario2,SOL-ACA-14,acaparador,Acaparador Cauteloso,mercaderes,Mercaderes,Victoria,Ninguna,12,Invierno,10,0,0,6,8,2,2,5,18,56,4,0,0,9,5,2,42,9,83,Maestro Hidráulico de Willowmere
+solitario2,SOL-ACA-15,acaparador,Acaparador Cauteloso,vigias,Vigías,Victoria,Ninguna,12,Invierno,7,1,0,7,9,2,1,6,14,58,12,0,0,3,4,11,39,9,87,Maestro Hidráulico de Willowmere
+solitario2,SOL-ACA-16,acaparador,Acaparador Cauteloso,carpinteros,Carpinteros,Victoria,Ninguna,12,Invierno,10,3,0,5,7,3,2,5,23,49,7,0,0,13,4,9,42,9,74,Capataz de la Ribera
+solitario2,SOL-ACA-17,acaparador,Acaparador Cauteloso,canteros,Canteros,Victoria,Ninguna,12,Invierno,10,0,0,6,9,1,2,8,22,56,11,0,0,6,0,2,46,9,94,Maestro Hidráulico de Willowmere
+solitario2,SOL-ACA-18,acaparador,Acaparador Cauteloso,fundidores,Fundidores,Derrota,≥4 🌊 en 1 distrito,4,Verano,9,11,2,6,0,1,0,1,6,16,5,0,0,0,0,0,10,1,-6,Derrota del Valle
+solitario2,SOL-ACA-19,acaparador,Acaparador Cauteloso,mercaderes,Mercaderes,Victoria,Ninguna,12,Invierno,12,0,0,5,10,2,0,4,21,51,9,0,0,9,3,4,40,9,82,Maestro Hidráulico de Willowmere
+solitario2,SOL-ACA-20,acaparador,Acaparador Cauteloso,vigias,Vigías,Victoria,Ninguna,12,Invierno,9,0,0,6,10,1,1,2,20,53,9,0,0,6,9,11,39,9,76,Capataz de la Ribera
+solitario2,SOL-ACA-21,acaparador,Acaparador Cauteloso,carpinteros,Carpinteros,Victoria,Ninguna,12,Invierno,11,1,0,4,10,1,1,4,23,48,9,1,0,13,2,3,45,9,78,Capataz de la Ribera
+solitario2,SOL-ACA-22,acaparador,Acaparador Cauteloso,canteros,Canteros,Victoria,Ninguna,12,Invierno,10,0,0,5,9,1,2,8,23,54,4,1,0,0,6,1,43,9,89,Maestro Hidráulico de Willowmere
+solitario2,SOL-ACA-23,acaparador,Acaparador Cauteloso,fundidores,Fundidores,Victoria,Ninguna,12,Invierno,12,6,0,6,10,2,0,8,21,52,13,0,0,2,7,10,40,9,76,Capataz de la Ribera
+solitario2,SOL-ACA-24,acaparador,Acaparador Cauteloso,mercaderes,Mercaderes,Victoria,Ninguna,12,Invierno,10,0,0,6,8,1,3,6,19,53,10,0,0,6,6,9,37,9,86,Maestro Hidráulico de Willowmere
+solitario2,SOL-ACA-25,acaparador,Acaparador Cauteloso,vigias,Vigías,Victoria,Ninguna,12,Invierno,8,0,0,5,9,1,2,8,20,52,7,0,0,13,5,20,38,9,84,Maestro Hidráulico de Willowmere
+solitario2,SOL-ACA-26,acaparador,Acaparador Cauteloso,carpinteros,Carpinteros,Victoria,Ninguna,12,Invierno,10,0,0,7,10,1,1,7,19,55,6,0,0,3,2,10,40,9,98,Leyenda del Valle de los Sauces
+solitario2,SOL-ACA-27,acaparador,Acaparador Cauteloso,canteros,Canteros,Derrota,≥2 Colapsos,5,Verano,9,13,3,5,0,1,0,2,8,19,9,0,0,3,0,0,15,2,-14,Derrota del Valle
+solitario2,SOL-ACA-28,acaparador,Acaparador Cauteloso,fundidores,Fundidores,Victoria,Ninguna,12,Invierno,12,1,0,5,10,1,1,8,19,54,10,0,0,12,2,12,39,9,89,Maestro Hidráulico de Willowmere
+solitario2,SOL-ACA-29,acaparador,Acaparador Cauteloso,mercaderes,Mercaderes,Victoria,Ninguna,12,Invierno,11,0,0,8,8,2,2,2,18,55,15,0,0,8,7,6,34,9,83,Maestro Hidráulico de Willowmere
+solitario2,SOL-ACA-30,acaparador,Acaparador Cauteloso,vigias,Vigías,Victoria,Ninguna,12,Invierno,10,0,0,5,10,1,1,5,16,56,3,0,0,7,4,11,39,9,84,Maestro Hidráulico de Willowmere
+solitario2,SOL-EXP-01,explorador,Explorador de Fricción,carpinteros,Carpinteros,Victoria,Ninguna,12,Invierno,10,0,0,3,10,1,1,8,17,55,39,0,0,0,8,3,45,9,84,Maestro Hidráulico de Willowmere
+solitario2,SOL-EXP-02,explorador,Explorador de Fricción,canteros,Canteros,Victoria,Ninguna,12,Invierno,12,0,0,4,8,1,3,8,26,57,41,0,0,0,8,1,37,9,78,Capataz de la Ribera
+solitario2,SOL-EXP-03,explorador,Explorador de Fricción,fundidores,Fundidores,Victoria,Ninguna,12,Invierno,11,1,0,5,9,1,2,8,21,53,26,0,0,0,7,2,37,9,82,Maestro Hidráulico de Willowmere
+solitario2,SOL-EXP-04,explorador,Explorador de Fricción,mercaderes,Mercaderes,Victoria,Ninguna,12,Invierno,12,5,1,3,6,3,2,7,19,53,48,0,0,0,12,5,38,9,51,Dique Agrietado
+solitario2,SOL-EXP-05,explorador,Explorador de Fricción,vigias,Vigías,Victoria,Ninguna,12,Invierno,7,0,0,5,9,2,1,8,14,58,24,0,0,0,3,6,33,9,87,Maestro Hidráulico de Willowmere
+solitario2,SOL-EXP-06,explorador,Explorador de Fricción,carpinteros,Carpinteros,Victoria,Ninguna,12,Invierno,11,6,1,5,9,1,2,6,23,50,40,0,0,0,10,11,43,9,59,Dique Agrietado
+solitario2,SOL-EXP-07,explorador,Explorador de Fricción,canteros,Canteros,Victoria,Ninguna,12,Invierno,10,9,1,5,8,1,3,7,26,55,33,0,0,0,4,3,42,9,57,Dique Agrietado
+solitario2,SOL-EXP-08,explorador,Explorador de Fricción,fundidores,Fundidores,Victoria,Ninguna,12,Invierno,11,4,0,3,10,1,1,8,19,52,40,1,0,0,9,11,27,9,70,Capataz de la Ribera
+solitario2,SOL-EXP-09,explorador,Explorador de Fricción,mercaderes,Mercaderes,Victoria,Ninguna,12,Invierno,12,5,0,4,10,1,1,8,17,55,44,0,0,1,12,6,32,9,75,Capataz de la Ribera
+solitario2,SOL-EXP-10,explorador,Explorador de Fricción,vigias,Vigías,Victoria,Ninguna,12,Invierno,9,0,0,6,7,2,1,8,12,58,38,0,0,0,6,6,46,9,82,Maestro Hidráulico de Willowmere
+solitario2,SOL-EXP-11,explorador,Explorador de Fricción,carpinteros,Carpinteros,Derrota,Marea ≥14,9,Invierno,14,4,0,4,7,1,1,7,12,43,39,0,0,0,3,0,34,9,62,Derrota del Valle
+solitario2,SOL-EXP-12,explorador,Explorador de Fricción,canteros,Canteros,Victoria,Ninguna,12,Invierno,9,0,0,6,7,1,2,6,27,55,35,0,0,0,10,6,42,9,70,Capataz de la Ribera
+solitario2,SOL-EXP-13,explorador,Explorador de Fricción,fundidores,Fundidores,Victoria,Ninguna,12,Invierno,13,5,0,4,9,2,1,8,17,55,46,0,0,0,9,5,35,9,70,Capataz de la Ribera
+solitario2,SOL-EXP-14,explorador,Explorador de Fricción,mercaderes,Mercaderes,Victoria,Ninguna,12,Invierno,11,0,0,3,10,2,0,5,18,54,29,0,0,2,16,7,34,9,74,Capataz de la Ribera
+solitario2,SOL-EXP-15,explorador,Explorador de Fricción,vigias,Vigías,Victoria,Ninguna,12,Invierno,10,9,1,3,8,1,3,8,21,53,20,0,0,0,6,6,37,9,53,Dique Agrietado
+solitario2,SOL-EXP-16,explorador,Explorador de Fricción,carpinteros,Carpinteros,Victoria,Ninguna,12,Invierno,11,4,0,3,8,2,2,7,22,51,47,0,0,0,13,4,36,9,64,Dique Agrietado
+solitario2,SOL-EXP-17,explorador,Explorador de Fricción,canteros,Canteros,Victoria,Ninguna,12,Invierno,10,1,0,4,10,2,0,6,31,54,28,0,0,0,5,3,39,9,75,Capataz de la Ribera
+solitario2,SOL-EXP-18,explorador,Explorador de Fricción,fundidores,Fundidores,Victoria,Ninguna,12,Invierno,11,4,0,5,7,1,2,8,19,51,29,1,0,0,13,9,35,9,67,Capataz de la Ribera
+solitario2,SOL-EXP-19,explorador,Explorador de Fricción,mercaderes,Mercaderes,Victoria,Ninguna,12,Invierno,11,6,0,4,10,2,0,5,21,51,32,0,0,1,13,5,42,9,65,Capataz de la Ribera
+solitario2,SOL-EXP-20,explorador,Explorador de Fricción,vigias,Vigías,Victoria,Ninguna,12,Invierno,12,0,0,4,8,2,2,8,15,57,32,0,0,0,7,7,49,9,80,Maestro Hidráulico de Willowmere
+solitario2,SOL-EXP-21,explorador,Explorador de Fricción,carpinteros,Carpinteros,Victoria,Ninguna,12,Invierno,12,11,1,5,10,1,1,6,19,53,37,0,0,0,5,4,36,9,54,Dique Agrietado
+solitario2,SOL-EXP-22,explorador,Explorador de Fricción,canteros,Canteros,Victoria,Ninguna,12,Invierno,12,3,0,3,10,1,1,8,27,56,36,0,0,1,5,5,38,9,74,Capataz de la Ribera
+solitario2,SOL-EXP-23,explorador,Explorador de Fricción,fundidores,Fundidores,Victoria,Ninguna,12,Invierno,12,4,0,4,9,2,1,8,18,56,43,0,0,0,10,6,40,9,75,Capataz de la Ribera
+solitario2,SOL-EXP-24,explorador,Explorador de Fricción,mercaderes,Mercaderes,Derrota,≥4 🌊 en 1 distrito,11,Invierno,15,12,2,3,9,1,2,8,16,51,41,0,0,0,12,4,28,9,44,Derrota del Valle
+solitario2,SOL-EXP-25,explorador,Explorador de Fricción,vigias,Vigías,Victoria,Ninguna,12,Invierno,8,0,0,3,9,2,1,8,15,57,28,0,0,0,12,14,37,9,79,Capataz de la Ribera
+solitario2,SOL-EXP-26,explorador,Explorador de Fricción,carpinteros,Carpinteros,Victoria,Ninguna,12,Invierno,11,3,0,5,9,2,1,8,21,51,34,0,0,0,8,5,35,9,79,Capataz de la Ribera
+solitario2,SOL-EXP-27,explorador,Explorador de Fricción,canteros,Canteros,Victoria,Ninguna,12,Invierno,10,4,0,6,10,1,1,7,24,57,43,0,0,0,3,3,43,9,80,Maestro Hidráulico de Willowmere
+solitario2,SOL-EXP-28,explorador,Explorador de Fricción,fundidores,Fundidores,Derrota,≥2 Colapsos,5,Verano,8,7,2,4,0,1,0,7,5,21,14,0,0,0,2,4,16,6,13,Derrota del Valle
+solitario2,SOL-EXP-29,explorador,Explorador de Fricción,mercaderes,Mercaderes,Victoria,Ninguna,12,Invierno,11,2,0,4,10,1,1,8,16,56,40,0,0,4,12,7,39,9,80,Maestro Hidráulico de Willowmere
+solitario2,SOL-EXP-30,explorador,Explorador de Fricción,vigias,Vigías,Victoria,Ninguna,12,Invierno,11,0,0,3,7,2,3,8,17,55,17,0,0,3,7,10,33,9,77,Capataz de la Ribera
+solitario2,SOL-VET-01,veterano,Veterano Adaptativo,carpinteros,Carpinteros,Victoria,Ninguna,12,Invierno,13,5,0,9,9,1,1,7,23,50,16,0,0,0,10,0,29,9,78,Capataz de la Ribera
+solitario2,SOL-VET-02,veterano,Veterano Adaptativo,canteros,Canteros,Victoria,Ninguna,12,Invierno,10,3,0,6,8,2,1,8,29,49,22,0,0,0,10,0,32,9,76,Capataz de la Ribera
+solitario2,SOL-VET-03,veterano,Veterano Adaptativo,fundidores,Fundidores,Victoria,Ninguna,12,Invierno,13,6,1,11,5,1,1,6,25,44,13,0,0,0,15,1,19,9,58,Dique Agrietado
+solitario2,SOL-VET-04,veterano,Veterano Adaptativo,mercaderes,Mercaderes,Derrota,≥4 🌊 en 1 distrito,12,Invierno,13,12,3,10,5,1,2,7,24,47,10,0,0,0,15,2,31,9,39,Derrota del Valle
+solitario2,SOL-VET-05,veterano,Veterano Adaptativo,vigias,Vigías,Victoria,Ninguna,12,Invierno,11,0,0,9,9,2,1,5,16,57,11,0,0,0,11,1,28,9,89,Maestro Hidráulico de Willowmere
+solitario2,SOL-VET-06,veterano,Veterano Adaptativo,carpinteros,Carpinteros,Victoria,Ninguna,12,Invierno,11,0,0,11,9,2,1,6,18,54,17,0,0,0,6,0,36,9,99,Leyenda del Valle de los Sauces
+solitario2,SOL-VET-07,veterano,Veterano Adaptativo,canteros,Canteros,Victoria,Ninguna,12,Invierno,14,1,0,10,8,3,1,6,21,53,14,0,0,0,9,0,28,9,88,Maestro Hidráulico de Willowmere
+solitario2,SOL-VET-08,veterano,Veterano Adaptativo,fundidores,Fundidores,Victoria,Ninguna,12,Invierno,12,0,0,7,10,1,1,8,18,54,8,0,0,0,6,0,28,9,97,Leyenda del Valle de los Sauces
+solitario2,SOL-VET-09,veterano,Veterano Adaptativo,mercaderes,Mercaderes,Victoria,Ninguna,12,Invierno,14,4,0,8,10,2,0,8,21,52,13,0,0,0,11,1,34,9,83,Maestro Hidráulico de Willowmere
+solitario2,SOL-VET-10,veterano,Veterano Adaptativo,vigias,Vigías,Victoria,Ninguna,12,Invierno,10,0,0,6,9,1,2,8,19,55,14,0,0,0,10,0,31,9,87,Maestro Hidráulico de Willowmere
+solitario2,SOL-VET-11,veterano,Veterano Adaptativo,carpinteros,Carpinteros,Derrota,≥4 🌊 en 1 distrito,9,Invierno,11,12,2,9,4,1,1,5,19,34,11,0,0,0,9,1,24,9,30,Derrota del Valle
+solitario2,SOL-VET-12,veterano,Veterano Adaptativo,canteros,Canteros,Victoria,Ninguna,12,Invierno,11,0,0,5,10,1,1,8,24,54,16,0,0,0,9,0,31,9,88,Maestro Hidráulico de Willowmere
+solitario2,SOL-VET-13,veterano,Veterano Adaptativo,fundidores,Fundidores,Victoria,Ninguna,12,Invierno,8,3,0,8,10,2,0,8,20,52,12,0,0,0,8,0,24,9,88,Maestro Hidráulico de Willowmere
+solitario2,SOL-VET-14,veterano,Veterano Adaptativo,mercaderes,Mercaderes,Victoria,Ninguna,12,Invierno,12,0,0,9,8,1,2,6,21,50,15,0,0,0,10,0,30,9,85,Maestro Hidráulico de Willowmere
+solitario2,SOL-VET-15,veterano,Veterano Adaptativo,vigias,Vigías,Victoria,Ninguna,12,Invierno,8,1,0,9,8,1,1,8,19,52,9,0,0,0,9,1,29,9,86,Maestro Hidráulico de Willowmere
+solitario2,SOL-VET-16,veterano,Veterano Adaptativo,carpinteros,Carpinteros,Victoria,Ninguna,12,Invierno,12,0,0,11,10,1,1,8,17,56,12,0,0,0,5,1,33,9,103,Leyenda del Valle de los Sauces
+solitario2,SOL-VET-17,veterano,Veterano Adaptativo,canteros,Canteros,Victoria,Ninguna,12,Invierno,11,0,0,6,9,2,1,7,27,49,11,0,0,0,11,0,27,9,83,Maestro Hidráulico de Willowmere
+solitario2,SOL-VET-18,veterano,Veterano Adaptativo,fundidores,Fundidores,Victoria,Ninguna,12,Invierno,11,0,0,9,7,1,2,8,18,52,14,0,0,0,12,0,24,9,89,Maestro Hidráulico de Willowmere
+solitario2,SOL-VET-19,veterano,Veterano Adaptativo,mercaderes,Mercaderes,Derrota,Marea ≥14,10,Invierno,14,6,1,10,6,2,0,6,14,45,23,0,0,0,9,0,23,9,62,Derrota del Valle
+solitario2,SOL-VET-20,veterano,Veterano Adaptativo,vigias,Vigías,Victoria,Ninguna,12,Invierno,11,3,0,10,9,1,2,5,20,54,11,0,0,0,12,0,24,9,83,Maestro Hidráulico de Willowmere
+solitario2,SOL-VET-21,veterano,Veterano Adaptativo,carpinteros,Carpinteros,Victoria,Ninguna,12,Invierno,10,0,0,6,10,2,0,8,23,50,19,0,0,0,10,0,36,9,91,Maestro Hidráulico de Willowmere
+solitario2,SOL-VET-22,veterano,Veterano Adaptativo,canteros,Canteros,Victoria,Ninguna,12,Invierno,12,2,0,10,6,2,1,8,25,50,16,0,0,0,8,0,36,9,79,Capataz de la Ribera
+solitario2,SOL-VET-23,veterano,Veterano Adaptativo,fundidores,Fundidores,Derrota,≥2 Colapsos,11,Invierno,13,10,3,10,6,3,1,6,21,44,10,0,0,0,9,0,22,9,42,Derrota del Valle
+solitario2,SOL-VET-24,veterano,Veterano Adaptativo,mercaderes,Mercaderes,Victoria,Ninguna,12,Invierno,13,0,0,7,8,2,2,5,20,53,7,0,0,0,10,2,28,9,86,Maestro Hidráulico de Willowmere
+solitario2,SOL-VET-25,veterano,Veterano Adaptativo,vigias,Vigías,Victoria,Ninguna,12,Invierno,11,3,0,7,9,1,2,8,22,52,15,0,0,0,7,0,30,9,82,Maestro Hidráulico de Willowmere
+solitario2,SOL-VET-26,veterano,Veterano Adaptativo,carpinteros,Carpinteros,Victoria,Ninguna,12,Invierno,11,0,0,12,10,1,1,3,18,55,10,0,0,0,14,1,33,9,95,Leyenda del Valle de los Sauces
+solitario2,SOL-VET-27,veterano,Veterano Adaptativo,canteros,Canteros,Victoria,Ninguna,12,Invierno,8,0,0,7,10,1,1,8,25,55,12,0,0,0,8,1,32,9,93,Maestro Hidráulico de Willowmere
+solitario2,SOL-VET-28,veterano,Veterano Adaptativo,fundidores,Fundidores,Derrota,≥2 Colapsos,6,Verano,9,13,3,8,1,1,0,7,5,27,11,0,0,0,3,0,15,7,7,Derrota del Valle
+solitario2,SOL-VET-29,veterano,Veterano Adaptativo,mercaderes,Mercaderes,Derrota,≥4 🌊 en 1 distrito,8,Otoño,11,8,1,8,3,1,1,4,14,31,9,0,0,0,6,1,19,9,33,Derrota del Valle
+solitario2,SOL-VET-30,veterano,Veterano Adaptativo,vigias,Vigías,Victoria,Ninguna,12,Invierno,8,0,0,8,8,1,3,8,19,54,10,0,0,0,10,0,28,9,90,Maestro Hidráulico de Willowmere

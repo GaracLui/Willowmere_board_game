@@ -1,0 +1,6 @@
+﻿arm_id,mecanismo,alt_vp,fr_vp,brecha_fr_alt,delta_brecha,alt_1ro_pct,fr_1ro_pct,alt_def_pct,fr_def_pct,mp_sup_pct,solo_sup_pct,solo_vp_prom,h9_pct
+C0_Control,Control Actual (con Guía Marea),34.07,72.07,38,0,0,73.3,61.92,17.44,96.4,71.3,68.44,80
+P1_A_HonorCivico,P1-A · Honor Cívico (+8/+4 VP),43.42,74.44,31.02,-6.98,0,86.7,60.52,20.79,96.1,71.3,68.44,79.8
+P1_B_PeajeOmision,"P1-B · Peaje Omisión (−2 VP, Marea≥8)",34.24,71.4,37.16,-0.84,0,86.7,62.22,20.14,97.2,71.3,68.44,80.3
+P1_C_HibridoCivico,P1-C · Híbrido (+6/+3 VP y −1 omisión),41.58,73.96,32.38,-5.62,0,84.4,60.52,20.79,96.1,71.3,68.44,79.8
+P1_D_BombaMarea10,P1-D · +1 VP Bombas si Marea≥10 (1/r),37.07,72.31,35.24,-2.76,0,82.2,59.95,22,96.9,74.2,70.71,83

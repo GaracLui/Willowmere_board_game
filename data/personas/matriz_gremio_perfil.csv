@@ -1,0 +1,41 @@
+﻿guild_id,guild_name,persona_id,persona_nombre,partidas_totales,supervivencia_pct,vp_prom,monumentos_prom,defensa_publica_prom
+carpinteros,Carpinteros,novato,Novato Familiar,15,100,69,7.93,13.93
+carpinteros,Carpinteros,optimizador,Euro-Optimizador,15,66.7,66.6,8.87,6.33
+carpinteros,Carpinteros,altruista,Altruista Comunitario,15,93.3,49,9.47,24.67
+carpinteros,Carpinteros,freerider,Oportunista Free-Rider,15,73.3,64,7.8,7.53
+carpinteros,Carpinteros,coleccionista,Coleccionista 🏛️/📐,15,80,71.07,10.27,7.73
+carpinteros,Carpinteros,acaparador,Acaparador Cauteloso,15,100,69.47,9.33,12.87
+carpinteros,Carpinteros,explorador,Explorador de Fricción,15,93.3,54.8,8.33,10.2
+carpinteros,Carpinteros,veterano,Veterano Adaptativo,15,93.3,73.87,9.93,14.67
+canteros,Canteros,novato,Novato Familiar,15,80,52.87,5.53,14.47
+canteros,Canteros,optimizador,Euro-Optimizador,15,73.3,63.13,8.33,10.53
+canteros,Canteros,altruista,Altruista Comunitario,15,93.3,44.33,9.33,25.93
+canteros,Canteros,freerider,Oportunista Free-Rider,15,73.3,58.6,7.8,11.07
+canteros,Canteros,coleccionista,Coleccionista 🏛️/📐,15,66.7,48,8.67,10.87
+canteros,Canteros,acaparador,Acaparador Cauteloso,15,86.7,58.47,8.07,14.93
+canteros,Canteros,explorador,Explorador de Fricción,15,100,56.8,8.6,20.6
+canteros,Canteros,veterano,Veterano Adaptativo,15,100,70.67,10.13,19.8
+fundidores,Fundidores,novato,Novato Familiar,15,100,65.27,6.8,14.2
+fundidores,Fundidores,optimizador,Euro-Optimizador,15,53.3,50.73,6.4,3.73
+fundidores,Fundidores,altruista,Altruista Comunitario,15,73.3,43.13,8.2,22.73
+fundidores,Fundidores,freerider,Oportunista Free-Rider,15,60,56.73,7.6,7.07
+fundidores,Fundidores,coleccionista,Coleccionista 🏛️/📐,15,73.3,63,10,8.27
+fundidores,Fundidores,acaparador,Acaparador Cauteloso,15,73.3,53.73,7.33,12
+fundidores,Fundidores,explorador,Explorador de Fricción,15,93.3,55,7.87,11.47
+fundidores,Fundidores,veterano,Veterano Adaptativo,15,86.7,64.07,8.73,14.2
+mercaderes,Mercaderes,novato,Novato Familiar,15,80,56.27,6.6,11.27
+mercaderes,Mercaderes,optimizador,Euro-Optimizador,15,73.3,65.6,9.13,6.8
+mercaderes,Mercaderes,altruista,Altruista Comunitario,15,93.3,50.6,10.2,23.93
+mercaderes,Mercaderes,freerider,Oportunista Free-Rider,15,66.7,60.27,7.4,6.73
+mercaderes,Mercaderes,coleccionista,Coleccionista 🏛️/📐,15,73.3,64.4,10.67,7.87
+mercaderes,Mercaderes,acaparador,Acaparador Cauteloso,15,86.7,60.07,8.87,13.33
+mercaderes,Mercaderes,explorador,Explorador de Fricción,15,93.3,54.47,8.47,10.67
+mercaderes,Mercaderes,veterano,Veterano Adaptativo,15,80,64.13,9,14.13
+vigias,Vigías,novato,Novato Familiar,15,93.3,65.47,7.47,11.87
+vigias,Vigías,optimizador,Euro-Optimizador,15,86.7,69.13,9.07,5.33
+vigias,Vigías,altruista,Altruista Comunitario,15,100,50.93,9.8,24.07
+vigias,Vigías,freerider,Oportunista Free-Rider,15,93.3,78.13,9.4,8.73
+vigias,Vigías,coleccionista,Coleccionista 🏛️/📐,15,100,73.33,10.87,7.93
+vigias,Vigías,acaparador,Acaparador Cauteloso,15,100,66.8,9.33,11.87
+vigias,Vigías,explorador,Explorador de Fricción,15,100,59.07,8.33,9.2
+vigias,Vigías,veterano,Veterano Adaptativo,15,100,71.8,9.87,13.67

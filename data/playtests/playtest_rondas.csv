@@ -1,0 +1,192 @@
+﻿session_id,game_num,guild_id,round,season,event_id,event_name,tide_start,tide_end,season_mod,event_tide_shift,d8_storm,d8_rival,d8_rival_rerouted,d12_roll,d12_action,monument_guarantee,pawns_used,dead_turns,floods_added,total_floods,collapses,defeated_this_round
+S01,1,carpinteros,1,Primavera,ev-11,La Niebla Suave,0,2,1,1,6,,false,,N/A (Solitario 1.0),false,5,0,0,0,0,false
+S01,1,carpinteros,2,Primavera,ev-7,Los Fuegos Rotos,2,3,0,1,7,,false,,N/A (Solitario 1.0),false,5,0,0,0,0,false
+S01,1,carpinteros,3,Primavera,ev-25,La Tormenta Sin Nombre,3,4,0,3,2,,false,,N/A (Solitario 1.0),false,5,0,1,1,0,false
+S01,1,carpinteros,4,Verano,ev-3,Una Mañana Tranquila,4,4,2,0,1,,false,,N/A (Solitario 1.0),false,5,0,0,1,0,false
+S01,1,carpinteros,5,Verano,ev-4,El Chubasco Gris,4,4,0,2,7,,false,,N/A (Solitario 1.0),false,5,0,0,1,0,false
+S01,1,carpinteros,6,Verano,ev-22,Sal y Óxido,4,5,0,1,4,,false,,N/A (Solitario 1.0),false,5,0,0,1,0,false
+S01,1,carpinteros,7,Otoño,ev-9,Festival de los Duraznos,5,5,2,0,7,,false,,N/A (Solitario 1.0),false,5,0,0,1,0,false
+S01,1,carpinteros,8,Otoño,ev-24,El Agua Quieta,5,5,0,0,2,,false,,N/A (Solitario 1.0),false,5,0,0,1,0,false
+S01,1,carpinteros,9,Invierno,ev-26,La Marea Baja,5,5,3,-1,3,,false,,N/A (Solitario 1.0),false,5,0,0,1,0,false
+S01,1,carpinteros,10,Invierno,ev-15,La Ola Sin Nombre,5,6,0,3,1,,false,,N/A (Solitario 1.0),false,5,0,1,2,0,false
+S01,1,carpinteros,11,Invierno,ev-16,La Abuela Tortuga Habla,6,6,0,0,2,,false,,N/A (Solitario 1.0),false,5,0,1,3,1,false
+S01,1,carpinteros,12,Invierno,ev-10,La Mesa Larga,6,6,0,0,3,,false,,N/A (Solitario 1.0),false,5,0,0,3,1,false
+S01,2,canteros,1,Primavera,ev-3,Una Mañana Tranquila,0,1,1,0,4,,false,,N/A (Solitario 1.0),false,5,0,0,0,0,false
+S01,2,canteros,2,Primavera,ev-18,El Viento Amable,1,1,0,0,3,,false,,N/A (Solitario 1.0),false,5,0,0,0,0,false
+S01,2,canteros,3,Primavera,ev-16,La Abuela Tortuga Habla,1,1,0,0,6,,false,,N/A (Solitario 1.0),false,5,0,0,0,0,false
+S01,2,canteros,4,Verano,ev-9,Festival de los Duraznos,1,3,2,0,5,,false,,N/A (Solitario 1.0),false,5,0,0,0,0,false
+S01,2,canteros,5,Verano,ev-14,Tirón de Luna,3,2,0,-1,6,,false,,N/A (Solitario 1.0),false,5,0,0,0,0,false
+S01,2,canteros,6,Verano,ev-19,El Mercado Nocturno,2,2,0,0,2,,false,,N/A (Solitario 1.0),false,5,0,0,0,0,false
+S01,2,canteros,7,Otoño,ev-25,La Tormenta Sin Nombre,2,5,2,3,7,,false,,N/A (Solitario 1.0),false,5,0,0,0,0,false
+S01,2,canteros,8,Otoño,ev-26,La Marea Baja,5,4,0,-1,3,,false,,N/A (Solitario 1.0),false,5,0,0,0,0,false
+S01,2,canteros,9,Invierno,ev-20,Noche de Faroles,4,7,3,0,4,,false,,N/A (Solitario 1.0),false,5,0,0,0,0,false
+S01,2,canteros,10,Invierno,ev-1,La Primavera Larga,7,7,0,2,1,,false,,N/A (Solitario 1.0),false,5,0,0,0,0,false
+S01,2,canteros,11,Invierno,ev-8,La Estación Seca,7,6,0,1,8,,false,,N/A (Solitario 1.0),false,5,0,0,0,0,false
+S01,2,canteros,12,Invierno,ev-23,La Discusión Ruidosa,6,7,0,1,2,,false,,N/A (Solitario 1.0),false,5,0,0,0,0,false
+S01,3,fundidores,1,Primavera,ev-21,El Retumbar Lejano,0,3,1,2,4,,false,,N/A (Solitario 1.0),false,5,0,0,0,0,false
+S01,3,fundidores,2,Primavera,ev-19,El Mercado Nocturno,3,3,0,0,1,,false,,N/A (Solitario 1.0),false,5,0,0,0,0,false
+S01,3,fundidores,3,Primavera,ev-4,El Chubasco Gris,3,5,0,2,2,,false,,N/A (Solitario 1.0),false,5,0,1,1,0,false
+S01,3,fundidores,4,Verano,ev-13,El Mar Retrocede,5,4,2,-1,8,,false,,N/A (Solitario 1.0),false,5,0,0,1,0,false
+S01,3,fundidores,5,Verano,ev-1,La Primavera Larga,4,4,0,2,3,,false,,N/A (Solitario 1.0),false,5,0,0,1,0,false
+S01,3,fundidores,6,Verano,ev-5,Mañana de Madera Flotante,4,4,0,0,7,,false,,N/A (Solitario 1.0),false,5,0,0,1,0,false
+S01,3,fundidores,7,Otoño,ev-24,El Agua Quieta,4,6,2,0,3,,false,,N/A (Solitario 1.0),false,5,0,0,1,0,false
+S01,3,fundidores,8,Otoño,ev-2,El Canal Agrietado,6,8,0,2,4,,false,,N/A (Solitario 1.0),false,5,0,1,2,0,false
+S01,3,fundidores,9,Invierno,ev-25,La Tormenta Sin Nombre,8,12,3,3,2,,false,,N/A (Solitario 1.0),false,5,0,5,7,1,false
+S01,3,fundidores,10,Invierno,ev-3,Una Mañana Tranquila,12,12,0,0,4,,false,,N/A (Solitario 1.0),false,5,0,5,12,1,true
+S01,4,mercaderes,1,Primavera,ev-10,La Mesa Larga,0,1,1,0,6,,false,,N/A (Solitario 1.0),false,5,0,0,0,0,false
+S01,4,mercaderes,2,Primavera,ev-15,La Ola Sin Nombre,1,4,0,3,8,,false,,N/A (Solitario 1.0),false,5,0,0,0,0,false
+S01,4,mercaderes,3,Primavera,ev-25,La Tormenta Sin Nombre,4,5,0,3,3,,false,,N/A (Solitario 1.0),false,5,0,0,0,0,false
+S01,4,mercaderes,4,Verano,ev-4,El Chubasco Gris,5,7,2,2,8,,false,,N/A (Solitario 1.0),false,5,0,4,4,0,false
+S01,4,mercaderes,5,Verano,ev-3,Una Mañana Tranquila,7,5,0,0,3,,false,,N/A (Solitario 1.0),false,5,0,2,6,0,false
+S01,4,mercaderes,6,Verano,ev-9,Festival de los Duraznos,5,5,0,0,6,,false,,N/A (Solitario 1.0),false,5,0,2,8,2,true
+S01,5,vigias,1,Primavera,ev-1,La Primavera Larga,0,1,1,2,5,,false,,N/A (Solitario 1.0),false,5,0,0,0,0,false
+S01,5,vigias,2,Primavera,ev-26,La Marea Baja,1,0,0,-1,6,,false,,N/A (Solitario 1.0),false,5,0,0,0,0,false
+S01,5,vigias,3,Primavera,ev-18,El Viento Amable,0,0,0,0,8,,false,,N/A (Solitario 1.0),false,5,0,0,0,0,false
+S01,5,vigias,4,Verano,ev-14,Tirón de Luna,0,1,2,-1,5,,false,,N/A (Solitario 1.0),false,5,0,0,0,0,false
+S01,5,vigias,5,Verano,ev-25,La Tormenta Sin Nombre,1,4,0,3,7,,false,,N/A (Solitario 1.0),false,5,0,0,1,0,false
+S01,5,vigias,6,Verano,ev-20,Noche de Faroles,4,4,0,0,6,,false,,N/A (Solitario 1.0),false,5,0,0,1,0,false
+S01,5,vigias,7,Otoño,ev-13,El Mar Retrocede,4,5,2,-1,2,,false,,N/A (Solitario 1.0),false,5,0,0,1,0,false
+S01,5,vigias,8,Otoño,ev-12,El Viento Gemidor,5,7,0,2,4,,false,,N/A (Solitario 1.0),false,5,0,1,2,0,false
+S01,5,vigias,9,Invierno,ev-6,El Coral Zumba,7,8,3,0,5,,false,,N/A (Solitario 1.0),false,5,0,2,4,0,false
+S01,5,vigias,10,Invierno,ev-10,La Mesa Larga,8,6,0,0,7,,false,,N/A (Solitario 1.0),false,5,0,1,5,0,false
+S01,5,vigias,11,Invierno,ev-17,El Largo Estremecimiento,6,6,0,2,3,,false,,N/A (Solitario 1.0),false,5,0,0,5,0,false
+S01,5,vigias,12,Invierno,ev-11,La Niebla Suave,6,7,0,1,4,,false,,N/A (Solitario 1.0),false,5,0,1,6,1,false
+S02,1,carpinteros,1,Primavera,ev-3,Una Mañana Tranquila,0,1,1,0,7,5,false,11,Rival inició 🏛️ Coste A,false,5,0,0,0,0,false
+S02,1,carpinteros,2,Primavera,ev-6,El Coral Zumba,1,1,0,0,2,4,false,12,Rival inició 🏛️ Coste A,false,5,0,0,0,0,false
+S02,1,carpinteros,3,Primavera,ev-26,La Marea Baja,1,0,0,-1,4,2,false,12,Rival inició 🏛️ Coste A,false,5,0,0,0,0,false
+S02,1,carpinteros,4,Verano,ev-5,Mañana de Madera Flotante,0,2,2,0,1,2,false,8,Rotó taller#2,false,5,0,0,0,0,false
+S02,1,carpinteros,5,Verano,ev-10,La Mesa Larga,2,2,0,0,4,1,false,12,Rival inició 🏛️ Coste A,false,5,0,0,0,0,false
+S02,1,carpinteros,6,Verano,ev-8,La Estación Seca,2,3,0,1,6,7,true,4,Rotó mercado#2,false,5,0,0,0,0,false
+S02,1,carpinteros,7,Otoño,ev-18,El Viento Amable,3,5,2,0,7,3,false,5,Rotó jardines#1,false,5,0,0,0,0,false
+S02,1,carpinteros,8,Otoño,ev-4,El Chubasco Gris,5,7,0,2,4,3,false,7,Rotó taller#1,false,5,0,0,0,0,false
+S02,1,carpinteros,9,Invierno,ev-9,Festival de los Duraznos,7,10,3,0,3,4,true,10,Rotó faro#2,false,5,0,0,0,0,false
+S02,1,carpinteros,10,Invierno,ev-22,Sal y Óxido,10,9,0,1,6,5,false,10,Rotó faro#2,false,5,0,0,0,0,false
+S02,1,carpinteros,11,Invierno,ev-16,La Abuela Tortuga Habla,9,9,0,0,7,4,false,3,Rotó mercado#1,false,5,0,0,0,0,false
+S02,1,carpinteros,12,Invierno,ev-21,El Retumbar Lejano,9,9,0,2,5,2,false,3,Rotó mercado#1,false,5,0,0,0,0,false
+S02,2,canteros,1,Primavera,ev-25,La Tormenta Sin Nombre,0,4,1,3,2,7,false,2,Rotó muelle#2,false,5,0,3,3,0,false
+S02,2,canteros,2,Primavera,ev-5,Mañana de Madera Flotante,4,4,0,0,1,3,false,8,Rotó taller#2,false,5,0,0,3,0,false
+S02,2,canteros,3,Primavera,ev-19,El Mercado Nocturno,4,4,0,0,3,5,false,10,Rotó faro#2,false,5,0,0,3,0,false
+S02,2,canteros,4,Verano,ev-10,La Mesa Larga,4,4,2,0,7,8,true,7,Rotó taller#1 + Garantía R4 🏛️,true,5,0,0,3,0,false
+S02,2,canteros,5,Verano,ev-24,El Agua Quieta,4,4,0,0,4,5,true,2,Rotó muelle#2,false,5,0,0,3,0,false
+S02,2,canteros,6,Verano,ev-7,Los Fuegos Rotos,4,5,0,1,3,7,true,1,Rotó muelle#1,false,5,0,0,3,0,false
+S02,2,canteros,7,Otoño,ev-23,La Discusión Ruidosa,5,6,2,1,8,7,true,7,Rotó taller#1,false,5,0,0,3,0,false
+S02,2,canteros,8,Otoño,ev-11,La Niebla Suave,6,7,0,1,5,2,false,6,Rotó jardines#2 + Garantía R8 🏛️,true,5,0,0,3,0,false
+S02,2,canteros,9,Invierno,ev-9,Festival de los Duraznos,7,8,3,0,6,2,false,3,Rotó mercado#1,false,5,0,0,3,0,false
+S02,2,canteros,10,Invierno,ev-16,La Abuela Tortuga Habla,8,6,0,0,5,2,false,8,Rotó taller#2,false,5,0,0,3,0,false
+S02,2,canteros,11,Invierno,ev-13,El Mar Retrocede,6,5,0,-1,2,7,true,12,Rival inició 🏛️ Coste A,false,5,0,0,3,0,false
+S02,2,canteros,12,Invierno,ev-14,Tirón de Luna,5,4,0,-1,8,1,true,6,Rotó jardines#2,false,5,0,0,3,0,false
+S02,3,fundidores,1,Primavera,ev-4,El Chubasco Gris,0,3,1,2,5,2,false,2,Rotó muelle#2,false,5,0,0,0,0,false
+S02,3,fundidores,2,Primavera,ev-14,Tirón de Luna,3,2,0,-1,8,7,true,11,Rival inició 🏛️ Coste A,false,5,0,0,0,0,false
+S02,3,fundidores,3,Primavera,ev-26,La Marea Baja,2,1,0,-1,7,5,false,11,Rival inició 🏛️ Coste A,false,5,0,0,0,0,false
+S02,3,fundidores,4,Verano,ev-13,El Mar Retrocede,1,2,2,-1,4,3,false,5,Rotó jardines#1,false,5,0,0,0,0,false
+S02,3,fundidores,5,Verano,ev-5,Mañana de Madera Flotante,2,2,0,0,6,8,false,8,Rotó taller#2,false,5,0,0,0,0,false
+S02,3,fundidores,6,Verano,ev-3,Una Mañana Tranquila,2,2,0,0,3,2,false,7,Rotó taller#1,false,5,0,0,0,0,false
+S02,3,fundidores,7,Otoño,ev-21,El Retumbar Lejano,2,6,2,2,4,3,false,1,Rotó muelle#1,false,5,0,0,0,0,false
+S02,3,fundidores,8,Otoño,ev-6,El Coral Zumba,6,6,0,0,5,8,false,10,Rotó faro#2 + Garantía R8 🏛️,true,5,0,0,0,0,false
+S02,3,fundidores,9,Invierno,ev-1,La Primavera Larga,6,7,3,2,8,7,true,11,Rival inició 🏛️ Coste A,false,5,0,0,0,0,false
+S02,3,fundidores,10,Invierno,ev-18,El Viento Amable,7,7,0,0,7,8,true,11,Rival inició 🏛️ Coste A,false,5,0,0,0,0,false
+S02,3,fundidores,11,Invierno,ev-8,La Estación Seca,7,6,0,1,1,8,false,2,Rotó muelle#2,false,5,0,0,0,0,false
+S02,3,fundidores,12,Invierno,ev-16,La Abuela Tortuga Habla,6,6,0,0,8,4,false,4,Rotó mercado#2,false,5,0,0,0,0,false
+S02,4,mercaderes,1,Primavera,ev-7,Los Fuegos Rotos,0,2,1,1,4,7,false,10,Rotó faro#2,false,5,0,0,0,0,false
+S02,4,mercaderes,2,Primavera,ev-13,El Mar Retrocede,2,1,0,-1,1,4,false,9,Rotó faro#1,false,5,0,0,0,0,false
+S02,4,mercaderes,3,Primavera,ev-24,El Agua Quieta,1,1,0,0,4,7,true,1,Rotó muelle#1,false,5,0,0,0,0,false
+S02,4,mercaderes,4,Verano,ev-22,Sal y Óxido,1,4,2,1,6,7,true,3,Rotó mercado#1 + Garantía R4 🏛️,true,5,0,0,0,0,false
+S02,4,mercaderes,5,Verano,ev-1,La Primavera Larga,4,6,0,2,4,2,false,5,Rotó jardines#1,false,5,0,0,0,0,false
+S02,4,mercaderes,6,Verano,ev-18,El Viento Amable,6,6,0,0,6,8,false,7,Rotó taller#1,false,5,0,0,0,0,false
+S02,4,mercaderes,7,Otoño,ev-2,El Canal Agrietado,6,8,2,2,8,3,false,3,Rotó mercado#1,false,5,0,2,2,0,false
+S02,4,mercaderes,8,Otoño,ev-25,La Tormenta Sin Nombre,8,9,0,3,5,7,true,5,Rotó jardines#1 + Garantía R8 🏛️,true,5,0,3,5,0,false
+S02,4,mercaderes,9,Invierno,ev-12,El Viento Gemidor,9,12,3,2,7,1,false,6,Rotó jardines#2,false,5,0,4,9,2,true
+S02,5,vigias,1,Primavera,ev-23,La Discusión Ruidosa,0,2,1,1,6,7,true,5,Rotó jardines#1,false,5,0,0,0,0,false
+S02,5,vigias,2,Primavera,ev-6,El Coral Zumba,2,2,0,0,1,5,false,12,Rival inició 🏛️ Coste A,false,5,0,0,0,0,false
+S02,5,vigias,3,Primavera,ev-12,El Viento Gemidor,2,4,0,2,6,8,false,7,Rotó taller#1,false,5,0,0,0,0,false
+S02,5,vigias,4,Verano,ev-20,Noche de Faroles,4,4,2,0,7,5,false,11,Rival inició 🏛️ Coste A,false,5,0,0,0,0,false
+S02,5,vigias,5,Verano,ev-1,La Primavera Larga,4,5,0,2,3,4,false,6,Rotó jardines#2,false,5,0,0,0,0,false
+S02,5,vigias,6,Verano,ev-8,La Estación Seca,5,5,0,1,6,2,false,10,Rotó faro#2,false,5,0,0,0,0,false
+S02,5,vigias,7,Otoño,ev-18,El Viento Amable,5,6,2,0,4,1,false,1,Rotó muelle#1,false,5,0,0,0,0,false
+S02,5,vigias,8,Otoño,ev-9,Festival de los Duraznos,6,5,0,0,3,4,true,8,Rotó taller#2 + Garantía R8 🏛️,true,5,0,0,0,0,false
+S02,5,vigias,9,Invierno,ev-26,La Marea Baja,5,6,3,-1,7,8,true,5,Rotó jardines#1,false,5,0,0,0,0,false
+S02,5,vigias,10,Invierno,ev-5,Mañana de Madera Flotante,6,5,0,0,3,4,false,2,Rotó muelle#2,false,5,0,0,0,0,false
+S02,5,vigias,11,Invierno,ev-14,Tirón de Luna,5,3,0,-1,8,4,false,7,Rotó taller#1,false,5,0,0,0,0,false
+S02,5,vigias,12,Invierno,ev-24,El Agua Quieta,3,3,0,0,4,3,false,8,Rotó taller#2,false,5,0,0,0,0,false
+S03,1,carpinteros,1,Primavera,ev-8,La Estación Seca,1,3,1,1,8,6,false,1,Rotó muelle#1,false,5,0,0,0,0,false
+S03,1,carpinteros,2,Primavera,ev-10,La Mesa Larga,3,3,0,0,2,5,false,9,Rotó faro#1,false,5,0,0,0,0,false
+S03,1,carpinteros,3,Primavera,ev-20,Noche de Faroles,3,3,0,0,1,5,false,2,Rotó muelle#2,false,5,0,0,0,0,false
+S03,1,carpinteros,4,Verano,ev-1,La Primavera Larga,3,5,2,2,8,2,false,4,Rotó mercado#2 + Garantía R4 🏛️,true,5,0,0,0,0,false
+S03,1,carpinteros,5,Verano,ev-16,La Abuela Tortuga Habla,5,5,0,0,1,5,false,7,Rotó taller#1,false,5,0,0,0,0,false
+S03,1,carpinteros,6,Verano,ev-19,El Mercado Nocturno,5,5,0,0,3,1,false,1,Rotó muelle#1,false,5,0,0,0,0,false
+S03,1,carpinteros,7,Otoño,ev-26,La Marea Baja,5,6,2,-1,7,1,false,1,Rotó muelle#1,false,5,0,0,0,0,false
+S03,1,carpinteros,8,Otoño,ev-11,La Niebla Suave,6,7,0,1,2,7,false,12,Rival inició 🏛️ Coste A,false,5,0,0,0,0,false
+S03,1,carpinteros,9,Invierno,ev-9,Festival de los Duraznos,7,8,3,0,5,3,false,3,Rotó mercado#1,false,5,0,0,0,0,false
+S03,1,carpinteros,10,Invierno,ev-22,Sal y Óxido,8,7,0,1,8,6,false,9,Rotó faro#1,false,5,0,0,0,0,false
+S03,1,carpinteros,11,Invierno,ev-21,El Retumbar Lejano,7,9,0,2,5,4,false,6,Rotó jardines#2,false,5,0,0,0,0,false
+S03,1,carpinteros,12,Invierno,ev-25,La Tormenta Sin Nombre,9,10,0,3,2,8,false,10,Rotó faro#2,false,5,0,0,0,0,false
+S03,2,canteros,1,Primavera,ev-10,La Mesa Larga,1,2,1,0,2,7,false,1,Rotó muelle#1,false,5,0,0,0,0,false
+S03,2,canteros,2,Primavera,ev-22,Sal y Óxido,2,3,0,1,7,4,false,11,Rival inició 🏛️ Coste A,false,5,0,0,0,0,false
+S03,2,canteros,3,Primavera,ev-26,La Marea Baja,3,2,0,-1,3,4,true,1,Rotó muelle#1,false,5,0,0,0,0,false
+S03,2,canteros,4,Verano,ev-25,La Tormenta Sin Nombre,2,5,2,3,7,1,false,1,Rotó muelle#1,false,5,0,1,2,0,false
+S03,2,canteros,5,Verano,ev-1,La Primavera Larga,5,5,0,2,5,6,true,11,Rival inició 🏛️ Coste A,false,5,0,0,2,0,false
+S03,2,canteros,6,Verano,ev-8,La Estación Seca,5,6,0,1,4,6,false,4,Rotó mercado#2,false,5,0,0,2,0,false
+S03,2,canteros,7,Otoño,ev-2,El Canal Agrietado,6,8,2,2,6,2,false,10,Rotó faro#2,false,5,0,3,5,1,false
+S03,2,canteros,8,Otoño,ev-17,El Largo Estremecimiento,8,10,0,2,1,4,false,7,Rotó taller#1,false,5,0,4,9,1,true
+S03,3,fundidores,1,Primavera,ev-7,Los Fuegos Rotos,1,3,1,1,2,7,false,12,Rival inició 🏛️ Coste A,false,5,0,0,0,0,false
+S03,3,fundidores,2,Primavera,ev-11,La Niebla Suave,3,4,0,1,4,5,true,12,Rival inició 🏛️ Coste A,false,5,0,1,1,0,false
+S03,3,fundidores,3,Primavera,ev-8,La Estación Seca,4,5,0,1,8,6,false,11,Rival inició 🏛️ Coste A,false,5,0,0,1,0,false
+S03,3,fundidores,4,Verano,ev-6,El Coral Zumba,5,7,2,0,4,5,false,5,Rotó jardines#1,false,5,0,3,4,0,false
+S03,3,fundidores,5,Verano,ev-18,El Viento Amable,7,5,0,0,8,1,false,11,Rival inició 🏛️ Coste A,false,5,0,0,4,0,false
+S03,3,fundidores,6,Verano,ev-4,El Chubasco Gris,5,7,0,2,1,7,false,4,Rotó mercado#2,false,5,0,1,5,1,false
+S03,3,fundidores,7,Otoño,ev-23,La Discusión Ruidosa,7,8,2,1,5,6,true,6,Rotó jardines#2,false,5,0,2,7,1,true
+S03,4,mercaderes,1,Primavera,ev-3,Una Mañana Tranquila,1,2,1,0,6,1,false,2,Rotó muelle#2,false,5,0,0,0,0,false
+S03,4,mercaderes,2,Primavera,ev-26,La Marea Baja,2,1,0,-1,2,1,false,3,Rotó mercado#1,false,5,0,0,0,0,false
+S03,4,mercaderes,3,Primavera,ev-22,Sal y Óxido,1,2,0,1,8,4,false,3,Rotó mercado#1,false,5,0,0,0,0,false
+S03,4,mercaderes,4,Verano,ev-16,La Abuela Tortuga Habla,2,4,2,0,4,8,false,4,Rotó mercado#2 + Garantía R4 🏛️,true,5,0,0,0,0,false
+S03,4,mercaderes,5,Verano,ev-23,La Discusión Ruidosa,4,5,0,1,3,4,false,11,Rival inició 🏛️ Coste A,false,5,0,0,0,0,false
+S03,4,mercaderes,6,Verano,ev-11,La Niebla Suave,5,6,0,1,1,4,false,8,Rotó taller#2,false,5,0,0,0,0,false
+S03,4,mercaderes,7,Otoño,ev-1,La Primavera Larga,6,6,2,2,5,6,true,12,Rival inició 🏛️ Coste A,false,5,0,0,0,0,false
+S03,4,mercaderes,8,Otoño,ev-8,La Estación Seca,6,5,0,1,3,6,false,9,Rotó faro#1,false,5,0,0,0,0,false
+S03,4,mercaderes,9,Invierno,ev-19,El Mercado Nocturno,5,6,3,0,1,5,false,2,Rotó muelle#2,false,5,0,0,0,0,false
+S03,4,mercaderes,10,Invierno,ev-13,El Mar Retrocede,6,5,0,-1,6,1,false,5,Rotó jardines#1,false,5,0,0,0,0,false
+S03,4,mercaderes,11,Invierno,ev-9,Festival de los Duraznos,5,5,0,0,4,5,true,8,Rotó taller#2,false,5,0,0,0,0,false
+S03,4,mercaderes,12,Invierno,ev-12,El Viento Gemidor,5,5,0,2,8,3,false,8,Rotó taller#2,false,5,0,0,0,0,false
+S03,5,vigias,1,Primavera,ev-10,La Mesa Larga,1,2,1,0,7,4,false,9,Rotó faro#1,false,5,0,0,0,0,false
+S03,5,vigias,2,Primavera,ev-23,La Discusión Ruidosa,2,3,0,1,2,3,true,11,Rival inició 🏛️ Coste A,false,5,0,0,0,0,false
+S03,5,vigias,3,Primavera,ev-6,El Coral Zumba,3,3,0,0,3,6,false,1,Rotó muelle#1,false,5,0,0,0,0,false
+S03,5,vigias,4,Verano,ev-13,El Mar Retrocede,3,4,2,-1,2,3,false,7,Rotó taller#1,false,5,0,0,0,0,false
+S03,5,vigias,5,Verano,ev-14,Tirón de Luna,4,3,0,-1,7,8,true,5,Rotó jardines#1,false,5,0,0,0,0,false
+S03,5,vigias,6,Verano,ev-18,El Viento Amable,3,3,0,0,3,7,false,5,Rotó jardines#1,false,5,0,0,0,0,false
+S03,5,vigias,7,Otoño,ev-16,La Abuela Tortuga Habla,3,4,2,0,6,4,false,5,Rotó jardines#1,false,5,0,0,0,0,false
+S03,5,vigias,8,Otoño,ev-15,La Ola Sin Nombre,4,6,0,3,4,5,true,12,Rival inició 🏛️ Coste A,false,5,0,0,0,0,false
+S03,5,vigias,9,Invierno,ev-19,El Mercado Nocturno,6,6,3,0,7,8,true,8,Rotó taller#2,false,5,0,0,0,0,false
+S03,5,vigias,10,Invierno,ev-1,La Primavera Larga,6,5,0,2,3,2,false,6,Rotó jardines#2,false,5,0,0,0,0,false
+S03,5,vigias,11,Invierno,ev-3,Una Mañana Tranquila,5,4,0,0,5,2,false,4,Rotó mercado#2,false,5,0,0,0,0,false
+S03,5,vigias,12,Invierno,ev-9,Festival de los Duraznos,4,3,0,0,4,5,false,12,Rival inició 🏛️ Coste A,false,5,0,0,0,0,false
+S04,1,carpinteros,1,Primavera,ev-17,El Largo Estremecimiento,2,5,1,2,8,3,false,2,Rotó muelle#2,false,5,0,2,2,0,false
+S04,1,carpinteros,2,Primavera,ev-8,La Estación Seca,5,6,0,1,3,4,false,1,Rotó muelle#1,false,5,0,3,5,0,false
+S04,1,carpinteros,3,Primavera,ev-2,El Canal Agrietado,6,6,0,2,5,2,false,10,Rotó faro#2,false,5,0,3,8,2,true
+S04,2,canteros,1,Primavera,ev-19,El Mercado Nocturno,2,3,1,0,2,4,false,6,Rotó jardines#2,false,5,0,0,0,0,false
+S04,2,canteros,2,Primavera,ev-15,La Ola Sin Nombre,3,4,0,3,5,6,true,11,Rival inició 🏛️ Coste A,false,5,0,2,2,0,false
+S04,2,canteros,3,Primavera,ev-21,El Retumbar Lejano,4,4,0,2,7,3,false,10,Rotó faro#2,false,5,0,0,2,0,false
+S04,2,canteros,4,Verano,ev-13,El Mar Retrocede,4,5,2,-1,3,8,false,1,Rotó muelle#1,false,5,0,0,2,0,false
+S04,2,canteros,5,Verano,ev-16,La Abuela Tortuga Habla,5,5,0,0,6,8,false,1,Rotó muelle#1,false,5,0,0,2,0,false
+S04,2,canteros,6,Verano,ev-20,Noche de Faroles,5,5,0,0,5,2,false,11,Rival inició 🏛️ Coste A,false,5,0,0,2,0,false
+S04,2,canteros,7,Otoño,ev-26,La Marea Baja,5,6,2,-1,1,3,false,5,Rotó jardines#1,false,5,0,0,2,0,false
+S04,2,canteros,8,Otoño,ev-10,La Mesa Larga,6,6,0,0,4,2,false,4,Rotó mercado#2,false,5,0,0,2,0,false
+S04,2,canteros,9,Invierno,ev-12,El Viento Gemidor,6,9,3,2,5,7,false,5,Rotó jardines#1,false,5,0,2,4,0,false
+S04,2,canteros,10,Invierno,ev-11,La Niebla Suave,9,8,0,1,3,8,false,6,Rotó jardines#2,false,5,0,1,5,0,false
+S04,2,canteros,11,Invierno,ev-1,La Primavera Larga,8,8,0,2,2,6,false,5,Sin carta jardines#1,false,5,0,1,6,1,false
+S04,2,canteros,12,Invierno,ev-24,El Agua Quieta,8,7,0,0,8,7,false,8,Rotó taller#2 (+1📈 colapso),false,5,0,0,6,1,false
+S04,3,fundidores,1,Primavera,ev-23,La Discusión Ruidosa,2,4,1,1,7,4,false,11,Rival inició 🏛️ Coste A,false,5,0,2,2,0,false
+S04,3,fundidores,2,Primavera,ev-12,El Viento Gemidor,4,4,0,2,8,3,false,7,Rotó taller#1,false,5,0,1,3,0,false
+S04,3,fundidores,3,Primavera,ev-3,Una Mañana Tranquila,4,4,0,0,6,8,false,12,Rival inició 🏛️ Coste A,false,5,0,0,3,0,false
+S04,3,fundidores,4,Verano,ev-7,Los Fuegos Rotos,4,5,2,1,7,5,false,10,Rotó faro#2,false,5,0,1,4,0,false
+S04,3,fundidores,5,Verano,ev-18,El Viento Amable,5,5,0,0,3,4,false,7,Rotó taller#1,false,5,0,0,4,0,false
+S04,3,fundidores,6,Verano,ev-4,El Chubasco Gris,5,5,0,2,2,1,false,2,Rotó muelle#2,false,5,0,0,4,0,false
+S04,3,fundidores,7,Otoño,ev-22,Sal y Óxido,5,6,2,1,8,5,false,1,Rotó muelle#1,false,5,0,1,5,1,false
+S04,3,fundidores,8,Otoño,ev-17,El Largo Estremecimiento,6,7,0,2,3,6,false,8,Rotó taller#2 (+1📈 colapso) + Garantía R8 🏛️,true,5,0,0,5,1,false
+S04,3,fundidores,9,Invierno,ev-1,La Primavera Larga,7,12,3,2,7,4,false,12,Rival inició 🏛️ Coste A,false,5,0,5,10,2,true
+S04,4,mercaderes,1,Primavera,ev-2,El Canal Agrietado,2,5,1,2,7,6,false,3,Rotó mercado#1,false,5,0,3,3,0,false
+S04,4,mercaderes,2,Primavera,ev-18,El Viento Amable,5,5,0,0,3,7,false,1,Rotó muelle#1,false,5,0,2,5,0,false
+S04,4,mercaderes,3,Primavera,ev-11,La Niebla Suave,5,6,0,1,4,5,true,10,Rotó faro#2,false,5,0,3,8,2,true
+S04,5,vigias,1,Primavera,ev-11,La Niebla Suave,2,4,1,1,8,6,false,11,Rival inició 🏛️ Coste A,false,5,0,2,2,0,false
+S04,5,vigias,2,Primavera,ev-7,Los Fuegos Rotos,4,5,0,1,3,1,false,1,Rotó muelle#1,false,5,0,1,3,0,false
+S04,5,vigias,3,Primavera,ev-2,El Canal Agrietado,5,5,0,2,7,6,false,9,Rotó faro#1,false,5,0,1,4,0,false
+S04,5,vigias,4,Verano,ev-12,El Viento Gemidor,5,7,2,2,2,7,false,2,Rotó muelle#2,false,5,0,4,8,2,true

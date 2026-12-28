@@ -1,0 +1,6 @@
+﻿arm_id,regla,sup_2j_pct,sup_3j_pct,sup_4j_pct,sup_total_pct,derrotas_4_distrito,derrotas_totales_ola,en_banda_objetivo
+C0_Control,Control Actual (con Guía Marea),87.5,97.5,100,96.4,0,6,Demasiado fácil
+P5_A_Umbral6,P5-A · Derrota grupal ≥6 🌊,87.5,100,100,97.2,0,5,Demasiado fácil
+P5_B_Marea3J,P5-B · +1 📈 Estacional desde 3J,87.5,97.5,97.5,95.3,0,7,Demasiado fácil
+P5_C_Comb,P5-C · ≥6 🌊 + +1 📈 desde 3J,87.5,90,97.5,92.8,0,10,Demasiado fácil
+V2_Optimo,Paquete V2 Óptimo (P1-C + P3 + P4:11 + P5-C),95,97.5,100,98.1,0,3,Demasiado fácil

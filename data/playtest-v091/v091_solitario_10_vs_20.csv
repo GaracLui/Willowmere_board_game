@@ -1,0 +1,5 @@
+﻿session_id,etiqueta,modo,dificultad,partidas,supervivencia_pct,vp_prom,vp_victoria_prom,marea_max_prom,inundaciones_prom,colapsos_prom,derrotas_marea,derrotas_2colapsos,derrotas_4inund,rango_dique,rango_capataz,rango_maestro,rango_leyenda,prev_partidas,prev_supervivencia_pct,delta_supervivencia_pp,prev_vp_prom,delta_vp,prev_marea_max_prom,delta_marea_max,prev_inundaciones_prom,delta_inundaciones
+S01,Solitario 1.0 Base,1.0,base,25,48,50.32,74.92,9.88,5.64,1.32,0,5,8,17,1,7,0,30,46.7,1.3,46.97,3.35,10.13,-0.25,6.53,-0.89
+S02,Solitario 2.0 · Normal,2.0,normal,25,44,43.84,75.45,9.4,5.6,1.12,0,5,9,16,4,5,0,30,60,-16,54.6,-10.76,10.13,-0.73,4.6,1
+S03,Solitario 2.0 · Maestro,2.0,maestro,25,44,39.64,74.45,9.24,6.28,1.28,0,2,12,16,5,4,0,30,40,4,44.77,-5.13,9.87,-0.63,5.83,0.45
+S04,Solitario 2.0 · Leyenda,2.0,leyenda,25,28,18.88,65.86,9.04,7.6,1.64,0,9,9,21,4,0,0,30,30,-2,23.3,-4.42,8.97,0.07,7.83,-0.23

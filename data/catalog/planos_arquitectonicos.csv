@@ -1,0 +1,27 @@
+﻿plano_id,nombre,categoria,timing,efecto_formal,en_claro
+bp-1,Pontones Encajables,Fin,⌛ Fin,⌛ +3 🏆.,Fin de partida: suma +3 puntos de Renombre fijos sin ningún requisito adicional.
+bp-2,Poleas Suaves,Motor,🔄 1/ronda,🔄 1/r: 🧺 → +1 [recurso].,"Una vez por ronda, al usar Recolectar, toma 1 recurso básico adicional a tu elección."
+bp-3,Aliviaderos de Algas,Defensa,⚡ 1/partida,1/partida → cancelar 1 🌊.,"Una vez por partida (cuando quieras), evita colocar 1 ficha de Inundación 🌊 en cualquier distrito."
+bp-4,Horno de Recalentado,Motor,🔄 1/ronda,🔄 1/r: ⛺ → +1 ⭐.,"Una vez por ronda, al visitar la Sede de tu Gremio, ganas 1 de Calidez adicional."
+bp-5,Cuarto de Mapas Fluviales,Utilidad,💥 Inmediato,💥 +1 🎴📐.,"Al obtener este Plano, roba de inmediato 1 carta adicional del mazo de Planos (o visible)."
+bp-6,Dique de Cascallo,Defensa,⚡ 1/partida,1/partida: +1 🧱 permanente a un distrito.,"Una vez por partida, aumenta en +1 la Defensa Permanente de cualquier distrito comunal."
+bp-7,Cabrestante de Marea,Motor,🔄 1/ronda,🔄 1/r: −1 ⚙️ → +1 🪸.,"Una vez por ronda en tu turno, entrega 1 de Latón para obtener 1 de Coral."
+bp-8,Pilares Enraizados,Fin,⌛ Fin,⌛ +3 🏆 por cada distrito con 0 🌊.,Fin de partida: ganas +3 🏆 por cada distrito del valle que termine sin fichas de Inundación.
+bp-9,Balanza de Tres Platillos,Economía,♾️ Pasiva,Comerciar a 1:1 hasta 2 veces por visita.,"Pasiva: siempre que uses Comerciar con la reserva, puedes intercambiar hasta 2 recursos a tasa 1:1."
+bp-10,Catalejo de Bronce,Utilidad,♾️ Pasiva,Puedes ver siempre la carta superior de Eventos.,Pasiva: puedes mirar en cualquier momento la carta superior del mazo de Eventos Climáticos.
+bp-11,Vigas Ensambladas,Motor,🔄 1/ronda,🔄 1/r: 🛠️ → +1 🪵.,"Una vez por ronda, al ejecutar Reparar, ganas 1 de Madera de la reserva."
+bp-12,Red de Arrastre Fluvial,Motor,🔄 Ronda Par/Impar,R-Impar (Fase 1): +1 🪸.,"Pasiva: al inicio de la Fase 1 de cada ronda impar (1, 3, 5...), ganas 1 de Coral."
+bp-13,Cimiento Sumergido,Defensa,⚡ 1/partida,1/partida: absorbe la 1.ª 🌊 (sin girar carta).,"Una vez por partida, cuando un distrito reciba una ficha 🌊, colócala sin girar ninguna carta."
+bp-14,Puesto de Trueque,Economía,🔄 1/ronda,🔄 1/r: cambia 1 recurso con otro jugador a 1:1.,"Una vez por ronda en Fase 2, puedes intercambiar 1 recurso a 1:1 con otro jugador sin usar peón."
+bp-15,Faro Portátil,Defensa,🔄 1/ronda,🔄 1/r: mueve 1 ficha 🛡️ (+2) antes de la Marea.,"Una vez por ronda en Fase 3, antes de comparar con la Marea, mueve 1 ficha 🛡️ (+2) a otro distrito."
+bp-16,Escuadra de Carpintero,Economía,🔄 1/ronda,🔄 1/r: 🛠️ cuesta 1 recurso menos (mín. 1).,"Una vez por ronda, construir una carta de Distrito o Monumento cuesta 1 recurso menos (mínimo 1)."
+bp-17,El Gran Mapa del Delta,Fin,⌛ Fin,⌛ +3 🏆 si lideras en 🧩 en ≥2 distritos (1P: ≥3 🧩 en ≥2 dist.).,Fin de partida: +3 🏆 si tienes más cartas que cualquier rival en ≥2 distritos (Solitario: ≥3 cartas en ≥2).
+bp-18,Diplomacia de Tetera,Motor,🔄 1/ronda,🔄 1/r: −1 ⭐ → +1 [recurso].,"Una vez por ronda en tu turno, gasta 1 de Calidez para ganar 1 recurso básico a elección."
+bp-19,El Amuleto de la Luna,Defensa,⚡ 1/partida,1/partida: −3 📈.,"Una vez por partida (en tu turno), reduce el nivel de la Marea del Río en 3 puntos."
+bp-20,El Plan de Willowmere,Fin,⌛ Fin,⌛ +5 🏆 si ≥2 distritos tienen ≥4 🧩 reparadas.,Fin de partida: recibes +5 🏆 si 2 o más distritos tienen al menos 4 cartas construidas en mesa.
+bp-21,Diques de Piedra Viva,Defensa,♾️ Pasiva,"♾️ Al poner ficha 🛡️ (+2), +1 Def. Temp. extra.","Pasiva: siempre que coloques una ficha 🛡️ (+2), ese distrito suma +1 Defensa Temporal adicional."
+bp-22,Canales de Derivación,Mitigación,♾️ Pasiva,"♾️ Si un Evento sube 📈 ≥ +3, reduce −1 📈 gratis.","Pasiva: cuando un Evento sume +3 o más de Marea, reduce automáticamente esa subida en 1."
+bp-23,Arrecife Bioluminiscente,Motor,🔄 Fin de ronda,🔄 Fase 4 (Fin de ronda): si hubo 0 🌊 esta ronda → +1 ⭐ o +1 🪸.,"Una vez por ronda, al final de Fase 4: si no entró ninguna ficha 🌊 en toda la ronda, ganas 1 de Calidez o 1 de Coral."
+bp-24,Red de Trueque Comunal,Utilidad,🔄 1/ronda,🔄 1/r: −1 ⭐ → cambia 2 recursos a 1:1.,"Una vez por ronda en Fase 2, gasta 1 Calidez para cambiar hasta 2 recursos con la reserva a 1:1."
+bp-25,Lente de Difracción,Utilidad,⚡ 1/partida,1/partida: −1 ⚙️ para usar un espacio bloqueado por D8.,"Una vez por partida, paga 1 de Latón para colocar un peón en la acción bloqueada por el D8."
+bp-26,Gran Muralla de Willowmere,Fin,⌛ Fin,"⌛ +2 🏆 por distrito con 🧱 ≥ 10; si 0 🌊 en el valle, +2 🏆 extra.","Fin de partida: +2 🏆 por cada distrito con Defensa Permanente ≥ 10; +2 🏆 adicionales si hubo 0 🌊."

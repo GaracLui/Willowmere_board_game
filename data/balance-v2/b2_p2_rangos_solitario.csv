@@ -1,0 +1,5 @@
+﻿escala,cortes,victorias,dique_n,dique_pct,capataz_n,capataz_pct,maestro_n,maestro_pct,leyenda_n,leyenda_pct,vp_min_vic,vp_prom_vic,vp_max_vic,evaluacion
+Actual v0.9.1,<45 / 45–59 / 60–74 / 75+,171,0,0,3,1.8,20,11.7,148,86.5,52,85.61,109,Saturado en Leyenda
+Propuesta A,<55 / 55–69 / 70–84 / 85+,171,1,0.6,8,4.7,60,35.1,102,59.6,52,85.61,109,Saturado en Leyenda
+Propuesta B (Recomendada),<60 / 60–74 / 75–89 / 90+,171,3,1.8,20,11.7,87,50.9,61,35.7,52,85.61,109,Curva ideal
+Propuesta C (Estricta),<65 / 65–79 / 80–94 / 95+,171,8,4.7,39,22.8,92,53.8,32,18.7,52,85.61,109,Curva ideal

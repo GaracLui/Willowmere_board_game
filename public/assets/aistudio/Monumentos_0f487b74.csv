@@ -1,0 +1,12 @@
+ID,Deck,Emoji,Card_Name,Card_Type_Severity,Trigger-Timing,Cost_A,,,Cost_B,,,Base_Renown,Defense_Value,Ability_Effect_District_Text,Ability_Effect_Psrtners_text
+,,,,,,Cost_Wood,Cost_Coral,Cost_Brass,Cost_Wood,Cost_Coral,Cost_Brass,,,,
+mon-1,Monumento,🏛️,El Gran Acueducto de Sillería,Defensa,Fin Ronda,2,0,0,0,0,2,3,3,Distrito: Fase 4: trasvasar ≤2 🛡️ a un distrito.,Socios: 🚰  →  +1 ⭐
+mon-2,Monumento,🏛️,El Faro Gemelo y Baliza de Fondo,Defensa,Fin Ronda,0,2,0,0,0,2,4,4,Distrito: Inmune a pérdida de 🛡️ por 🌩️/🌊.,Socios: Fase 1: ver siguiente 🎴🌩️
+mon-3,Monumento,🏛️,La Gran Compuerta de Retención,Defensa,♾️ Pasiva,2,0,0,0,2,0,3,3,Distrito: Si 🎴🌩️ Peligro → +1 🧱.,Socios: 🛠️ → 🪸
+mon-4,Monumento,🏛️,La Lonja Fluvial de las Cuatro Rutas,Defensa,♾️ Pasiva,0,1,1,0,1,1,3,3,"Distrito: Si 🌊, su Defensa Base no se reduce.",Socios: Comerciar a 1:1 exacto.
+mon-5,Monumento,🏛️,El Molino Térmico Comunal,Defensa,♾️ Pasiva,1,1,0,0,0,2,4,3,Distrito: Reparar: descuento 1 ⚙️.,Socios: Rondas faltantes ≤ 4 → +1 ⭐
+mon-6,Monumento,🏛️,El Dique Flotante y Rompeolas de Presión,Defensa,♾️ Pasiva,0,2,0,0,1,1,4,4,"Distrito: Si marea sube ≥4, reduce en 1 la marea efectiva en este distrito.",Socios: 🛠️ o 🏰: +1 🪸
+mon-7,Monumento,🏛️,La Torre Barométrica y Atalaya de Escarcha,Defensa,♾️ Pasiva,1,0,1,1,0,1,4,3,Distrito: Rondas faltantes ≤ 4: +1 Defensa permanente.,Socios: No descarta Recursos por🎴🌩️.
+mon-8,Monumento,🏛️,Los Silos Municipales y Depósito Central,Defensa,⌛ Fin,1,1,0,1,0,1,3,3,Distrito: 🌊 no inhabilita 🧩 en este distrito.,Socios: ⌛ 🏆 × [recurso] 2:1.
+mon-9,Monumento,🏛️,La Forja Fluvial y Gran Fundición Hidráulica,Defensa,🔄 1/ronda,0,1,1,0,1,1,3,3,Distrito: 🛠️ 🧩 de este distrito → 1 🛡️.,Socios: 🔄 1/r: 1 [recurso] → 1 [recurso].
+mon-10,Monumento,🏛️,El Gran Aliviadero Central y Dique de Presa,Defensa,⌛ Fin,2,0,0,1,0,1,4,4,Distrito: Fase 4: trasvasar ≤2 🛡️ a un distrito.,Socios: ⌛ +2 🏆 si 0 🌊.

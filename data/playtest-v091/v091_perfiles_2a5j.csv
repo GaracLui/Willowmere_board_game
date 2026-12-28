@@ -1,0 +1,9 @@
+﻿persona_id,persona_nombre,asientos_2a5j,supervivencia_mesa_pct,gano_vp_pct,vp_prom,delta_vp_vs_mesa,aporte_publico_pct,brecha_freerider,conversiones_2a1_prom,desperdicio_tope10_prom
+novato,Novato Familiar,176,94.9,5.1,46.09,-4.76,33.85,-6.09,1.41,0.45
+optimizador,Euro-Optimizador,176,94.9,65.3,61.73,10.41,15.93,13.57,7.12,0.18
+altruista,Altruista Comunitario,176,96,0,36.86,-14.35,39.78,-17.16,5.02,0.04
+freerider,Oportunista Free-Rider,176,96.6,62.5,62.88,11.25,26.69,11.72,4.69,0.56
+coleccionista,Coleccionista 🏛️/📐,174,97.7,35.6,52.4,3.03,19.57,5.28,3.59,0.26
+acaparador,Acaparador Cauteloso,174,97.7,8,42.29,-6.87,36.8,-8.92,0.69,1
+explorador,Explorador de Fricción,174,98.9,13.8,47.36,-2.54,27.96,-2.38,2.86,0.32
+veterano,Veterano Adaptativo,174,98.3,36.2,54.32,3.8,27.96,3.95,5.75,0.13

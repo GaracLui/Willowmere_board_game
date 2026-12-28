@@ -1,0 +1,6 @@
+﻿guild_id,guild_name,asientos_2a5j,vp_prom,delta_vp_vs_mesa,tasa_primero_pct,vp_2j,vp_3j,vp_4j,vp_5j,tasa_primero_5j_pct,sede_usos_prom,defensa_publica_prom,planos_prom
+carpinteros,Carpinteros,280,55.78,5.02,45,49.17,59.87,57.29,54.77,37,4.08,7.04,5.08
+canteros,Canteros,280,50.99,0.24,29.3,48.92,52.77,52.09,49.87,24,3.86,10.61,5.17
+fundidores,Fundidores,280,51.94,1.68,29.3,50.23,54.2,53.66,49.89,21,4.39,6.64,5.58
+mercaderes,Mercaderes,280,42.28,-7.5,11.8,45.42,44.22,41.83,40.22,6,3.66,6.07,4.25
+vigias,Vigías,280,51.51,0.56,26.4,51.75,54.48,51.76,49.43,17,3.81,10.16,5.32

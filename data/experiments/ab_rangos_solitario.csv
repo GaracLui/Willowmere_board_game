@@ -1,0 +1,8 @@
+﻿arm_id,arm_nombre,partidas,victorias,derrotas,vp_victoria_prom,vp_min,vp_max,dique_agrietado,capataz,maestro,leyenda_75plus,pct_leyenda_en_victorias,h9_pct,ronda_h6_prom
+B0_Control,B0 · Control Actual,240,162,78,85.43,-29,107,0,1,18,143,88.3,87.9,4.95
+B1_P1_Suave,B1 · P1 Suave (+1 VP),240,211,29,88.87,-8,109,0,0,8,203,96.2,93.8,4.96
+B2_P1_Medio,B2 · P1 Medio (+1 VP +1 Rep),240,231,9,88.14,-2,105,0,1,9,221,95.7,98.8,4.2
+B3_P1_Alto,B3 · P1 Alto (+2 VP +1 Rep),240,231,9,95.53,16,117,0,0,0,231,100,99.6,4.19
+B4_P2_TablaMarea,B4 · P2 Tabla de Marea,240,176,64,83.38,-28,108,1,6,26,143,81.3,87.1,5.27
+B5_P1Medio_P2,B5 · P1 Medio + P2 Tabla,240,231,9,89.27,6,106,0,0,4,227,98.3,98.3,4.35
+B6_P1Alto_P2,B6 · P1 Alto + P2 Tabla,240,234,6,97.31,31,115,0,0,1,233,99.6,100,4.38
